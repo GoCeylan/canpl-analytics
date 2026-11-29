@@ -5,7 +5,7 @@ on:
     # 07:00 UTC daily (~03:00 ET) — after overnight finish of late ET CPL matches.
     # Paired with cpl-betting-system .github/workflows/update-model.yml at 08:00 UTC,
     # which retrains on whatever canpl-analytics committed this morning.
-    - cron: '0 7 * * *'
+    - cron: '0 7 * 4-11 *'  # Apr–Nov only: off-season pause, resumes Apr 1
   workflow_dispatch:
 
 permissions:
