@@ -1,0 +1,7 @@
+season,position,club_code,club,played,goals,assists,penalties_taken,penalties_conceded,fouls_conceded,fouls_won,offsides,yellow_cards
+2026,1,OTT,Ottawa Rapid FC,27,52,35,4,5,272,274,53,27
+2026,2,VAN,Vancouver Rise FC,27,49,28,5,3,335,240,56,34
+2026,3,MTL,Montreal Roses FC,28,48,29,5,2,315,244,58,25
+2026,3,TOR,AFC Toronto,28,48,30,5,3,269,354,67,30
+2026,5,CGY,Calgary Wild FC,25,28,15,5,5,231,235,43,23
+2026,6,HFX,Halifax Tides FC,25,24,15,,6,267,259,57,25

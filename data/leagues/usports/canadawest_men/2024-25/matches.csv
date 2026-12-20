@@ -1,0 +1,108 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-08-09,UBC Okanagan,Thompson Rivers,2,2,Final,non-conference
+2024-25,2024-08-10,MacEwan,Lakeland College,3,0,Final,non-conference
+2024-25,2024-08-11,Mount Royal,Calgary,0,3,Final,non-conference
+2024-25,2024-08-11,Thompson Rivers,UBC Okanagan,0,2,Final,non-conference
+2024-25,2024-08-15,Whatcom College,UBC Okanagan,2,1,Final,non-conference
+2024-25,2024-08-15,UBC,Langara,6,0,Final,non-conference
+2024-25,2024-08-16,Skagit Valley,UBC Okanagan,1,3,Final,non-conference
+2024-25,2024-08-17,MacEwan Maroon,MacEwan,3,6,Final,non-conference
+2024-25,2024-08-18,Red Deer,Calgary,0,1,Final,exhibition
+2024-25,2024-08-21,MacEwan,Concordia University Edmonton,5,0,Final,non-conference
+2024-25,2024-08-23,UFV,UNBC,4,1,Final,conference
+2024-25,2024-08-23,UBC,UBC Okanagan,2,1,Final,conference
+2024-25,2024-08-23,Victoria,Thompson Rivers,3,0,Final,conference
+2024-25,2024-08-24,Alberta,MacEwan,4,0,Final,non-conference
+2024-25,2024-08-24,Mount Royal,Lethbridge,0,0,Final,conference
+2024-25,2024-08-24,Calgary,Saskatchewan,3,0,Final,conference
+2024-25,2024-08-24,UBC,Thompson Rivers,3,1,Final,conference
+2024-25,2024-08-25,Calgary,Lethbridge,0,0,Final,conference
+2024-25,2024-08-25,Victoria,UBC Okanagan,4,1,Final,conference
+2024-25,2024-08-25,UFV,UNBC,2,0,Final,conference
+2024-25,2024-08-25,Mount Royal,Saskatchewan,2,1,Final - Weather Delay,conference
+2024-25,2024-08-30,Lethbridge,MacEwan,2,0,Final,conference
+2024-25,2024-08-30,Saskatchewan,Alberta,0,4,Final,conference
+2024-25,2024-08-30,UNBC,Victoria,0,0,Final,conference
+2024-25,2024-08-30,UBC Okanagan,UFV,1,1,Final,conference
+2024-25,2024-08-30,Thompson Rivers,Trinity Western,2,1,Final,conference
+2024-25,2024-08-31,Calgary,Mount Royal,1,1,Final,conference
+2024-25,2024-08-31,UNBC,Victoria,0,4,Final,conference
+2024-25,2024-08-31,UBC Okanagan,Trinity Western,1,0,Final,conference
+2024-25,2024-08-31,Thompson Rivers,UFV,0,2,Final,conference
+2024-25,2024-09-01,Saskatchewan,MacEwan,3,0,Final,conference
+2024-25,2024-09-01,Lethbridge,Alberta,0,1,Final,conference
+2024-25,2024-09-06,UNBC,UBC Okanagan,0,1,Final,conference
+2024-25,2024-09-06,UBC,Trinity Western,1,1,Final - Weather Delay,conference
+2024-25,2024-09-06,Victoria,UFV,1,1,Final,conference
+2024-25,2024-09-07,MacEwan,Mount Royal,1,1,Final,conference
+2024-25,2024-09-07,Alberta,Calgary,1,0,Final,conference
+2024-25,2024-09-07,Lethbridge,Saskatchewan,0,1,Final,conference
+2024-25,2024-09-07,Victoria,Trinity Western,1,0,Final,conference
+2024-25,2024-09-07,UNBC,UBC Okanagan,1,1,Final,conference
+2024-25,2024-09-07,UBC,UFV,4,1,Final,conference
+2024-25,2024-09-08,MacEwan,Calgary,0,2,Final,conference
+2024-25,2024-09-08,Alberta,Mount Royal,1,1,Final,conference
+2024-25,2024-09-13,UBC Okanagan,Alberta,0,2,Final,conference
+2024-25,2024-09-13,Thompson Rivers,MacEwan,2,3,Final,conference
+2024-25,2024-09-13,Trinity Western,Mount Royal,3,1,Final,conference
+2024-25,2024-09-13,UBC,Lethbridge,1,1,Final,conference
+2024-25,2024-09-13,UNBC,Calgary,2,6,Final,conference
+2024-25,2024-09-13,UFV,Saskatchewan,2,0,Final,conference
+2024-25,2024-09-14,UBC,Alberta,4,2,Final,conference
+2024-25,2024-09-14,Thompson Rivers,Mount Royal,0,3,Final,conference
+2024-25,2024-09-15,UBC Okanagan,Calgary,1,2,Final,conference
+2024-25,2024-09-15,UFV,Lethbridge,1,2,Final,conference
+2024-25,2024-09-15,Victoria,Saskatchewan,3,0,Final,conference
+2024-25,2024-09-15,UNBC,MacEwan,1,4,Final,conference
+2024-25,2024-09-20,Mount Royal,UNBC,2,0,Final,conference
+2024-25,2024-09-20,Saskatchewan,UBC,0,2,Final,conference
+2024-25,2024-09-21,MacEwan,UFV,1,2,Final,conference
+2024-25,2024-09-21,Lethbridge,Victoria,0,0,Final,conference
+2024-25,2024-09-21,Alberta,Trinity Western,3,2,Final,conference
+2024-25,2024-09-21,Calgary,Thompson Rivers,1,1,Final,conference
+2024-25,2024-09-22,Saskatchewan,UNBC,2,3,Final,conference
+2024-25,2024-09-22,MacEwan,Trinity Western,0,1,Final,conference
+2024-25,2024-09-22,Lethbridge,UBC Okanagan,1,1,Final,conference
+2024-25,2024-09-22,Calgary,UFV,5,0,Final,conference
+2024-25,2024-09-22,Alberta,Thompson Rivers,2,1,Final,conference
+2024-25,2024-09-22,Mount Royal,Victoria,1,0,Final,conference
+2024-25,2024-09-27,Thompson Rivers,UBC,0,1,Final,conference
+2024-25,2024-09-27,UBC Okanagan,Victoria,0,4,Final,conference
+2024-25,2024-09-28,MacEwan,Saskatchewan,0,1,Final,conference
+2024-25,2024-09-28,UNBC,Trinity Western,3,4,Final,conference
+2024-25,2024-09-28,Alberta,Lethbridge,1,1,Final,conference
+2024-25,2024-09-28,Mount Royal,Calgary,1,1,Final,conference
+2024-25,2024-09-28,Thompson Rivers,Victoria,0,2,Final,conference
+2024-25,2024-09-28,UBC Okanagan,UBC,0,2,Final,conference
+2024-25,2024-09-29,UNBC,Trinity Western,0,6,Final,conference
+2024-25,2024-09-29,Alberta,Saskatchewan,2,0,Final,conference
+2024-25,2024-09-29,MacEwan,Lethbridge,4,0,Final,conference
+2024-25,2024-10-04,Trinity Western,UBC Okanagan,3,1,Final,conference
+2024-25,2024-10-04,UBC,UNBC,1,0,Final,conference
+2024-25,2024-10-04,UFV,Thompson Rivers,2,0,Final,conference
+2024-25,2024-10-05,Calgary,MacEwan,5,1,Final,conference
+2024-25,2024-10-05,Saskatchewan,Lethbridge,0,0,Final,conference
+2024-25,2024-10-05,Mount Royal,Alberta,1,4,Final,conference
+2024-25,2024-10-05,UBC,UNBC,3,0,Final,conference
+2024-25,2024-10-05,Trinity Western,Thompson Rivers,0,0,Final,conference
+2024-25,2024-10-06,Calgary,Alberta,1,1,Final,conference
+2024-25,2024-10-06,Mount Royal,MacEwan,4,0,Final,conference
+2024-25,2024-10-06,UFV,UBC Okanagan,6,0,Final,conference
+2024-25,2024-10-10,Victoria,UBC,1,0,Final,conference
+2024-25,2024-10-11,UBC Okanagan,Thompson Rivers,2,1,Final,conference
+2024-25,2024-10-11,UFV,Trinity Western,0,1,Final,conference
+2024-25,2024-10-12,UBC,Victoria,0,0,Final,conference
+2024-25,2024-10-12,UBC Okanagan,Thompson Rivers,1,0,Final,conference
+2024-25,2024-10-12,Trinity Western,UFV,1,1,Final,conference
+2024-25,2024-10-13,Alberta,MacEwan,3,0,Final,conference
+2024-25,2024-10-18,Lethbridge,Calgary,2,1,Final,conference
+2024-25,2024-10-18,MacEwan,Alberta,0,4,Final,conference
+2024-25,2024-10-18,Saskatchewan,Mount Royal,1,2,Final,conference
+2024-25,2024-10-18,Thompson Rivers,UNBC,0,1,Final,conference
+2024-25,2024-10-18,Trinity Western,Victoria,0,2,Final,conference
+2024-25,2024-10-18,UFV,UBC,2,4,Final,conference
+2024-25,2024-10-19,Thompson Rivers,UNBC,3,1,Final,conference
+2024-25,2024-10-19,Trinity Western,UBC,0,1,Final,conference
+2024-25,2024-10-20,Saskatchewan,Calgary,0,5,Final,conference
+2024-25,2024-10-20,Lethbridge,Mount Royal,1,4,Final,conference
+2024-25,2024-10-20,UFV,Victoria,2,1,Final,conference

@@ -1,0 +1,115 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2026-27,2026-08-28,Western,Waterloo,1,0,Final,conference
+2026-27,2026-08-28,Windsor,York,0,2,Final,conference
+2026-27,2026-08-28,McMaster,Algoma,7,0,Final,conference
+2026-27,2026-08-28,Carleton,Ottawa,0,1,Final,conference
+2026-27,2026-08-29,Ontario Tech,Trent,2,0,Final,conference
+2026-27,2026-08-29,Toronto,TMU,2,1,Final,conference
+2026-27,2026-08-29,Guelph,Algoma,9,0,Final,conference
+2026-27,2026-08-30,Laurentian,RMC,4,0,Final,conference
+2026-27,2026-08-30,Carleton,Queen's,1,2,Final,conference
+2026-27,2026-08-30,Nipissing,Ottawa,1,2,Final,conference
+2026-27,2026-08-30,Waterloo,Brock,0,2,Final,conference
+2026-27,2026-08-30,York,Western,1,0,Final,conference
+2026-27,2026-08-30,Laurier,Windsor,4,2,Final,conference
+2026-27,2026-08-30,Ontario Tech,TMU,1,1,Final - Weather Delay,conference
+2026-27,2026-09-03,York,McMaster,0,1,Final,conference
+2026-27,2026-09-04,Western,Guelph,1,3,Final,conference
+2026-27,2026-09-04,Windsor,Waterloo,5,0,Final,conference
+2026-27,2026-09-05,TMU,Nipissing,2,1,Final,conference
+2026-27,2026-09-05,Toronto,Queen's,3,1,Final,conference
+2026-27,2026-09-05,RMC,Ontario Tech,0,1,Final - 2OT,conference
+2026-27,2026-09-05,Algoma,Laurier,1,5,Final,conference
+2026-27,2026-09-05,Carleton,Laurentian,6,1,Final,conference
+2026-27,2026-09-06,Toronto,Nipissing,0,1,Final,conference
+2026-27,2026-09-06,Algoma,Laurier,1,5,Final,conference
+2026-27,2026-09-06,Waterloo,York,1,5,Final,conference
+2026-27,2026-09-06,Ottawa,Laurentian,12,0,Final,conference
+2026-27,2026-09-06,Queen's,Trent,3,1,Final,conference
+2026-27,2026-09-06,Brock,Windsor,0,0,Final,conference
+2026-27,2026-09-06,McMaster,Western,1,1,Final,conference
+2026-27,2026-09-11,York,Windsor,2,1,Final,conference
+2026-27,2026-09-11,Western,Brock,1,3,Final,conference
+2026-27,2026-09-11,Laurier,Guelph,1,4,Final,conference
+2026-27,2026-09-11,Queen's,Carleton,0,0,Final,conference
+2026-27,2026-09-12,Trent,RMC,1,2,Final,conference
+2026-27,2026-09-12,Laurentian,Nipissing,0,8,Final,conference
+2026-27,2026-09-12,Waterloo,Algoma,6,2,Final,conference
+2026-27,2026-09-12,Ontario Tech,Toronto,1,2,Final,conference
+2026-27,2026-09-13,Waterloo,Algoma,3,0,Final - Forfeit Away,conference
+2026-27,2026-09-13,Trent,Toronto,0,4,Final,conference
+2026-27,2026-09-13,Brock,McMaster,1,0,Final - Weather Delay,conference
+2026-27,2026-09-13,Ottawa,RMC,5,0,Final,conference
+2026-27,2026-09-13,Windsor,Laurier,4,3,Final,conference
+2026-27,2026-09-13,Queen's,TMU,1,1,Final,conference
+2026-27,2026-09-18,Queen's,Ottawa,0,4,Final - OT,conference
+2026-27,2026-09-18,Laurier,Brock,0,0,Final,conference
+2026-27,2026-09-18,Western,McMaster,2,1,Final,conference
+2026-27,2026-09-18,Windsor,Guelph,1,2,Final,conference
+2026-27,2026-09-19,Laurentian,Ontario Tech,0,1,Final,conference
+2026-27,2026-09-19,Nipissing,Carleton,4,3,Final,conference
+2026-27,2026-09-19,Algoma,York,0,4,Final,conference
+2026-27,2026-09-19,TMU,Trent,1,0,Final,conference
+2026-27,2026-09-20,Laurentian,Carleton,0,1,Final,conference
+2026-27,2026-09-20,Toronto,Trent,5,0,Final,conference
+2026-27,2026-09-20,Algoma,York,0,3,Final,conference
+2026-27,2026-09-20,Guelph,Western,1,0,Final,conference
+2026-27,2026-09-20,Brock,Waterloo,1,0,Final,conference
+2026-27,2026-09-20,RMC,Queen's,1,4,Final,conference
+2026-27,2026-09-20,McMaster,Windsor,0,0,Final,conference
+2026-27,2026-09-25,York,Laurier,1,1,Final,conference
+2026-27,2026-09-25,Brock,Algoma,3,0,Final,conference
+2026-27,2026-09-25,Western,Windsor,1,1,Final,conference
+2026-27,2026-09-25,McMaster,Guelph,0,1,Final,conference
+2026-27,2026-09-25,Ottawa,Carleton,0,0,Final,conference
+2026-27,2026-09-26,RMC,Toronto,2,1,Final,conference
+2026-27,2026-09-26,Trent,Laurentian,1,2,Final,conference
+2026-27,2026-09-26,Ontario Tech,Nipissing,3,4,Final,conference
+2026-27,2026-09-27,Queen's,Laurentian,2,0,Final,conference
+2026-27,2026-09-27,RMC,Nipissing,1,3,Final,conference
+2026-27,2026-09-27,Carleton,Toronto,0,1,Final,conference
+2026-27,2026-09-27,Guelph,Brock,3,1,Final,conference
+2026-27,2026-09-27,Ottawa,TMU,5,0,Final,conference
+2026-27,2026-09-27,Waterloo,McMaster,1,5,Final,conference
+2026-27,2026-10-02,Laurier,McMaster,3,3,Final,conference
+2026-27,2026-10-02,Brock,Western,1,0,Final,conference
+2026-27,2026-10-02,York,Guelph,0,1,Final,conference
+2026-27,2026-10-03,Trent,Carleton,0,2,Final,conference
+2026-27,2026-10-03,Nipissing,Queen's,2,1,Final,conference
+2026-27,2026-10-03,TMU,RMC,1,2,Final,conference
+2026-27,2026-10-03,Ontario Tech,Ottawa,0,5,Final,conference
+2026-27,2026-10-04,Laurentian,Queen's,0,1,Final,conference
+2026-27,2026-10-04,Nipissing,Toronto,2,2,Final,conference
+2026-27,2026-10-04,Trent,Ottawa,0,9,Final,conference
+2026-27,2026-10-04,Guelph,Waterloo,2,0,Final,conference
+2026-27,2026-10-04,TMU,Carleton,3,1,Final,conference
+2026-27,2026-10-04,Windsor,Brock,1,1,Final,conference
+2026-27,2026-10-04,McMaster,York,0,4,Final,conference
+2026-27,2026-10-04,Ontario Tech,RMC,1,0,Final - Weather Delay,conference
+2026-27,2026-10-08,Laurier,Waterloo,3,1,Final,conference
+2026-27,2026-10-09,Toronto,Laurentian,6,0,Final,conference
+2026-27,2026-10-09,TMU,Ontario Tech,0,2,Final,conference
+2026-27,2026-10-09,Trent,Queen's,0,5,Final,conference
+2026-27,2026-10-09,Windsor,Algoma,4,0,Final,conference
+2026-27,2026-10-09,Guelph,McMaster,2,1,Final,conference
+2026-27,2026-10-09,York,Brock,1,0,Final,conference
+2026-27,2026-10-09,Ottawa,Nipissing,6,2,Final,conference
+2026-27,2026-10-10,Toronto,Ontario Tech,2,1,Final,conference
+2026-27,2026-10-10,Western,Laurier,3,0,Final,conference
+2026-27,2026-10-10,TMU,Laurentian,1,1,Final,conference
+2026-27,2026-10-10,RMC,Trent,1,0,Final,conference
+2026-27,2026-10-16,Brock,Guelph,0,1,Final,conference
+2026-27,2026-10-16,McMaster,Waterloo,1,0,Final,conference
+2026-27,2026-10-16,Laurier,York,2,0,Final,conference
+2026-27,2026-10-16,RMC,Ottawa,0,7,Final,conference
+2026-27,2026-10-17,Nipissing,Trent,10,2,Final,conference
+2026-27,2026-10-17,Laurentian,TMU,0,1,Final,conference
+2026-27,2026-10-17,Algoma,Western,0,4,Final,conference
+2026-27,2026-10-17,Carleton,Ontario Tech,0,1,Final,conference
+2026-27,2026-10-18,Nipissing,TMU,3,0,Final,conference
+2026-27,2026-10-18,Algoma,Western,0,3,Final,conference
+2026-27,2026-10-18,Guelph,Laurier,2,0,Final,conference
+2026-27,2026-10-18,Ottawa,Toronto,3,1,Final,conference
+2026-27,2026-10-18,Carleton,RMC,2,1,Final,conference
+2026-27,2026-10-18,Queen's,Ontario Tech,3,2,Final,conference
+2026-27,2026-10-18,Waterloo,Windsor,0,4,Final,conference

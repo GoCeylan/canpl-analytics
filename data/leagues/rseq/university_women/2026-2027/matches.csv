@@ -1,0 +1,57 @@
+season,date,time,home,away,home_goals,away_goals,venue
+2026-2027,2026-08-30,15:30,Montréal,McGill,7,0,CEPSUM
+2026-2027,2026-09-03,18:00,UQAM,Montréal,0,4,Stade Hébert
+2026-2027,2026-09-04,18:00,Bishop's,Concordia,3,1,Coulter Field
+2026-2027,2026-09-04,18:00,UQTR,McGill,1,2,CAPS
+2026-2027,2026-09-04,18:00,Laval,Sherbrooke,1,1,PEPS-6
+2026-2027,2026-09-06,13:00,McGill,Bishop's,0,0,Stade Percival-Molson
+2026-2027,2026-09-06,15:30,Concordia,Laval,1,0,Concordia Stadium
+2026-2027,2026-09-06,15:30,Sherbrooke,UQAM,2,1,U de S (synthétique)
+2026-2027,2026-09-06,15:30,Montréal,UQTR,1,0,CEPSUM
+2026-2027,2026-09-11,18:00,UQAM,Concordia,0,0,Stade Hébert
+2026-2027,2026-09-11,18:00,Laval,McGill,4,0,PEPS-6
+2026-2027,2026-09-11,18:00,Montréal,Sherbrooke,2,0,CEPSUM
+2026-2027,2026-09-11,18:00,Bishop's,UQTR,2,1,Coulter Field
+2026-2027,2026-09-18,18:00,UQTR,Laval,1,2,CAPS
+2026-2027,2026-09-18,18:00,Bishop's,Montréal,1,3,Coulter Field
+2026-2027,2026-09-18,18:00,Concordia,Sherbrooke,2,2,Concordia Stadium
+2026-2027,2026-09-18,18:00,McGill,UQAM,2,1,Stade Percival-Molson
+2026-2027,2026-09-20,15:00,Laval,Bishop's,3,0,PEPS-6
+2026-2027,2026-09-20,15:30,Montréal,Concordia,3,0,CEPSUM
+2026-2027,2026-09-20,15:30,Sherbrooke,McGill,0,2,U de S (synthétique)
+2026-2027,2026-09-20,15:30,UQAM,UQTR,0,1,Stade Hébert
+2026-2027,2026-09-24,18:00,UQTR,Sherbrooke,1,0,CAPS
+2026-2027,2026-09-25,16:00,Bishop's,UQAM,2,1,Coulter Field
+2026-2027,2026-09-25,18:00,McGill,Concordia,2,1,Stade Percival-Molson
+2026-2027,2026-09-25,18:00,Laval,Montréal,0,1,PEPS-6
+2026-2027,2026-09-27,13:00,Bishop's,Sherbrooke,1,1,Coulter Field
+2026-2027,2026-09-27,15:30,Concordia,UQTR,2,1,Concordia Stadium
+2026-2027,2026-09-27,17:00,UQAM,Laval,0,5,Stade Hébert
+2026-2027,2026-10-01,18:00,McGill,UQTR,2,2,Stade Percival-Molson
+2026-2027,2026-10-02,18:00,Concordia,Bishop's,1,0,Concordia Stadium
+2026-2027,2026-10-02,18:00,Sherbrooke,Laval,1,1,U de S (synthétique)
+2026-2027,2026-10-02,18:00,Montréal,UQAM,2,0,CEPSUM
+2026-2027,2026-10-04,13:00,Bishop's,McGill,2,1,Coulter Field
+2026-2027,2026-10-04,15:30,Laval,Concordia,1,0,PEPS-6
+2026-2027,2026-10-04,15:30,UQTR,Montréal,0,1,CAPS
+2026-2027,2026-10-04,15:30,UQAM,Sherbrooke,1,1,Stade Hébert
+2026-2027,2026-10-07,11:00,Concordia,UQAM,4,0,Concordia Stadium
+2026-2027,2026-10-09,18:00,McGill,Laval,1,1,Stade Percival-Molson
+2026-2027,2026-10-09,18:00,Sherbrooke,Montréal,0,1,U de S (synthétique)
+2026-2027,2026-10-09,19:00,UQTR,Bishop's,1,0,CAPS
+2026-2027,2026-10-15,18:00,Montréal,Bishop's,6,0,CEPSUM
+2026-2027,2026-10-16,18:00,Sherbrooke,Concordia,2,1,U de S (synthétique)
+2026-2027,2026-10-16,18:00,UQAM,McGill,0,3,Stade Hébert
+2026-2027,2026-10-16,18:00,Laval,UQTR,2,0,PEPS-6
+2026-2027,2026-10-18,13:00,Bishop's,Laval,0,1,Coulter Field
+2026-2027,2026-10-18,15:30,Concordia,Montréal,0,1,Concordia Stadium
+2026-2027,2026-10-18,15:30,McGill,Sherbrooke,1,0,Stade Percival-Molson
+2026-2027,2026-10-18,15:30,UQTR,UQAM,2,0,CAPS
+2026-2027,2026-10-23,15:30,UQAM,Bishop's,0,3,Stade Hébert
+2026-2027,2026-10-23,18:00,Montréal,Laval,2,0,CEPSUM
+2026-2027,2026-10-23,18:00,Concordia,McGill,0,0,Concordia Stadium
+2026-2027,2026-10-23,18:00,Sherbrooke,UQTR,0,2,U de S (synthétique)
+2026-2027,2026-10-25,13:00,Sherbrooke,Bishop's,1,4,U de S (synthétique)
+2026-2027,2026-10-25,15:30,UQTR,Concordia,0,1,CAPS
+2026-2027,2026-10-25,15:30,McGill,Montréal,0,6,Stade Percival-Molson
+2026-2027,2026-10-25,15:30,Laval,UQAM,6,0,PEPS-6

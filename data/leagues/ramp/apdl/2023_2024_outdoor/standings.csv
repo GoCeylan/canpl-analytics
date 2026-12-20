@@ -1,0 +1,51 @@
+season,group,position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+2023/2024 Outdoor,U14 Boys,1,Edmonton BTB 10B,14,9,3,2,43,17,26,30
+2023/2024 Outdoor,U14 Boys,2,Calgary Foothills 10B,14,9,1,4,38,25,13,28
+2023/2024 Outdoor,U14 Boys,3,Calgary Rangers 10B,14,8,2,4,44,23,21,26
+2023/2024 Outdoor,U14 Boys,4,Calgary Blizzard 10B,14,7,2,5,28,31,-3,23
+2023/2024 Outdoor,U14 Boys,5,Calgary SWU 10B,14,6,2,6,29,25,4,20
+2023/2024 Outdoor,U14 Boys,6,Calgary Villains 10B,14,5,1,8,27,33,-6,16
+2023/2024 Outdoor,U14 Boys,7,St. Albert Impact 10B,14,3,0,11,17,36,-19,9
+2023/2024 Outdoor,U14 Boys,8,Calgary MUSC 10B,14,2,3,9,15,51,-36,9
+2023/2024 Outdoor,U14 Girls,1,Calgary Blizzard 10G,14,14,0,0,80,4,76,42
+2023/2024 Outdoor,U14 Girls,2,Calgary Villains 10G,14,10,1,3,54,17,37,31
+2023/2024 Outdoor,U14 Girls,3,St. Albert Impact 10G,14,8,3,3,36,19,17,27
+2023/2024 Outdoor,U14 Girls,4,Calgary Foothills 10G,14,7,3,4,17,12,5,24
+2023/2024 Outdoor,U14 Girls,5,Edmonton BTB 10G,14,7,1,6,19,28,-9,22
+2023/2024 Outdoor,U14 Girls,6,Calgary Rangers 10G,14,3,1,10,17,42,-25,10
+2023/2024 Outdoor,U14 Girls,7,Calgary SWU 10G,14,2,1,11,14,58,-44,7
+2023/2024 Outdoor,U14 Girls,8,Calgary MUSC 10G,14,0,0,14,4,61,-57,0
+2023/2024 Outdoor,U15 Boys,1,Calgary Foothills 09B,18,13,0,5,41,15,26,39
+2023/2024 Outdoor,U15 Boys,2,St. Albert Impact 09B,17,10,2,5,34,26,8,32
+2023/2024 Outdoor,U15 Boys,3,Calgary MUSC 09B,18,9,4,5,32,19,13,31
+2023/2024 Outdoor,U15 Boys,4,Calgary Villains 09B,18,9,3,6,43,38,5,30
+2023/2024 Outdoor,U15 Boys,5,Calgary SWU 09B,17,8,2,7,35,34,1,26
+2023/2024 Outdoor,U15 Boys,6,Edmonton Scottish 09B,18,3,4,11,14,28,-14,13
+2023/2024 Outdoor,U15 Boys,7,Calgary Rangers 09B,18,2,1,15,23,62,-39,7
+2023/2024 Outdoor,U15 Girls,1,Calgary Foothills 09G,18,16,1,1,58,11,47,49
+2023/2024 Outdoor,U15 Girls,2,St. Albert Impact 09G,18,12,1,5,46,34,12,37
+2023/2024 Outdoor,U15 Girls,3,Calgary Villains 09G,18,11,3,4,42,16,26,36
+2023/2024 Outdoor,U15 Girls,4,Calgary Rangers 09G,18,9,2,7,48,28,20,29
+2023/2024 Outdoor,U15 Girls,5,Calgary SWU 09G,18,4,3,11,31,46,-15,15
+2023/2024 Outdoor,U15 Girls,6,Calgary MUSC 09G,18,4,2,12,23,48,-25,14
+2023/2024 Outdoor,U15 Girls,7,Edmonton Scottish 09G,18,0,2,16,15,80,-65,2
+2023/2024 Outdoor,U16 Boys,1,Calgary Villains 08B,15,11,0,4,46,21,25,33
+2023/2024 Outdoor,U16 Boys,2,Calgary SWU 08B,15,8,1,6,34,30,4,25
+2023/2024 Outdoor,U16 Boys,3,Edmonton Scottish 08B,15,7,3,5,41,27,14,24
+2023/2024 Outdoor,U16 Boys,4,Calgary Rangers 08B,14,5,2,7,24,28,-4,17
+2023/2024 Outdoor,U16 Boys,5,St. Albert Impact 08B,14,5,2,7,21,32,-11,17
+2023/2024 Outdoor,U16 Boys,6,Calgary Foothills 08B,15,3,2,10,19,47,-28,11
+2023/2024 Outdoor,U16 Girls,1,Calgary Foothills 08G,16,12,0,4,46,19,27,36
+2023/2024 Outdoor,U16 Girls,2,Calgary Rangers 08G,15,10,1,4,36,13,23,31
+2023/2024 Outdoor,U16 Girls,3,Edmonton Scottish 08G,16,6,2,8,31,33,-2,20
+2023/2024 Outdoor,U16 Girls,4,Calgary SWU 08G,15,4,4,7,19,39,-20,16
+2023/2024 Outdoor,U16 Girls,5,Calgary Villains 08G,16,2,3,11,20,48,-28,9
+2023/2024 Outdoor,U17 Boys,1,Calgary Foothills 07B,12,8,2,2,42,12,30,26
+2023/2024 Outdoor,U17 Boys,2,Calgary Rangers 07B,12,8,0,4,30,23,7,24
+2023/2024 Outdoor,U17 Boys,3,Calgary SWU 07B,12,5,1,6,20,27,-7,16
+2023/2024 Outdoor,U17 Boys,4,Edmonton Scottish 07B,12,1,1,10,11,41,-30,4
+2023/2024 Outdoor,U17 Girls,1,Calgary Foothills 07G,16,13,2,1,57,18,39,41
+2023/2024 Outdoor,U17 Girls,2,Calgary Rangers 07G,16,9,1,6,40,29,11,28
+2023/2024 Outdoor,U17 Girls,3,Calgary SWU 07G,16,7,1,8,25,40,-15,22
+2023/2024 Outdoor,U17 Girls,4,Edmonton Scottish 07G,16,4,1,11,26,41,-15,13
+2023/2024 Outdoor,U17 Girls,5,Calgary Villains 07G,16,4,1,11,35,55,-20,13

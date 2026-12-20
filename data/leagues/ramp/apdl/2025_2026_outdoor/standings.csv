@@ -1,0 +1,67 @@
+season,group,position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+2025/2026 outdoor,U14 Boys,1,Edmonton BTB,21,18,1,2,97,25,72,55
+2025/2026 outdoor,U14 Boys,2,Edmonton Scottish,19,12,4,3,64,36,28,40
+2025/2026 outdoor,U14 Boys,3,Calgary Rangers,20,11,1,8,71,49,22,34
+2025/2026 outdoor,U14 Boys,4,New Frontier,20,10,2,8,65,39,26,32
+2025/2026 outdoor,U14 Boys,5,Calgary Villains,22,10,2,10,63,60,3,32
+2025/2026 outdoor,U14 Boys,6,Calgary Blizzard,19,9,3,7,57,41,16,30
+2025/2026 outdoor,U14 Boys,7,St Albert Impact,20,7,4,9,46,47,-1,25
+2025/2026 outdoor,U14 Boys,8,Calgary Foothills,19,6,4,9,43,47,-4,22
+2025/2026 outdoor,U14 Boys,9,Calgary SWU,19,4,3,12,46,73,-27,15
+2025/2026 outdoor,U14 Boys,10,Calgary MUSC,19,0,0,19,8,143,-135,0
+2025/2026 outdoor,U14 Girls,1,Calgary Foothills,20,18,0,2,86,12,74,54
+2025/2026 outdoor,U14 Girls,2,New Frontier,18,15,1,2,109,11,98,46
+2025/2026 outdoor,U14 Girls,3,Edmonton Scottish,19,13,2,4,73,24,49,41
+2025/2026 outdoor,U14 Girls,4,Calgary Rangers,18,9,2,7,52,42,10,29
+2025/2026 outdoor,U14 Girls,5,Edmonton BTB,17,8,0,9,43,36,7,24
+2025/2026 outdoor,U14 Girls,6,St Albert Impact,17,8,0,9,41,38,3,24
+2025/2026 outdoor,U14 Girls,7,Calgary Villains,17,3,1,13,22,60,-38,10
+2025/2026 outdoor,U14 Girls,8,Calgary Blizzard,16,1,1,14,8,67,-59,4
+2025/2026 outdoor,U14 Girls,9,Calgary MUSC,16,0,1,15,4,148,-144,1
+2025/2026 outdoor,U15 Boys,1,Edmonton BTB,19,16,1,2,86,14,72,49
+2025/2026 outdoor,U15 Boys,2,Calgary Foothills,19,14,1,4,54,28,26,43
+2025/2026 outdoor,U15 Boys,3,Calgary SWU,18,13,2,3,62,28,34,41
+2025/2026 outdoor,U15 Boys,4,Edmonton Scottish,18,13,1,4,46,20,26,40
+2025/2026 outdoor,U15 Boys,5,Calgary Villains,17,6,2,9,26,50,-24,20
+2025/2026 outdoor,U15 Boys,6,Calgary Rangers,18,5,2,11,41,38,3,17
+2025/2026 outdoor,U15 Boys,7,St Albert Impact,17,5,1,11,28,34,-6,16
+2025/2026 outdoor,U15 Boys,8,Calgary Blizzard,17,2,0,15,28,68,-40,6
+2025/2026 outdoor,U15 Boys,9,Calgary MUSC,17,1,0,16,9,100,-91,3
+2025/2026 outdoor,U15 Girls,1,Calgary Rangers,15,13,1,1,75,13,62,40
+2025/2026 outdoor,U15 Girls,2,St Albert Impact,14,11,1,2,55,18,37,34
+2025/2026 outdoor,U15 Girls,3,Calgary Foothills,14,9,0,5,39,13,26,27
+2025/2026 outdoor,U15 Girls,4,Edmonton BTB,14,6,1,7,24,30,-6,19
+2025/2026 outdoor,U15 Girls,5,Calgary Blizzard,13,3,3,7,14,30,-16,12
+2025/2026 outdoor,U15 Girls,6,Calgary Villains,13,1,2,10,9,49,-40,5
+2025/2026 outdoor,U15 Girls,7,Calgary SWU,13,1,0,12,5,68,-63,3
+2025/2026 outdoor,U16 Boys,1,Edmonton BTB,17,13,1,3,57,24,33,40
+2025/2026 outdoor,U16 Boys,2,Calgary Villains,15,8,3,4,39,27,12,27
+2025/2026 outdoor,U16 Boys,3,Calgary Foothills,16,8,2,6,32,25,7,26
+2025/2026 outdoor,U16 Boys,4,Calgary Blizzard.,15,8,1,6,35,31,4,25
+2025/2026 outdoor,U16 Boys,5,St Albert Impact,17,8,1,8,34,40,-6,25
+2025/2026 outdoor,U16 Boys,6,Calgary Rangers,15,4,2,9,29,30,-1,14
+2025/2026 outdoor,U16 Boys,7,Calgary SWU,16,3,5,8,27,42,-15,14
+2025/2026 outdoor,U16 Boys,8,Calgary MUSC,15,2,3,10,22,56,-34,9
+2025/2026 outdoor,U16 Girls,1,Calgary Blizzard,13,10,2,1,32,6,26,32
+2025/2026 outdoor,U16 Girls,2,Calgary Foothills,13,5,3,5,27,17,10,18
+2025/2026 outdoor,U16 Girls,3,Edmonton Scottish,11,6,0,5,20,16,4,18
+2025/2026 outdoor,U16 Girls,4,Calgary Villains,11,4,4,3,25,16,9,16
+2025/2026 outdoor,U16 Girls,5,Edmonton BTB,11,5,1,5,16,15,1,16
+2025/2026 outdoor,U16 Girls,6,Calgary Rangers,11,0,0,11,2,52,-50,0
+2025/2026 outdoor,U17 Boys,1,Edmonton BTB,17,13,0,4,45,19,26,39
+2025/2026 outdoor,U17 Boys,2,Calgary Foothills,19,10,5,4,41,28,13,35
+2025/2026 outdoor,U17 Boys,3,St Albert Impact,18,10,3,5,40,28,12,33
+2025/2026 outdoor,U17 Boys,4,Calgary Rangers,18,9,4,5,44,39,5,31
+2025/2026 outdoor,U17 Boys,5,Calgary MUSC,19,7,5,7,30,28,2,26
+2025/2026 outdoor,U17 Boys,6,Calgary Blizzard,18,8,1,9,35,38,-3,25
+2025/2026 outdoor,U17 Boys,7,Calgary SWU,17,4,4,9,15,25,-10,16
+2025/2026 outdoor,U17 Boys,8,Calgary Villains,17,4,2,11,31,44,-13,14
+2025/2026 outdoor,U17 Boys,9,Edmonton Scottish,17,1,4,12,9,41,-32,7
+2025/2026 outdoor,U17 Girls,1,Calgary Foothills,17,13,2,2,37,14,23,41
+2025/2026 outdoor,U17 Girls,2,St Albert Impact,16,12,1,3,58,17,41,37
+2025/2026 outdoor,U17 Girls,3,Calgary Rangers,17,10,1,6,53,24,29,31
+2025/2026 outdoor,U17 Girls,4,Edmonton BTB,16,8,1,7,30,20,10,25
+2025/2026 outdoor,U17 Girls,5,Calgary Villains,15,7,1,7,26,24,2,22
+2025/2026 outdoor,U17 Girls,6,Calgary Blizzard,15,4,2,9,22,37,-15,14
+2025/2026 outdoor,U17 Girls,7,Edmonton Scottish,15,3,2,10,19,33,-14,11
+2025/2026 outdoor,U17 Girls,8,Calgary SWU,15,1,0,14,3,79,-76,3

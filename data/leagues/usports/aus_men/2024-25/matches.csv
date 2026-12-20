@@ -1,0 +1,81 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-08-14,Laval,UNB,4,1,Final,non-conference
+2024-25,2024-08-16,Saint Mary's,Dalhousie,1,1,Final,non-conference
+2024-25,2024-08-16,McGill,Acadia,2,1,Final,non-conference
+2024-25,2024-08-17,StFX,Moncton,6,1,Final,non-conference
+2024-25,2024-08-18,Concordia,Acadia,3,1,Final,non-conference
+2024-25,2024-08-18,Dalhousie,Mount Allison,2,0,Final,non-conference
+2024-25,2024-08-18,Saint Mary's,Moncton,2,1,Final,non-conference
+2024-25,2024-08-19,UNB,Montreal,0,4,Final,non-conference
+2024-25,2024-08-19,Saint Mary's,Algoma,3,1,Final,non-conference
+2024-25,2024-08-20,Montreal,StFX,2,1,Final,non-conference
+2024-25,2024-08-20,Saint Mary's,Cape Breton,1,3,Final,non-conference
+2024-25,2024-08-21,UNB,StFX,1,2,Final,non-conference
+2024-25,2024-08-21,Dalhousie,Cape Breton,1,0,Final,non-conference
+2024-25,2024-08-22,Concordia,Memorial,0,2,Final,non-conference
+2024-25,2024-08-23,Dalhousie,Saint Mary's,2,3,Final,non-conference
+2024-25,2024-08-23,McGill,Memorial,1,1,Final,non-conference
+2024-25,2024-08-23,Acadia,Algoma,0,0,Final,non-conference
+2024-25,2024-08-24,UPEI,Holland College Hurricanes,3,0,Final,non-conference
+2024-25,2024-08-25,Moncton,UPEI,5,3,Final,non-conference
+2024-25,2024-08-26,Dalhousie,Mount Saint Vincent,7,1,Final,non-conference
+2024-25,2024-08-30,UNB,Cape Breton,3,0,Final - Forfeit Away,conference
+2024-25,2024-08-30,Mount Allison,Acadia,1,0,Final,conference
+2024-25,2024-08-30,UPEI,Memorial,2,1,Final,conference
+2024-25,2024-08-30,Saint Mary's,StFX,0,11,Final,conference
+2024-25,2024-08-31,Dalhousie,Moncton,1,1,Final,conference
+2024-25,2024-09-01,UPEI,Cape Breton,3,0,Final - Forfeit Away,conference
+2024-25,2024-09-01,Saint Mary's,Memorial,1,2,Final,conference
+2024-25,2024-09-01,UNB,Mount Allison,3,1,Final,conference
+2024-25,2024-09-01,Acadia,Moncton,1,1,Final,conference
+2024-25,2024-09-05,Moncton,Mount Allison,4,0,Final,conference
+2024-25,2024-09-06,Memorial,UNB,3,1,Final,conference
+2024-25,2024-09-07,UPEI,Saint Mary's,0,2,Final,conference
+2024-25,2024-09-07,Cape Breton,Dalhousie,0,3,Final - Forfeit Home,conference
+2024-25,2024-09-07,Memorial,UNB,1,1,Final,conference
+2024-25,2024-09-08,Moncton,UPEI,3,1,Final,conference
+2024-25,2024-09-08,Cape Breton,Acadia,0,3,Final - Forfeit Home,conference
+2024-25,2024-09-08,StFX,Dalhousie,1,1,Final,conference
+2024-25,2024-09-08,Mount Allison,Saint Mary's,0,3,Final,conference
+2024-25,2024-09-13,Moncton,Saint Mary's,2,3,Final,conference
+2024-25,2024-09-13,Acadia,Dalhousie,0,4,Final,conference
+2024-25,2024-09-13,StFX,Mount Allison,3,0,Final,conference
+2024-25,2024-09-14,Acadia,Memorial,2,1,Final,conference
+2024-25,2024-09-14,UNB,Saint Mary's,2,3,Final,conference
+2024-25,2024-09-14,Cape Breton,Mount Allison,0,3,Final - Forfeit Home,conference
+2024-25,2024-09-15,Dalhousie,Memorial,0,1,Final,conference
+2024-25,2024-09-15,UNB,Moncton,0,1,Final,conference
+2024-25,2024-09-15,UPEI,StFX,1,1,Final,conference
+2024-25,2024-09-19,Saint Mary's,Acadia,4,1,Final,conference
+2024-25,2024-09-21,UNB,UPEI,4,0,Final,conference
+2024-25,2024-09-21,Moncton,Cape Breton,3,0,Final - Forfeit Away,conference
+2024-25,2024-09-21,Dalhousie,StFX,1,2,Final,conference
+2024-25,2024-09-22,Saint Mary's,Dalhousie,3,0,Final,conference
+2024-25,2024-09-22,Mount Allison,UPEI,0,1,Final,conference
+2024-25,2024-09-22,Acadia,StFX,1,3,Final,conference
+2024-25,2024-09-26,Mount Allison,Moncton,1,0,Final,conference
+2024-25,2024-09-27,Acadia,UNB,4,4,Final,conference
+2024-25,2024-09-27,Cape Breton,Memorial,7,1,Final,conference
+2024-25,2024-09-28,StFX,Saint Mary's,5,0,Final,conference
+2024-25,2024-09-28,Dalhousie,UNB,5,2,Final,conference
+2024-25,2024-09-29,StFX,Memorial,3,1,Final,conference
+2024-25,2024-09-29,UPEI,Acadia,2,1,Final,conference
+2024-25,2024-09-29,Cape Breton,Saint Mary's,4,1,Final,conference
+2024-25,2024-10-04,Memorial,Moncton,1,0,Final,conference
+2024-25,2024-10-04,StFX,Acadia,4,1,Final,conference
+2024-25,2024-10-05,UPEI,Dalhousie,0,1,Final,conference
+2024-25,2024-10-05,Mount Allison,UNB,1,3,Final,conference
+2024-25,2024-10-05,Memorial,Moncton,1,0,Final,conference
+2024-25,2024-10-06,Saint Mary's,UPEI,4,1,Final,conference
+2024-25,2024-10-06,Cape Breton,Acadia,4,0,Final,conference
+2024-25,2024-10-06,Mount Allison,Dalhousie,0,5,Final,conference
+2024-25,2024-10-09,StFX,Cape Breton,1,2,Final,conference
+2024-25,2024-10-16,Moncton,UNB,1,1,Final,conference
+2024-25,2024-10-18,Memorial,Mount Allison,3,0,Final,conference
+2024-25,2024-10-18,Dalhousie,Cape Breton,0,1,Final,conference
+2024-25,2024-10-18,Acadia,UPEI,3,1,Final,conference
+2024-25,2024-10-18,Moncton,StFX,0,1,Final,conference
+2024-25,2024-10-19,Memorial,Mount Allison,5,1,Final,conference
+2024-25,2024-10-19,Saint Mary's,Cape Breton,1,2,Final,conference
+2024-25,2024-10-19,Dalhousie,UPEI,4,0,Final,conference
+2024-25,2024-10-19,UNB,StFX,2,2,Final,conference

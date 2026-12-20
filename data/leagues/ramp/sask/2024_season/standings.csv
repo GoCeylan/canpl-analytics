@@ -1,0 +1,116 @@
+season,group,position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+2024 Season,PSL U13 Boys,1,FCR BlueStars,6,4,0,2,23,13,10,12
+2024 Season,PSL U13 Boys,2,QC United,8,3,1,4,19,22,-3,10
+2024 Season,PSL U13 Boys,3,ASTRA Soccer Academy,10,3,1,6,27,38,-11,10
+2024 Season,PSL U13 Boys,4,Forge FC,4,3,0,1,14,10,4,9
+2024 Season,PSL U13 Girls,1,Aurora Rangers,13,13,0,0,52,8,44,39
+2024 Season,PSL U13 Girls,2,FCR BlueStars,8,4,1,3,10,7,3,13
+2024 Season,PSL U13 Girls,3,Hollandia United U13G,10,2,3,5,7,10,-3,9
+2024 Season,PSL U13 Girls,4,ASTRA Soccer Academy,4,1,0,3,4,13,-9,3
+2024 Season,PSL U13 Girls,5,Forge FC,5,0,1,4,2,19,-17,1
+2024 Season,PSL U13 Girls,6,QC United,6,0,1,5,2,20,-18,1
+2024 Season,PSL U15 Boys,1,QC United,10,8,1,1,27,11,16,25
+2024 Season,PSL U15 Boys,2,Saskatoon Alliance Blue,10,7,1,2,27,6,21,22
+2024 Season,PSL U15 Boys,3,ASTRA Soccer Academy,10,5,2,3,22,14,8,17
+2024 Season,PSL U15 Boys,4,FCR BlueStars,10,4,2,4,20,15,5,14
+2024 Season,PSL U15 Boys,5,Saskatoon Alliance Black,10,1,1,8,6,25,-19,4
+2024 Season,PSL U15 Boys,6,Forge FC,10,1,1,8,10,41,-31,4
+2024 Season,PSL U15 Boys,7,1st Place,1,1,0,0,2,0,2,3
+2024 Season,PSL U15 Boys,8,Winner of Game 432,1,1,0,0,3,2,1,3
+2024 Season,PSL U15 Boys,9,3rd Place,1,1,0,0,1,0,1,3
+2024 Season,PSL U15 Boys,10,Winner of Game 431,1,0,0,1,2,3,-1,0
+2024 Season,PSL U15 Boys,11,2nd Place,1,0,0,1,0,1,-1,0
+2024 Season,PSL U15 Boys,12,4th Place,1,0,0,1,0,2,-2,0
+2024 Season,PSL U15 Girls,1,Saskatoon Alliance Black,8,6,1,1,27,7,20,19
+2024 Season,PSL U15 Girls,2,FCR BlueStars,8,4,3,1,20,12,8,15
+2024 Season,PSL U15 Girls,3,Saskatoon Alliance Blue,8,3,2,3,18,12,6,11
+2024 Season,PSL U15 Girls,4,Prince Albert Celtic,8,2,2,4,15,17,-2,8
+2024 Season,PSL U15 Girls,5,1st Place,1,1,0,0,3,2,1,3
+2024 Season,PSL U15 Girls,6,QC United,8,1,0,7,5,37,-32,3
+2024 Season,PSL U15 Girls,7,2nd Place,1,0,1,0,1,1,0,1
+2024 Season,PSL U15 Girls,8,3rd Place,1,0,1,0,1,1,0,1
+2024 Season,PSL U15 Girls,9,Winner of Game 321,1,0,0,1,2,3,-1,0
+2024 Season,PSL U17 Boys,1,Saskatoon Alliance Blue,8,8,0,0,39,6,33,24
+2024 Season,PSL U17 Boys,2,FCR BlueStars,8,4,2,2,18,13,5,14
+2024 Season,PSL U17 Boys,3,ASTRA Soccer Academy,8,3,1,4,8,17,-9,10
+2024 Season,PSL U17 Boys,4,Forge FC,8,2,1,5,12,22,-10,7
+2024 Season,PSL U17 Boys,5,1st Place,1,1,0,0,3,0,3,3
+2024 Season,PSL U17 Boys,6,2nd Place,1,1,0,0,2,0,2,3
+2024 Season,PSL U17 Boys,7,Saskatoon Alliance Black,8,1,0,7,4,23,-19,3
+2024 Season,PSL U17 Boys,8,3rd Place,1,0,0,1,0,2,-2,0
+2024 Season,PSL U17 Boys,9,Winner of Game 621,1,0,0,1,0,3,-3,0
+2024 Season,PSL U17 Girls,1,QC United,8,4,3,1,21,11,10,15
+2024 Season,PSL U17 Girls,2,Saskatoon Alliance,8,4,3,1,14,6,8,15
+2024 Season,PSL U17 Girls,3,FCR BlueStars,8,4,2,2,19,17,2,14
+2024 Season,PSL U17 Girls,4,Forge FC,8,2,2,4,15,19,-4,8
+2024 Season,PSL U17 Girls,5,Winner of Game 521,1,1,0,0,1,0,1,3
+2024 Season,PSL U17 Girls,6,ASTRA Soccer Academy,8,1,0,7,7,23,-16,3
+2024 Season,PSL U17 Girls,7,2nd Place,1,0,1,0,2,2,0,1
+2024 Season,PSL U17 Girls,8,3rd Place,1,0,1,0,2,2,0,1
+2024 Season,PSL U17 Girls,9,1st Place,1,0,0,1,0,1,-1,0
+2024 Season,U15 Boys,1,Prince Albert Celtic,2,2,0,0,5,2,3,6
+2024 Season,U15 Boys,2,Yorkton United FC - U15B,2,1,1,0,7,2,5,4
+2024 Season,U15 Boys,3,Aurora Celtics,2,1,1,0,5,0,5,4
+2024 Season,U15 Boys,4,Lakewood Revolution,2,1,1,0,5,1,4,4
+2024 Season,U15 Boys,5,BUFC U15B Leger,2,1,1,0,4,1,3,4
+2024 Season,U15 Boys,6,QC United (Filip),2,1,1,0,2,0,2,4
+2024 Season,U15 Boys,7,1st Pool B,1,1,0,0,5,0,5,3
+2024 Season,U15 Boys,8,1st Pool C,1,1,0,0,4,0,4,3
+2024 Season,U15 Boys,9,Winner of Game 211,1,1,0,0,4,1,3,3
+2024 Season,U15 Boys,10,3rd Pool D,1,1,0,0,3,0,3,3
+2024 Season,U15 Boys,11,3rd Pool A,1,1,0,0,2,1,1,3
+2024 Season,U15 Boys,12,Winner of Game 220,1,1,0,0,2,1,1,3
+2024 Season,U15 Boys,13,Humboldt U15 Hurricanes,2,1,0,1,4,4,0,3
+2024 Season,U15 Boys,14,FCR Whitecaps,2,0,2,0,2,2,0,2
+2024 Season,U15 Boys,15,1st Pool D,1,0,1,0,1,1,0,1
+2024 Season,U15 Boys,16,2nd Pool C,1,0,1,0,1,1,0,1
+2024 Season,U15 Boys,17,Winner of Game 301,1,0,1,0,1,1,0,1
+2024 Season,U15 Boys,18,Winner of Game 302,1,0,1,0,1,1,0,1
+2024 Season,U15 Boys,19,1st Pool A,1,0,1,0,0,0,0,1
+2024 Season,U15 Boys,20,2nd Pool B,1,0,1,0,0,0,0,1
+2024 Season,U15 Boys,21,Valley United U15B Rovers,2,0,1,1,1,5,-4,1
+2024 Season,U15 Boys,22,3rd Pool B,1,0,0,1,1,2,-1,0
+2024 Season,U15 Boys,23,Winner of Game 214,1,0,0,1,1,2,-1,0
+2024 Season,U15 Boys,24,Hollandia U15BB (Joslin),2,0,0,2,1,4,-3,0
+2024 Season,U15 Boys,25,Winner of Game 223,1,0,0,1,1,4,-3,0
+2024 Season,U15 Boys,26,3rd Pool C,1,0,0,1,0,3,-3,0
+2024 Season,U15 Boys,27,2nd Pool D,1,0,0,1,0,4,-4,0
+2024 Season,U15 Boys,28,2nd Pool A,1,0,0,1,0,5,-5,0
+2024 Season,U15 Boys,29,Meadow Lake Boreals,2,0,0,2,0,7,-7,0
+2024 Season,U15 Boys,30,U15BB Bilbao,2,0,0,2,1,9,-8,0
+2024 Season,U15 Girls,1,Aurora Eclipse,2,2,0,0,10,0,10,6
+2024 Season,U15 Girls,2,Aurora Concordes,2,1,1,0,3,1,2,4
+2024 Season,U15 Girls,3,Hollandia U15G Gorges,2,1,1,0,2,1,1,4
+2024 Season,U15 Girls,4,1st Place,1,1,0,0,5,0,5,3
+2024 Season,U15 Girls,5,4th Place,1,1,0,0,1,0,1,3
+2024 Season,U15 Girls,6,Winner of Game 225,1,1,0,0,1,0,1,3
+2024 Season,U15 Girls,7,2nd Place,1,0,1,0,0,0,0,1
+2024 Season,U15 Girls,8,3rd Place,1,0,1,0,0,0,0,1
+2024 Season,U15 Girls,9,5th Place,1,0,0,1,0,1,-1,0
+2024 Season,U15 Girls,10,Winner of Game 217,1,0,0,1,0,1,-1,0
+2024 Season,U15 Girls,11,Winner of Game 216,1,0,0,1,0,5,-5,0
+2024 Season,U15 Girls,12,FCR Pink Elites,2,0,0,2,0,6,-6,0
+2024 Season,U15 Girls,13,Battlefords United FC U15G,2,0,0,2,0,7,-7,0
+2024 Season,U17 Boys,1,FCR Gunners,2,2,0,0,10,0,10,6
+2024 Season,U17 Boys,2,FCR Wolves,2,1,1,0,5,0,5,4
+2024 Season,U17 Boys,3,1st Pool A,1,1,0,0,4,0,4,3
+2024 Season,U17 Boys,4,1st Pool B,1,1,0,0,4,0,4,3
+2024 Season,U17 Boys,5,3rd Pool A,1,1,0,0,4,0,4,3
+2024 Season,U17 Boys,6,Winner of Game 219,1,1,0,0,1,0,1,3
+2024 Season,U17 Boys,7,Humboldt U17 Hurricanes,2,0,2,0,0,0,0,2
+2024 Season,U17 Boys,8,Estevan Youth Soccer,2,0,1,1,1,6,-5,1
+2024 Season,U17 Boys,9,Forza Soccer,2,0,1,1,1,6,-5,1
+2024 Season,U17 Boys,10,Battlefords United FC U17B,2,0,1,1,0,5,-5,1
+2024 Season,U17 Boys,11,Winner of Game 222,1,0,0,1,0,1,-1,0
+2024 Season,U17 Boys,12,2nd Pool A,1,0,0,1,0,4,-4,0
+2024 Season,U17 Boys,13,2nd Pool B,1,0,0,1,0,4,-4,0
+2024 Season,U17 Boys,14,3rd Pool B,1,0,0,1,0,4,-4,0
+2024 Season,U19 Boys,1,SUSC Swansea,2,1,1,0,3,1,2,4
+2024 Season,U19 Boys,2,2nd Place,1,1,0,0,4,0,4,3
+2024 Season,U19 Boys,3,1st Place,1,1,0,0,3,0,3,3
+2024 Season,U19 Boys,4,Hollandia U19 BA Humm,2,1,0,1,3,3,0,3
+2024 Season,U19 Boys,5,Battlefords United FC U19B,2,0,1,1,0,2,-2,1
+2024 Season,U19 Boys,6,Winner of Game 303,1,0,0,1,0,3,-3,0
+2024 Season,U19 Boys,7,3rd Place,1,0,0,1,0,4,-4,0
+2024 Season,U19 Girls,1,Yorkton United FC - U19G,2,2,0,0,5,1,4,6
+2024 Season,U19 Girls,2,Lakewood Leones,2,0,0,2,1,5,-4,0

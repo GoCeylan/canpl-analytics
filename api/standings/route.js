@@ -1,4 +1,5 @@
 const { withMiddleware } = require('../lib/middleware.js');
+const L = require('../lib/leagues.js');
 const { readCsv } = require('../lib/data.js');
 const { CURRENT_SEASON, getOfficialStandings } = require('../lib/sdp.js');
 
@@ -38,6 +39,14 @@ async function standingsFor(season) {
 }
 
 async function standingsHandler(req, res, { track, errors, validateNumber }) {
+  const lg = L.leagueParam(req.query);
+  if (!lg.cpl) {
+    if (!lg.league) return L.unknownLeague(res, errors, lg.id);
+    const result = L.standings(lg.league, req.query.season);
+    if (!result.rows.length) return errors.notFound(res, `No standings for ${lg.id}${req.query.season ? ` ${req.query.season}` : ''}`);
+    track(200);
+    return res.status(200).json({ league: L.summary(lg.league), season: result.season, standings: result.rows, source: lg.league.source });
+  }
   const seasonCheck = validateNumber(req.query.season, 'season', 2019, CURRENT_SEASON);
   if (!seasonCheck.valid) return errors.badRequest(res, seasonCheck.error);
   if (seasonCheck.value) {

@@ -27,11 +27,10 @@ const handlers = {
   referees: require('./referees/route.js'),
   venues: require('./venues/route.js'),
   weather: require('./weather/route.js'),
-  odds: require('./odds/route.js'),
-  'odds-quotes': require('./odds-quotes/route.js'),
   seasons: require('./seasons/route.js'),
   health: require('./health/route.js'),
   analytics: require('./analytics/route.js'),
+  leagues: require('./leagues/route.js'),
 };
 
 module.exports = async function router(req, res) {

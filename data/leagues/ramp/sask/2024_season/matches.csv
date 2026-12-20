@@ -1,0 +1,388 @@
+season,division,date,time,home,away,home_goals,away_goals,status,venue
+2024 Season,PSL U13 Girls,2024-05-11,12:30 PM,FCR BlueStars,Hollandia United U13G,2,0,FINISHED,Mount Pleasant North 1
+2024 Season,PSL U15 Girls,2024-05-11,12:30 PM,Saskatoon Alliance Black,Prince Albert Celtic,3,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Boys,2024-05-11,12:30 PM,Saskatoon Alliance Blue,FCR BlueStars,7,1,FINISHED,Cherry Insurance Field
+2024 Season,PSL U13 Girls,2024-05-11,1:00 PM,QC United,ASTRA Soccer Academy,,,Scheduled,Horizon Station Park
+2024 Season,PSL U15 Boys,2024-05-11,2:00 PM,FCR BlueStars,ASTRA Soccer Academy,3,3,FINISHED,Mount Pleasant North
+2024 Season,PSL U13 Boys,2024-05-11,2:30 PM,QC United,ASTRA Soccer Academy,4,3,FINISHED,Horizon Station Park
+2024 Season,PSL U15 Girls,2024-05-11,2:30 PM,Saskatoon Alliance Blue,QC United,4,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Girls,2024-05-11,4:00 PM,FCR BlueStars,Saskatoon Alliance,0,4,FINISHED,Mount Pleasant North
+2024 Season,PSL U15 Boys,2024-05-11,4:30 PM,QC United,Saskatoon Alliance Blue,3,2,FINISHED,U of R Turf
+2024 Season,PSL U17 Girls,2024-05-11,6:00 PM,QC United,ASTRA Soccer Academy,4,1,FINISHED,U of R Turf
+2024 Season,PSL U13 Girls,2024-05-12,10:00 AM,QC United,Hollandia United U13G,,,Scheduled,Horizon Station Park
+2024 Season,PSL U13 Boys,2024-05-12,12:30 PM,FCR BlueStars,ASTRA Soccer Academy,1,3,FINISHED,Mount Pleasant North 1
+2024 Season,PSL U13 Girls,2024-05-12,12:30 PM,FCR BlueStars,ASTRA Soccer Academy,3,0,FINISHED,Mount Pleasant North 2
+2024 Season,PSL U15 Boys,2024-05-12,12:30 PM,FCR BlueStars,Saskatoon Alliance Blue,1,2,FINISHED,Mount Pleasant South
+2024 Season,PSL U15 Girls,2024-05-12,12:30 PM,Saskatoon Alliance Black,QC United,11,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Girls,2024-05-12,12:30 PM,Saskatoon Alliance Blue,Prince Albert Celtic,2,0,FINISHED,Cherry Insurance Field
+2024 Season,PSL U17 Boys,2024-05-12,2:00 PM,FCR BlueStars,ASTRA Soccer Academy,2,1,FINISHED,Mount Pleasant South
+2024 Season,PSL U17 Girls,2024-05-12,2:00 PM,FCR BlueStars,ASTRA Soccer Academy,4,1,FINISHED,Mount Pleasant North
+2024 Season,PSL U15 Boys,2024-05-12,4:00 PM,QC United,Saskatoon Alliance Black,2,0,FINISHED,U of R Turf
+2024 Season,PSL U17 Girls,2024-05-12,5:45 PM,QC United,Saskatoon Alliance,1,0,FINISHED,U of R Turf
+2024 Season,PSL U17 Boys,2024-05-13,6:30 PM,Saskatoon Alliance Black,ASTRA Soccer Academy,0,1,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Boys,2024-05-13,8:30 PM,Saskatoon Alliance Black,ASTRA Soccer Academy,0,2,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Girls,2024-05-21,6:00 PM,QC United,FCR BlueStars,,,Scheduled,Horizon Station Park
+2024 Season,PSL U13 Girls,2024-05-25,12:00 PM,Hollandia United U13G,Aurora Rangers,0,2,FINISHED,Morris T. Chernesky F04
+2024 Season,PSL U17 Girls,2024-05-25,12:00 PM,Forge FC,ASTRA Soccer Academy,3,0,FINISHED,Parkland Field
+2024 Season,PSL U13 Boys,2024-05-25,12:30 PM,FCR BlueStars,QC United,,,Scheduled,Mount Pleasant South 2
+2024 Season,PSL U13 Girls,2024-05-25,12:30 PM,FCR BlueStars,QC United,4,0,FINISHED,Mount Pleasant South 1
+2024 Season,PSL U15 Boys,2024-05-25,12:30 PM,Saskatoon Alliance Black,FCR BlueStars,0,2,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Boys,2024-05-25,2:00 PM,Forge FC,ASTRA Soccer Academy,,,Scheduled,Logan Green SW 2
+2024 Season,PSL U13 Girls,2024-05-25,2:00 PM,Forge FC,ASTRA Soccer Academy,,,Scheduled,Logan Green SW 1
+2024 Season,PSL U15 Boys,2024-05-25,2:00 PM,Forge FC,Saskatoon Alliance Blue,0,4,FINISHED,Parkland Field
+2024 Season,PSL U15 Girls,2024-05-25,2:00 PM,FCR BlueStars,Saskatoon Alliance Blue,3,2,FINISHED,Mount Pleasant South
+2024 Season,PSL U17 Girls,2024-05-25,2:30 PM,Saskatoon Alliance,QC United,2,2,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Girls,2024-05-25,4:00 PM,QC United,Prince Albert Celtic,0,2,FINISHED,U of R Turf
+2024 Season,PSL U17 Boys,2024-05-25,4:00 PM,FCR BlueStars,Saskatoon Alliance Blue,2,3,FINISHED,Mount Pleasant South
+2024 Season,PSL U17 Boys,2024-05-25,4:00 PM,Forge FC,ASTRA Soccer Academy,1,2,FINISHED,Parkland Field
+2024 Season,PSL U15 Boys,2024-05-25,5:30 PM,QC United,ASTRA Soccer Academy,2,1,FINISHED,U of R Turf
+2024 Season,PSL U13 Boys,2024-05-26,12:00 PM,ASTRA Soccer Academy,QC United,2,2,FINISHED,Morris T. Chernesky F04
+2024 Season,PSL U13 Girls,2024-05-26,12:00 PM,ASTRA Soccer Academy,QC United,,,Scheduled,Morris T. Chernesky F04
+2024 Season,PSL U15 Boys,2024-05-26,12:00 PM,Forge FC,QC United,1,3,FINISHED,Parkland Field
+2024 Season,PSL U13 Girls,2024-05-26,12:30 PM,FCR BlueStars,Aurora Rangers,0,3,FINISHED,Mount Pleasant North 2
+2024 Season,PSL U15 Boys,2024-05-26,12:30 PM,Saskatoon Alliance Blue,FCR BlueStars,3,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Boys,2024-05-26,1:00 PM,ASTRA Soccer Academy,Saskatoon Alliance Black,4,0,FINISHED,Umea 4
+2024 Season,PSL U13 Boys,2024-05-26,2:00 PM,Forge FC,FCR BlueStars,,,Scheduled,Logan Green SW 2
+2024 Season,PSL U13 Girls,2024-05-26,2:00 PM,Forge FC,Hollandia United U13G,,,Scheduled,Logan Green SW 1
+2024 Season,PSL U15 Girls,2024-05-26,2:00 PM,FCR BlueStars,Prince Albert Celtic,2,2,FINISHED,Mount Pleasant North
+2024 Season,PSL U17 Girls,2024-05-26,2:00 PM,Forge FC,Saskatoon Alliance,1,1,FINISHED,Parkland Field
+2024 Season,PSL U17 Girls,2024-05-26,3:00 PM,ASTRA Soccer Academy,QC United,2,1,FINISHED,Umea 4
+2024 Season,PSL U15 Girls,2024-05-26,4:00 PM,QC United,Saskatoon Alliance Blue,1,7,FINISHED,U of R Turf
+2024 Season,PSL U17 Boys,2024-05-26,4:00 PM,Forge FC,FCR BlueStars,2,2,FINISHED,Parkland Field
+2024 Season,PSL U15 Girls,2024-05-27,6:30 PM,Saskatoon Alliance Blue,Saskatoon Alliance Black,1,3,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Boys,2024-06-01,12:00 PM,ASTRA Soccer Academy,Forge FC,2,5,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-06-01,12:00 PM,ASTRA Soccer Academy,Forge FC,,,Scheduled,Forest Park F06 A
+2024 Season,PSL U13 Boys,2024-06-01,12:30 PM,FCR BlueStars,QC United,,,Scheduled,Full Field - AffinityPlex
+2024 Season,PSL U17 Boys,2024-06-01,1:00 PM,ASTRA Soccer Academy,Forge FC,0,4,FINISHED,Umea 4
+2024 Season,PSL U17 Girls,2024-06-01,2:00 PM,FCR BlueStars,QC United,2,7,FINISHED,Full Field - AffinityPlex
+2024 Season,PSL U17 Girls,2024-06-01,3:00 PM,ASTRA Soccer Academy,Forge FC,2,3,FINISHED,Umea 4
+2024 Season,PSL U13 Girls,2024-06-01,5:00 PM,Aurora Rangers,QC United,6,0,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-06-01,5:00 PM,Hollandia United U13G,Forge FC,2,0,FINISHED,Forest Park F06 A
+2024 Season,PSL U15 Boys,2024-06-01,7:30 PM,Saskatoon Alliance Blue,Forge FC,6,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Boys,2024-06-02,10:30 AM,QC United,Forge FC,2,3,FINISHED,Horizon Station Park
+2024 Season,PSL U17 Girls,2024-06-02,10:30 AM,FCR BlueStars,Forge FC,4,2,FINISHED,Leibel Field
+2024 Season,PSL U13 Girls,2024-06-02,12:00 PM,Aurora Rangers,Forge FC,6,1,FINISHED,Forest Park F06 A
+2024 Season,PSL U13 Girls,2024-06-02,12:00 PM,Hollandia United U13G,QC United,0,0,FINISHED,Forest Park F06 B
+2024 Season,PSL U17 Boys,2024-06-02,12:30 PM,FCR BlueStars,Forge FC,5,0,FINISHED,Leibel Field
+2024 Season,PSL U17 Boys,2024-06-02,1:00 PM,ASTRA Soccer Academy,Saskatoon Alliance Blue,0,4,FINISHED,Umea 4
+2024 Season,PSL U15 Boys,2024-06-02,4:30 PM,Saskatoon Alliance Black,Forge FC,2,4,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Boys,2024-06-03,6:15 PM,Saskatoon Alliance Blue,ASTRA Soccer Academy,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Boys,2024-06-06,6:30 PM,Saskatoon Alliance Blue,Saskatoon Alliance Black,6,1,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Boys,2024-06-06,7:30 PM,QC United,FCR BlueStars,1,0,FINISHED,U of R Turf
+2024 Season,PSL U15 Boys,2024-06-08,11:00 AM,ASTRA Soccer Academy,Saskatoon Alliance Black,2,0,FINISHED,Umea 4
+2024 Season,PSL U13 Girls,2024-06-08,12:00 PM,Aurora Rangers,ASTRA Soccer Academy,6,1,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-06-08,12:00 PM,Hollandia United U13G,FCR BlueStars,0,0,FINISHED,Forest Park F06 A
+2024 Season,PSL U17 Boys,2024-06-08,1:00 PM,ASTRA Soccer Academy,FCR BlueStars,0,0,FINISHED,Umea 4
+2024 Season,PSL U13 Boys,2024-06-08,1:30 PM,ASTRA Soccer Academy,FCR BlueStars,0,5,FINISHED,Forest Park F06 A
+2024 Season,PSL U15 Boys,2024-06-08,2:00 PM,Forge FC,FCR BlueStars,1,4,FINISHED,Parkland Field
+2024 Season,PSL U15 Boys,2024-06-08,2:30 PM,Saskatoon Alliance Blue,QC United,0,0,FINISHED,Forest Park 5
+2024 Season,PSL U15 Girls,2024-06-08,3:00 PM,Saskatoon Alliance Black,FCR BlueStars,1,2,FINISHED,Umea 4
+2024 Season,PSL U17 Girls,2024-06-08,5:00 PM,ASTRA Soccer Academy,Saskatoon Alliance,1,2,FINISHED,Umea 4
+2024 Season,PSL U15 Girls,2024-06-08,6:00 PM,Prince Albert Celtic,Saskatoon Alliance Blue,2,2,FINISHED,Kinsmen Park
+2024 Season,PSL U13 Girls,2024-06-09,12:00 PM,ASTRA Soccer Academy,Hollandia United U13G,,,Scheduled,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-06-09,12:00 PM,Aurora Rangers,FCR BlueStars,2,0,FINISHED,Forest Park F06 A
+2024 Season,PSL U15 Girls,2024-06-09,1:00 PM,Prince Albert Celtic,Saskatoon Alliance Black,1,2,FINISHED,Kinsmen Park
+2024 Season,PSL U15 Boys,2024-06-09,3:00 PM,ASTRA Soccer Academy,Forge FC,6,1,FINISHED,Umea 4
+2024 Season,PSL U15 Girls,2024-06-09,4:30 PM,Saskatoon Alliance Blue,FCR BlueStars,0,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Girls,2024-06-09,4:30 PM,Saskatoon Alliance,FCR BlueStars,1,1,FINISHED,Cherry Insurance Field
+2024 Season,PSL U15 Boys,2024-06-12,5:30 PM,FCR BlueStars,QC United,0,3,FINISHED,Leibel Field
+2024 Season,PSL U15 Girls,2024-06-13,7:30 PM,QC United,FCR BlueStars,0,5,FINISHED,U of R Turf
+2024 Season,U15 Boys,2024-06-14,12:30 PM,Lakewood Revolution,Valley United U15B Rovers,4,0,FINISHED,Cherry Insurance Field
+2024 Season,U17 Boys,2024-06-14,12:45 PM,FCR Wolves,Battlefords United FC U17B,5,0,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,1:45 PM,Hollandia U15BB (Joslin),Prince Albert Celtic,0,2,FINISHED,Cherry Insurance Field
+2024 Season,U15 Girls,2024-06-14,2:00 PM,Aurora Concordes,Hollandia U15G Gorges,1,1,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,3:00 PM,Aurora Celtics,Meadow Lake Boreals,5,0,FINISHED,Cherry Insurance Field
+2024 Season,U17 Boys,2024-06-14,3:15 PM,Forza Soccer,FCR Gunners,0,5,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,4:15 PM,U15BB Bilbao,Yorkton United FC - U15B,1,6,FINISHED,Cherry Insurance Field
+2024 Season,U19 Boys,2024-06-14,4:30 PM,SUSC Swansea,Hollandia U19 BA Humm,3,1,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,5:30 PM,Lakewood Revolution,FCR Whitecaps,1,1,FINISHED,Cherry Insurance Field
+2024 Season,U15 Girls,2024-06-14,5:45 PM,Aurora Eclipse,Battlefords United FC U15G,5,0,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,6:45 PM,Hollandia U15BB (Joslin),Humboldt U15 Hurricanes,1,2,FINISHED,Cherry Insurance Field
+2024 Season,U15 Girls,2024-06-14,7:00 PM,Hollandia U15G Gorges,FCR Pink Elites,1,0,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,8:00 PM,Aurora Celtics,QC United (Filip),0,0,FINISHED,Cherry Insurance Field
+2024 Season,U17 Boys,2024-06-14,8:15 PM,Humboldt U17 Hurricanes,FCR Wolves,0,0,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-14,9:15 PM,U15BB Bilbao,BUFC U15B Leger,0,3,FINISHED,Cherry Insurance Field
+2024 Season,U17 Boys,2024-06-14,9:30 PM,Estevan Youth Soccer,Forza Soccer,1,1,FINISHED,Kinsmen Turf Field
+2024 Season,U11 Boys,2024-06-15,10:00 AM,BUFC U11 - Baptiste,SUSC West Ham,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Girls,2024-06-15,10:00 AM,Battlefords United FC U15G,Aurora Concordes,0,2,FINISHED,Forest Park 4
+2024 Season,U11 Boys,2024-06-15,10:30 AM,Forza Soccer,QC United (Erik),,,Scheduled,Arbor Creek F02 A
+2024 Season,U17 Boys,2024-06-15,10:30 AM,Humboldt U17 Hurricanes,Battlefords United FC U17B,0,0,FINISHED,Cherry Insurance Field
+2024 Season,U11 Girls,2024-06-15,10:45 AM,QC United,SUSC Cougars,,,Scheduled,Arbor Creek F02 B
+2024 Season,U17 Boys,2024-06-15,10:45 AM,Estevan Youth Soccer,FCR Gunners,0,5,FINISHED,Kinsmen Turf Field
+2024 Season,U19 Girls,2024-06-15,10:45 PM,Lakewood Leones,Yorkton United FC - U19G,0,2,FINISHED,Saskatoon Indoor Full Field
+2024 Season,U9,2024-06-15,11:00 AM,Aurora Helix,BUFC U9 - Nguyen,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-15,11:15 AM,Lakewood Sporting,Prince Albert Celtics White,,,Scheduled,Arbor Creek F02 A
+2024 Season,U15 Girls,2024-06-15,11:15 AM,FCR Pink Elites,Aurora Eclipse,0,5,FINISHED,Forest Park 4
+2024 Season,U11 Girls,2024-06-15,11:30 AM,Aquarius,Humboldt U11G Hurricanes,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-15,11:45 AM,Aurora Phoenix,BUFC U9 - Rask,,,Scheduled,Arbor Creek F02 C
+2024 Season,PSL U15 Boys,2024-06-15,12:00 PM,ASTRA Soccer Academy,QC United,4,2,FINISHED,Umea 4
+2024 Season,U11 Boys,2024-06-15,12:00 PM,PA Celtics Green,Branco,,,Scheduled,Arbor Creek F02 A
+2024 Season,U19 Boys,2024-06-15,12:00 PM,Hollandia U19 BA Humm,Battlefords United FC U19B,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,U11 Girls,2024-06-15,12:15 PM,Phantom Lake Lightning Bolts,SUSC Cougars,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Boys,2024-06-15,12:30 PM,3rd Pool A,3rd Pool B,2,1,FINISHED,Forest Park 4
+2024 Season,U9,2024-06-15,12:30 PM,Battlefords United FC U9,Forza Soccer,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-15,12:45 PM,BUFC U11 - Baptiste,Yorkton United FC - U11B,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-15,1:00 PM,BUFC U11 - Thiell,SUSC Crystals,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Boys,2024-06-15,1:15 PM,1st Pool A,2nd Pool B,0,0,FINISHED,Kinsmen Turf Field
+2024 Season,U9,2024-06-15,1:15 PM,Yorkton United FC - U9B,Aurora Helix,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-15,1:30 PM,BUFC U11 - Smith,SUSC West Ham,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-15,1:45 PM,Aquarius,BUFC U11 - Fehr/Graham,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Boys,2024-06-15,1:45 PM,3rd Pool C,3rd Pool D,0,3,FINISHED,Forest Park 4
+2024 Season,PSL U17 Boys,2024-06-15,2:00 PM,Forge FC,Saskatoon Alliance Blue,0,7,FINISHED,Parkland Field
+2024 Season,U9,2024-06-15,2:00 PM,BUFC U9 - Nguyen,Aurora Phoenix,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-15,2:15 PM,BUFC U11 - Spence,PA Celtics Green,,,Scheduled,Arbor Creek F02 A
+2024 Season,U19 Girls,2024-06-15,2:15 PM,Yorkton United FC - U19G,Lakewood Leones,3,1,FINISHED,Cherry Insurance Field
+2024 Season,U11 Girls,2024-06-15,2:30 PM,BUFC U11 - Thiell,Humboldt U11G Hurricanes,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Boys,2024-06-15,2:30 PM,1st Pool B,2nd Pool A,5,0,FINISHED,Kinsmen Turf Field
+2024 Season,U9,2024-06-15,2:45 PM,BUFC U9 - Rask,Forza Soccer,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-15,3:00 PM,QC United (Erik),Prince Albert Celtics White,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-15,3:15 PM,QC United,SUSC Crystals,,,Scheduled,Arbor Creek F02 B
+2024 Season,PSL U17 Boys,2024-06-15,3:30 PM,FCR BlueStars,Saskatoon Alliance Black,4,0,FINISHED,Leibel Field
+2024 Season,U15 Girls,2024-06-15,3:30 PM,4th Place,5th Place,1,0,FINISHED,Cherry Insurance Field
+2024 Season,U9,2024-06-15,3:30 PM,Battlefords United FC U9,Yorkton United FC - U9B,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-15,3:45 PM,QC United (Steven),Forza Soccer,,,Scheduled,Arbor Creek F02 A
+2024 Season,U15 Girls,2024-06-15,3:45 PM,2nd Place,3rd Place,0,0,FINISHED,Kinsmen Turf Field
+2024 Season,U11 Girls,2024-06-15,4:00 PM,Phantom Lake Lightning Bolts,BUFC U11 - Fehr/Graham,,,Scheduled,Arbor Creek F02 B
+2024 Season,U11 Boys,2024-06-15,4:30 PM,QC United (Tobi),Lakewood Sporting,,,Scheduled,Arbor Creek F02 A
+2024 Season,U17 Boys,2024-06-15,4:45 PM,1st Pool A,2nd Pool B,4,0,FINISHED,Cherry Insurance Field
+2024 Season,U15 Boys,2024-06-15,5:00 PM,1st Pool C,2nd Pool D,4,0,FINISHED,Kinsmen Turf Field
+2024 Season,U17 Boys,2024-06-15,5:30 PM,3rd Pool A,3rd Pool B,4,0,FINISHED,Forest Park 4
+2024 Season,U17 Boys,2024-06-15,6:00 PM,1st Pool B,2nd Pool A,4,0,FINISHED,Cherry Insurance Field
+2024 Season,U15 Boys,2024-06-15,6:15 PM,1st Pool D,2nd Pool C,1,1,FINISHED,Kinsmen Turf Field
+2024 Season,U15 Boys,2024-06-15,8:00 AM,FCR Whitecaps,Valley United U15B Rovers,1,1,FINISHED,Cherry Insurance Field
+2024 Season,U15 Boys,2024-06-15,8:15 AM,Humboldt U15 Hurricanes,Prince Albert Celtic,2,3,FINISHED,Kinsmen Turf Field
+2024 Season,U19 Boys,2024-06-15,8:30 PM,Battlefords United FC U19B,SUSC Swansea,0,0,FINISHED,Cherry Insurance Field
+2024 Season,U11 Boys,2024-06-15,9:00 AM,BUFC U11 - Smith,QC United (Tobi),,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Boys,2024-06-15,9:15 AM,Branco,Yorkton United FC - U11B,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Boys,2024-06-15,9:15 AM,BUFC U15B Leger,Yorkton United FC - U15B,1,1,FINISHED,Cherry Insurance Field
+2024 Season,U15 Boys,2024-06-15,9:30 AM,QC United (Filip),Meadow Lake Boreals,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,U11 Boys,2024-06-15,9:45 AM,BUFC U11 - Spence,QC United (Steven),,,Scheduled,Arbor Creek F02 A
+2024 Season,U9,2024-06-16,10:00 AM,Aurora Helix,BUFC U9 - Rask,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-16,10:15 AM,BUFC U11 - Spence,Yorkton United FC - U11B,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-16,10:30 AM,QC United,BUFC U11 - Thiell,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-16,10:45 AM,Battlefords United FC U9,Aurora Phoenix,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-16,11:00 AM,SUSC West Ham,QC United (Erik),,,Scheduled,Arbor Creek F02 A
+2024 Season,U15 Girls,2024-06-16,11:00 AM,Winner of Game 225,Winner of Game 217,1,0,FINISHED,Cherry Insurance Field
+2024 Season,U11 Girls,2024-06-16,11:15 AM,BUFC U11 - Fehr/Graham,SUSC Cougars,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-16,11:30 AM,BUFC U9 - Nguyen,Yorkton United FC - U9B,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-16,11:45 AM,QC United (Steven),Yorkton United FC - U11B,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-16,12:00 PM,SUSC Crystals,Humboldt U11G Hurricanes,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-16,12:15 PM,Battlefords United FC U9,Aurora Helix,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-16,12:30 PM,QC United (Tobi),BUFC U11 - Baptiste,,,Scheduled,Arbor Creek F02 A
+2024 Season,U15 Boys,2024-06-16,12:30 PM,Winner of Game 301,Winner of Game 302,1,1,FINISHED,Cherry Insurance Field
+2024 Season,U11 Girls,2024-06-16,12:45 PM,QC United,Phantom Lake Lightning Bolts,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-16,1:00 PM,BUFC U9 - Nguyen,Forza Soccer,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-16,1:15 PM,BUFC U11 - Smith,Forza Soccer,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-16,1:30 PM,BUFC U11 - Thiell,SUSC Cougars,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-16,1:45 PM,BUFC U9 - Rask,Yorkton United FC - U9B,,,Scheduled,Arbor Creek F02 C
+2024 Season,PSL U17 Boys,2024-06-16,2:00 PM,Forge FC,Saskatoon Alliance Black,1,3,FINISHED,Parkland Field
+2024 Season,U11 Boys,2024-06-16,2:00 PM,PA Celtics Green,Lakewood Sporting,,,Scheduled,Arbor Creek F02 A
+2024 Season,U19 Boys,2024-06-16,2:00 PM,1st Place,Winner of Game 303,3,0,FINISHED,Cherry Insurance Field
+2024 Season,U11 Girls,2024-06-16,2:15 PM,BUFC U11 - Fehr/Graham,Humboldt U11G Hurricanes,,,Scheduled,Arbor Creek F02 B
+2024 Season,U11 Boys,2024-06-16,2:45 PM,Branco,Prince Albert Celtics White,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Girls,2024-06-16,3:00 PM,SUSC Crystals,Aquarius,,,Scheduled,Arbor Creek F02 B
+2024 Season,U11 Boys,2024-06-16,3:30 PM,BUFC U11 - Spence,SUSC West Ham,,,Scheduled,Arbor Creek F02 A
+2024 Season,U15 Girls,2024-06-16,7:15 AM,1st Place,Winner of Game 216,5,0,FINISHED,Kinsmen Turf Field
+2024 Season,U11 Boys,2024-06-16,8:00 AM,QC United (Tobi),Prince Albert Celtics White,,,Scheduled,Arbor Creek F02 A
+2024 Season,U15 Boys,2024-06-16,8:00 AM,Winner of Game 211,Winner of Game 223,4,1,FINISHED,Cherry Insurance Field
+2024 Season,U11 Boys,2024-06-16,8:15 AM,QC United (Erik),Branco,,,Scheduled,Arbor Creek F02 B
+2024 Season,U15 Boys,2024-06-16,8:15 AM,Winner of Game 220,Winner of Game 214,2,1,FINISHED,Kinsmen Turf Field
+2024 Season,U11 Boys,2024-06-16,8:45 AM,BUFC U11 - Baptiste,Forza Soccer,,,Scheduled,Arbor Creek F02 A
+2024 Season,U11 Boys,2024-06-16,9:00 AM,QC United (Steven),PA Celtics Green,,,Scheduled,Arbor Creek F02 B
+2024 Season,U9,2024-06-16,9:15 AM,Forza Soccer,Aurora Phoenix,,,Scheduled,Arbor Creek F02 C
+2024 Season,U11 Boys,2024-06-16,9:30 AM,BUFC U11 - Smith,Lakewood Sporting,,,Scheduled,Arbor Creek F02 A
+2024 Season,U19 Boys,2024-06-16,9:30 AM,2nd Place,3rd Place,4,0,FINISHED,Cherry Insurance Field
+2024 Season,U11 Girls,2024-06-16,9:45 AM,Aquarius,Phantom Lake Lightning Bolts,,,Scheduled,Arbor Creek F02 B
+2024 Season,U17 Boys,2024-06-16,9:45 AM,Winner of Game 219,Winner of Game 222,1,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Boys,2024-06-17,5:00 PM,ASTRA Soccer Academy,Saskatoon Alliance Blue,2,1,FINISHED,Umea 4
+2024 Season,PSL U15 Girls,2024-06-17,9:00 PM,Saskatoon Alliance Black,Saskatoon Alliance Blue,3,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Boys,2024-06-19,5:30 PM,Saskatoon Alliance Black,Saskatoon Alliance Blue,0,3,FINISHED,Cherry Insurance Field
+2024 Season,PSL U15 Girls,2024-06-19,6:15 PM,FCR BlueStars,QC United,1,2,FINISHED,Mosaic Stadium
+2024 Season,PSL U13 Boys,2024-06-22,12:00 PM,Forge FC,FCR BlueStars,,,Scheduled,Logan Green SW 2
+2024 Season,PSL U13 Girls,2024-06-22,12:00 PM,Forge FC,Aurora Rangers,0,6,FINISHED,Logan Green SW 1
+2024 Season,PSL U15 Girls,2024-06-22,2:00 PM,Prince Albert Celtic,FCR BlueStars,3,5,FINISHED,Kinsmen Park
+2024 Season,PSL U17 Girls,2024-06-22,2:00 PM,Forge FC,FCR BlueStars,2,4,FINISHED,Parkland Field
+2024 Season,PSL U17 Boys,2024-06-22,2:30 PM,Saskatoon Alliance Black,Forge FC,0,2,FINISHED,Cherry Insurance Field
+2024 Season,PSL U17 Boys,2024-06-22,2:30 PM,Saskatoon Alliance Blue,ASTRA Soccer Academy,6,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Boys,2024-06-22,4:00 PM,Forge FC,ASTRA Soccer Academy,1,1,FINISHED,Parkland Field
+2024 Season,PSL U15 Boys,2024-06-22,4:30 PM,Saskatoon Alliance Black,QC United,1,5,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Boys,2024-06-22,5:30 PM,Forge FC,QC United,,,Scheduled,Logan Green SW 2
+2024 Season,PSL U13 Girls,2024-06-22,5:30 PM,Forge FC,FCR BlueStars,,,Scheduled,Logan Green SW 1
+2024 Season,PSL U17 Girls,2024-06-22,6:30 PM,Saskatoon Alliance,ASTRA Soccer Academy,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Boys,2024-06-23,10:30 AM,QC United,FCR BlueStars,2,6,FINISHED,Horizon Station Park
+2024 Season,PSL U15 Boys,2024-06-23,11:00 AM,ASTRA Soccer Academy,FCR BlueStars,1,2,FINISHED,Umea 4
+2024 Season,PSL U13 Girls,2024-06-23,12:00 PM,ASTRA Soccer Academy,Aurora Rangers,1,3,FINISHED,Forest Park F06 A
+2024 Season,PSL U17 Girls,2024-06-23,1:00 PM,ASTRA Soccer Academy,FCR BlueStars,0,4,FINISHED,Umea 4
+2024 Season,PSL U13 Boys,2024-06-23,2:00 PM,Forge FC,ASTRA Soccer Academy,,,Scheduled,Logan Green SW 2
+2024 Season,PSL U13 Girls,2024-06-23,2:00 PM,Forge FC,QC United,,,Scheduled,Logan Green SW 1
+2024 Season,PSL U15 Boys,2024-06-23,2:00 PM,Forge FC,Saskatoon Alliance Black,0,2,FINISHED,Parkland Field
+2024 Season,PSL U17 Boys,2024-06-23,3:30 PM,Saskatoon Alliance Blue,Forge FC,3,2,FINISHED,Cherry Insurance Field
+2024 Season,PSL U17 Girls,2024-06-23,4:00 PM,Forge FC,QC United,1,3,FINISHED,Parkland Field
+2024 Season,PSL U15 Boys,2024-06-24,6:30 PM,Saskatoon Alliance Blue,Saskatoon Alliance Black,4,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Girls,2024-06-27,7:30 PM,QC United,FCR BlueStars,0,0,FINISHED,U of R Turf
+2024 Season,PSL U15 Boys,2024-07-03,6:00 PM,Saskatoon Alliance Black,Saskatoon Alliance Blue,0,3,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Girls,2024-07-06,12:00 PM,ASTRA Soccer Academy,FCR BlueStars,,,Scheduled,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-07-06,12:00 PM,Hollandia United U13G,Aurora Rangers,2,3,FINISHED,Forest Park F06 A
+2024 Season,PSL U13 Girls,2024-07-06,1:00 PM,QC United,Forge FC,,,Scheduled,Horizon Station Park
+2024 Season,PSL U13 Boys,2024-07-06,1:30 PM,ASTRA Soccer Academy,FCR BlueStars,6,3,FINISHED,Forest Park F06 A
+2024 Season,PSL U15 Girls,2024-07-06,2:00 PM,FCR BlueStars,Saskatoon Alliance Black,2,2,FINISHED,Mount Pleasant South
+2024 Season,PSL U15 Girls,2024-07-06,2:00 PM,Prince Albert Celtic,QC United,5,1,FINISHED,Kinsmen Park
+2024 Season,PSL U13 Boys,2024-07-06,2:30 PM,QC United,Forge FC,0,1,FINISHED,Horizon Station Park
+2024 Season,PSL U15 Boys,2024-07-06,4:00 PM,FCR BlueStars,Forge FC,7,0,FINISHED,Mount Pleasant South
+2024 Season,PSL U17 Girls,2024-07-06,4:30 PM,Saskatoon Alliance,Forge FC,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Girls,2024-07-07,10:00 AM,QC United,Aurora Rangers,2,5,FINISHED,Horizon Station Park
+2024 Season,PSL U13 Boys,2024-07-07,11:30 AM,QC United,ASTRA Soccer Academy,5,3,FINISHED,Horizon Station Park
+2024 Season,PSL U13 Girls,2024-07-07,12:00 PM,Hollandia United U13G,ASTRA Soccer Academy,1,2,FINISHED,Forest Park F06 A
+2024 Season,PSL U15 Girls,2024-07-07,12:00 PM,QC United,Saskatoon Alliance Black,1,2,FINISHED,Realtors East Athletic Field
+2024 Season,PSL U13 Boys,2024-07-07,12:30 PM,FCR BlueStars,Forge FC,,,Scheduled,Leibel Field North
+2024 Season,PSL U13 Girls,2024-07-07,12:30 PM,FCR BlueStars,Forge FC,,,Scheduled,Leibel Field South
+2024 Season,PSL U15 Boys,2024-07-07,2:00 PM,FCR BlueStars,Saskatoon Alliance Black,1,1,FINISHED,Leibel Field
+2024 Season,PSL U15 Boys,2024-07-07,2:00 PM,QC United,Forge FC,6,2,FINISHED,Realtors East Athletic Field
+2024 Season,PSL U17 Boys,2024-07-07,2:30 PM,Saskatoon Alliance Black,FCR BlueStars,0,2,FINISHED,Cherry Insurance Field
+2024 Season,PSL U17 Girls,2024-07-07,4:00 PM,QC United,Forge FC,3,3,FINISHED,Realtors East Athletic Field
+2024 Season,PSL U13 Boys,2024-07-13,10:00 AM,ASTRA Soccer Academy,FCR BlueStars,1,5,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Boys,2024-07-13,10:00 AM,Forge FC,QC United,,,Scheduled,Forest Park F06 A
+2024 Season,PSL U13 Girls,2024-07-13,11:30 AM,Aurora Rangers,QC United,3,0,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-07-13,11:30 AM,Hollandia United U13G,Forge FC,0,0,FINISHED,Forest Park F06 A
+2024 Season,PSL U15 Girls,2024-07-13,12:30 PM,2nd Place,3rd Place,1,1,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U17 Girls,2024-07-13,12:30 PM,2nd Place,3rd Place,2,2,FINISHED,Cherry Insurance Field
+2024 Season,PSL U13 Girls,2024-07-13,1:00 PM,ASTRA Soccer Academy,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2024 Season,PSL U15 Boys,2024-07-13,2:30 PM,1st Place,4th Place,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U15 Boys,2024-07-13,2:30 PM,2nd Place,3rd Place,0,1,FINISHED,Cherry Insurance Field
+2024 Season,PSL U13 Boys,2024-07-13,3:00 PM,ASTRA Soccer Academy,Forge FC,6,5,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Boys,2024-07-13,3:00 PM,QC United,FCR BlueStars,1,3,FINISHED,Forest Park F06 A
+2024 Season,PSL U13 Girls,2024-07-13,4:30 PM,Hollandia United U13G,QC United,2,0,FINISHED,Forest Park F06 A
+2024 Season,PSL U17 Boys,2024-07-13,4:30 PM,2nd Place,3rd Place,2,0,FINISHED,Kinsmen Turf Field
+2024 Season,PSL U13 Girls,2024-07-13,6:00 PM,ASTRA Soccer Academy,Forge FC,,,Scheduled,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-07-13,6:00 PM,Aurora Rangers,FCR BlueStars,2,0,FINISHED,Forest Park F06 A
+2024 Season,PSL U13 Boys,2024-07-14,10:00 AM,ASTRA Soccer Academy,QC United,1,3,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Boys,2024-07-14,10:00 AM,Forge FC,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2024 Season,PSL U13 Girls,2024-07-14,11:30 AM,Aurora Rangers,Forge FC,5,1,FINISHED,Forest Park F06 B
+2024 Season,PSL U13 Girls,2024-07-14,11:30 AM,Hollandia United U13G,FCR BlueStars,0,1,FINISHED,Forest Park F06 A
+2024 Season,PSL U13 Girls,2024-07-14,1:00 PM,ASTRA Soccer Academy,QC United,,,Scheduled,Forest Park F06 A
+2024 Season,PSL U15 Boys,2024-07-20,12:00 PM,Winner of Game 431,Winner of Game 432,2,3,FINISHED,Leibel Field
+2024 Season,PSL U17 Girls,2024-07-20,2:30 PM,1st Place,Winner of Game 521,0,1,FINISHED,Leibel Field
+2024 Season,PSL U17 Boys,2024-07-20,5:00 PM,1st Place,Winner of Game 621,3,0,FINISHED,Leibel Field
+2024 Season,PSL U15 Girls,2024-07-20,9:30 AM,1st Place,Winner of Game 321,3,2,FINISHED,Leibel Field
+2024 Season,Male Competition,2024-07-22,10:00 AM,South West,Rivers West,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-22,1:00 PM,Prairie Central,Lakeland,,,Scheduled,VLA Central
+2024 Season,Male Competition,2024-07-22,1:00 PM,South East,North,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-22,2:30 PM,Parkland Valley,Rivers West,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-22,5:30 PM,Regina,Prairie Central,,,Scheduled,VLA Central
+2024 Season,Male Competition,2024-07-22,5:30 PM,Saskatoon,South East,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-22,7:00 PM,South West,Parkland Valley,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-22,8:30 AM,Regina,Lakeland,,,Scheduled,VLA Central
+2024 Season,Male Competition,2024-07-22,8:30 AM,Saskatoon,North,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-23,10:30 AM,4th Overall,5th Overall,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-23,3:00 PM,2nd Overall,Winner of Game 10,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-23,3:00 PM,7th Overall,9th Overall,,,Scheduled,VLA Central
+2024 Season,Male Competition,2024-07-23,4:30 PM,1st Overall,Winner of Game 12,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-23,4:30 PM,Loser of Game 10,Loser of Game 12,,,Scheduled,VLA Central
+2024 Season,Male Competition,2024-07-23,9:00 AM,3rd Overall,6th Overall,,,Scheduled,VLA West
+2024 Season,Male Competition,2024-07-23,9:00 AM,7th Overall,8th Overall,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-25,10:00 AM,Lakeland,Prairie Central,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-25,1:00 PM,Rivers West,Parkland Valley,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-25,1:00 PM,South West,North,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-25,2:30 PM,South East,Prairie Central,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-25,5:30 PM,Regina,South West,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-25,5:30 PM,Saskatoon,Rivers West,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-25,7:00 PM,Lakeland,South East,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-25,8:30 AM,Regina,North,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-25,8:30 AM,Saskatoon,Parkland Valley,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-26,10:30 AM,4th Overall,5th Overall,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-26,3:00 PM,2nd Overall,Winner of Game 10,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-26,3:00 PM,7th Overall,9th Overall,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-26,4:30 PM,1st Overall,Winner of Game 12,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-26,4:30 PM,Loser of Game 10,Loser of Game 12,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-26,9:00 AM,3rd Overall,6th Overall,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-26,9:00 AM,7th Overall,8th Overall,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-27,10:00 AM,8th Overall,9th Overall,,,Scheduled,VLA Central
+2024 Season,Female Competition,2024-07-27,10:00 AM,Loser of Game 15,Loser of Game 13,,,Scheduled,VLA West
+2024 Season,Female Competition,2024-07-27,11:30 AM,Winner of Game 13,Winner of Game 15,,,Scheduled,VLA West
+2024 Season,U17 Girls,2024-08-12,10:30 AM,Big River,Prince Albert,,,Scheduled,
+2024 Season,U13 Boys,2024-08-12,11:00 AM,Woodland,File Hills,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-12,11:00 AM,Woodland,Beardys Okemasis,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-12,11:15 AM,Woodland,Beardys Okemasis,,,Scheduled,Churchill High School
+2024 Season,U15 Girls,2024-08-12,12:00 PM,Big River,File Hills,,,Scheduled,
+2024 Season,U13 Boys,2024-08-12,12:15 PM,Big River,Saskatoon,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Girls,2024-08-12,12:45 PM,Meadow Lake,Prince Albert,,,Scheduled,Churchill High School
+2024 Season,U13 Girls,2024-08-12,1:30 PM,Woodland,Yorkton,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Girls,2024-08-12,2:45 PM,Big River,Meadow Lake,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Girls,2024-08-12,4:00 PM,Beardys Okemasis,Prince Albert,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Girls,2024-08-12,5:15 PM,Yorkton,Touchwood,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-12,8:00 AM,Big River,Meadow Lake,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-12,8:15 AM,Big River,File Hills,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-12,8:30 AM,Beardys Okemasis,Onion Lake,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-12,9:00 AM,Woodland,Meadow Lake,,,Scheduled,
+2024 Season,U17 Boys,2024-08-12,9:30 AM,Prince Albert,Saskatoon,,,Scheduled,Morley Wilson Park
+2024 Season,U13 Boys,2024-08-12,9:45 AM,Prince Albert,Touchwood,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Boys,2024-08-12,9:45 AM,Meadow Lake,Prince Albert,,,Scheduled,Churchill High School
+2024 Season,U17 Girls,2024-08-13,10:30 AM,Yorkton,Big River,,,Scheduled,
+2024 Season,U13 Boys,2024-08-13,11:00 AM,Beardys Okemasis,Touchwood,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-13,11:00 AM,Saskatoon,Woodland,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-13,11:15 AM,Prince Albert,Woodland,,,Scheduled,Churchill High School
+2024 Season,U17 Girls,2024-08-13,12:00 PM,Meadow Lake,Saskatoon,,,Scheduled,
+2024 Season,U13 Boys,2024-08-13,12:15 PM,Prince Albert,Onion Lake,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-13,12:30 PM,Beardys Okemasis,Yorkton,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-13,12:45 PM,Beardys Okemasis,Yorkton,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-13,1:30 PM,Yorkton,File Hills,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-13,1:30 PM,Prince Albert,Yorkton,,,Scheduled,
+2024 Season,U15 Girls,2024-08-13,2:00 PM,Woodland,Big River,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Girls,2024-08-13,2:15 PM,File Hills,Meadow Lake,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-13,2:45 PM,Meadow Lake,Saskatoon,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Girls,2024-08-13,4:00 PM,Woodland,Touchwood,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Girls,2024-08-13,5:15 PM,Big River,Saskatoon,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Girls,2024-08-13,6:30 PM,Beardys Okemasis,File Hills,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-13,8:00 AM,Yorkton,Big River,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-13,8:15 AM,Yorkton,Big River,,,Scheduled,Churchill High School
+2024 Season,U13 Girls,2024-08-13,8:30 AM,Meadow Lake,Saskatoon,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-13,9:00 AM,Saskatoon,Woodland,,,Scheduled,
+2024 Season,U17 Boys,2024-08-13,9:30 AM,Meadow Lake,Prince Albert,,,Scheduled,Morley Wilson Park
+2024 Season,U13 Girls,2024-08-13,9:45 AM,Prince Albert,File Hills,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Boys,2024-08-13,9:45 AM,File Hills,Meadow Lake,,,Scheduled,Churchill High School
+2024 Season,U17 Girls,2024-08-14,10:30 AM,2nd in Pool B,3rd in Pool A,,,Scheduled,
+2024 Season,U13 Girls,2024-08-14,11:00 AM,2nd in Pool B,2nd in Pool C,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-14,11:00 AM,Woodland,Yorkton,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-14,11:15 AM,Woodland,Yorkton,,,Scheduled,Churchill High School
+2024 Season,U15 Girls,2024-08-14,12:00 PM,Prince Albert,Woodland,,,Scheduled,
+2024 Season,U13 Girls,2024-08-14,12:15 PM,3rd in Pool B,3rd in Pool C,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-14,12:30 PM,Prince Albert,Beardys Okemasis,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-14,12:45 PM,Meadow Lake,Beardys Okemasis,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-14,1:30 PM,Beardys Okemasis,Prince Albert,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Girls,2024-08-14,1:30 PM,Big River,Meadow Lake,,,Scheduled,
+2024 Season,U13 Boys,2024-08-14,2:45 PM,Touchwood,Onion Lake,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Boys,2024-08-14,4:00 PM,Woodland,Yorkton,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U13 Boys,2024-08-14,5:15 PM,Big River,Meadow Lake,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-14,8:00 AM,Big River,Prince Albert,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-14,8:15 AM,Big River,Meadow Lake,,,Scheduled,Churchill High School
+2024 Season,U13 Girls,2024-08-14,8:30 AM,3rd in Pool A,3rd in Pool B,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-14,9:00 AM,2nd in Pool A,3rd in Pool B,,,Scheduled,
+2024 Season,U17 Boys,2024-08-14,9:30 AM,Meadow Lake,Saskatoon,,,Scheduled,Morley Wilson Park
+2024 Season,U13 Girls,2024-08-14,9:45 AM,1st in Pool C,2nd in Pool A,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Boys,2024-08-14,9:45 AM,File Hills,Prince Albert,,,Scheduled,Churchill High School
+2024 Season,U17 Girls,2024-08-15,10:30 AM,Loser of Game 607,Loser of Game 608,,,Scheduled,
+2024 Season,U13 Girls,2024-08-15,11:00 AM,1st in Pool B,Winner of Game 211,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-15,11:00 AM,Big River,Beardys Okemasis,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-15,11:15 AM,File Hills,Woodland,,,Scheduled,Churchill High School
+2024 Season,U17 Girls,2024-08-15,12:00 PM,1st in Pool A,Winner of Game 608,,,Scheduled,
+2024 Season,U13 Boys,2024-08-15,12:15 PM,1st in Pool A,2nd in Pool C,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Boys,2024-08-15,12:30 PM,Meadow Lake,Woodland,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-15,12:45 PM,Prince Albert,Yorkton,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-15,1:30 PM,1st in Pool B,1st in Pool C,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-15,1:30 PM,1st in Pool B,Winner of Game 607,,,Scheduled,
+2024 Season,U17 Boys,2024-08-15,2:00 PM,Saskatoon,Yorkton,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Girls,2024-08-15,2:15 PM,Big River,Prince Albert,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-15,2:45 PM,3rd in Pool A,3rd in Pool B,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Girls,2024-08-15,3:00 PM,File Hills,Woodland,,,Scheduled,
+2024 Season,U13 Girls,2024-08-15,8:30 AM,3rd in Pool A,3rd in Pool C,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Girls,2024-08-15,9:00 AM,Prince Albert,File Hills,,,Scheduled,
+2024 Season,U15 Girls,2024-08-15,9:30 AM,Meadow Lake,Woodland,,,Scheduled,Morley Wilson Park
+2024 Season,U13 Girls,2024-08-15,9:45 AM,1st in Pool A,Winner of Game 212,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U15 Boys,2024-08-15,9:45 AM,Big River,Beardys Okemasis,,,Scheduled,Churchill High School
+2024 Season,U13 Boys,2024-08-16,10:00 AM,Winner of Game 113,Winner of Game 114,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-16,10:30 AM,Winner of  Game 610,Winner of Game 611,,,Scheduled,
+2024 Season,U15 Girls,2024-08-16,11:00 AM,1st Overall,2nd Overall,,,Scheduled,Morley Wilson Park
+2024 Season,U13 Girls,2024-08-16,8:30 AM,Winner of Game 215,Winner of Game 216,,,Scheduled,Pre-Cam Elementary School
+2024 Season,U17 Girls,2024-08-16,9:00 AM,Loser of Game 610,Loser of Game 611,,,Scheduled,
+2024 Season,U17 Boys,2024-08-16,9:30 AM,1st Overall,2nd Overall,,,Scheduled,Morley Wilson Park
+2024 Season,U15 Boys,2024-08-16,9:45 AM,1st Overall,2nd Overall,,,Scheduled,Churchill High School

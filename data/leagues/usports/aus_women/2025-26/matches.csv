@@ -1,0 +1,86 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2025-26,2025-08-10,UPEI,Mount Allison,0,0,Final,non-conference
+2025-26,2025-08-11,Saint Mary's,Acadia,3,4,Final,non-conference
+2025-26,2025-08-15,StFX,Acadia,0,0,Final,non-conference
+2025-26,2025-08-16,Dalhousie,Mount Allison,3,1,Final,non-conference
+2025-26,2025-08-16,Saint Mary's,UPEI,2,1,Final,non-conference
+2025-26,2025-08-16,Cape Breton,Acadia,0,0,Final,non-conference
+2025-26,2025-08-16,Dalhousie,UPEI,3,1,Final,non-conference
+2025-26,2025-08-16,Saint Mary's,Mount Allison,5,0,Final,non-conference
+2025-26,2025-08-16,Memorial,Victoria,0,1,Final,non-conference
+2025-26,2025-08-18,McGill,Memorial,1,1,Final,non-conference
+2025-26,2025-08-19,UQAM,Memorial,1,2,Final,non-conference
+2025-26,2025-08-19,Ottawa,UNB,2,2,Final,non-conference
+2025-26,2025-08-20,Saint Mary's,Dalhousie,2,5,Final,non-conference
+2025-26,2025-08-20,UQAM,UNB,0,0,Final,non-conference
+2025-26,2025-08-22,UPEI,Moncton,3,0,Final,non-conference
+2025-26,2025-08-23,Saint Mary's,King's College (ACAA),1,1,Final,non-conference
+2025-26,2025-08-23,Dalhousie,Acadia,0,2,Final,non-conference
+2025-26,2025-08-23,Moncton,StFX,1,6,Final,non-conference
+2025-26,2025-08-24,UPEI,StFX,0,1,Final,non-conference
+2025-26,2025-08-26,Moncton,UNBSJ (ACAA),6,0,Final,non-conference
+2025-26,2025-08-29,Dalhousie,Memorial,2,0,Final,conference
+2025-26,2025-08-29,StFX,Cape Breton,1,1,Final,conference
+2025-26,2025-08-29,UNB,Acadia,3,0,Final,conference
+2025-26,2025-08-29,UPEI,Moncton,0,0,Final,conference
+2025-26,2025-08-29,Saint Mary's,Mount Allison,4,1,Final,conference
+2025-26,2025-08-31,UPEI,Cape Breton,0,1,Final,conference
+2025-26,2025-08-31,Saint Mary's,Memorial,2,3,Final,conference
+2025-26,2025-08-31,Mount Allison,Acadia,0,2,Final,conference
+2025-26,2025-08-31,StFX,Dalhousie,1,2,Final,conference
+2025-26,2025-09-05,Dalhousie,Acadia,1,0,Final,conference
+2025-26,2025-09-05,Moncton,Mount Allison,3,0,Final,conference
+2025-26,2025-09-05,Saint Mary's,StFX,4,4,Final,conference
+2025-26,2025-09-06,Memorial,UPEI,3,1,Final,conference
+2025-26,2025-09-06,Cape Breton,UNB,0,0,Final,conference
+2025-26,2025-09-07,Memorial,UPEI,7,0,Final,conference
+2025-26,2025-09-07,Moncton,Saint Mary's,0,1,Final,conference
+2025-26,2025-09-07,StFX,UNB,1,2,Final,conference
+2025-26,2025-09-07,Acadia,Mount Allison,3,0,Final,conference
+2025-26,2025-09-12,StFX,UPEI,1,0,Final,conference
+2025-26,2025-09-12,UNB,Memorial,1,0,Final,conference
+2025-26,2025-09-12,Cape Breton,Saint Mary's,3,0,Final,conference
+2025-26,2025-09-12,Acadia,Moncton,4,0,Final,conference
+2025-26,2025-09-12,Mount Allison,Dalhousie,2,4,Final,conference
+2025-26,2025-09-14,Cape Breton,UPEI,2,0,Final,conference
+2025-26,2025-09-14,Moncton,Memorial,0,2,Final,conference
+2025-26,2025-09-14,Dalhousie,Saint Mary's,2,1,Final,conference
+2025-26,2025-09-14,UNB,Mount Allison,4,0,Final,conference
+2025-26,2025-09-19,Moncton,Acadia,0,1,Final,conference
+2025-26,2025-09-19,Saint Mary's,UNB,1,1,Final,conference
+2025-26,2025-09-19,Dalhousie,Mount Allison,6,0,Final,conference
+2025-26,2025-09-19,UPEI,StFX,0,1,Final,conference
+2025-26,2025-09-20,Memorial,Cape Breton,3,0,Final,conference
+2025-26,2025-09-20,Mount Allison,StFX,0,5,Final,conference
+2025-26,2025-09-21,Memorial,Cape Breton,0,1,Final,conference
+2025-26,2025-09-21,Dalhousie,Moncton,4,0,Final,conference
+2025-26,2025-09-21,Acadia,UNB,0,0,Final,conference
+2025-26,2025-09-26,UPEI,Saint Mary's,0,2,Final,conference
+2025-26,2025-09-27,UNB,Dalhousie,2,1,Final,conference
+2025-26,2025-09-27,Cape Breton,Moncton,2,0,Final,conference
+2025-26,2025-09-27,Mount Allison,Saint Mary's,0,6,Final,conference
+2025-26,2025-09-28,UNB,Dalhousie,0,1,Final,conference
+2025-26,2025-09-28,Acadia,UPEI,2,1,Final,conference
+2025-26,2025-09-28,StFX,Moncton,2,3,Final,conference
+2025-26,2025-10-03,Cape Breton,StFX,1,1,Final,conference
+2025-26,2025-10-03,Acadia,Memorial,0,1,Final,conference
+2025-26,2025-10-03,UNB,Saint Mary's,2,0,Final,conference
+2025-26,2025-10-03,UPEI,Mount Allison,3,0,Final,conference
+2025-26,2025-10-05,Mount Allison,Memorial,0,6,Final,conference
+2025-26,2025-10-05,StFX,Acadia,1,1,Final,conference
+2025-26,2025-10-05,Cape Breton,Dalhousie,0,1,Final,conference
+2025-26,2025-10-05,Saint Mary's,Moncton,2,4,Final,conference
+2025-26,2025-10-05,UPEI,UNB,0,3,Final,conference
+2025-26,2025-10-17,Memorial,StFX,2,2,Final,conference
+2025-26,2025-10-17,Dalhousie,UPEI,3,0,Final,conference
+2025-26,2025-10-17,Acadia,Cape Breton,0,2,Final,conference
+2025-26,2025-10-17,Moncton,UNB,0,2,Final,conference
+2025-26,2025-10-18,Memorial,StFX,0,0,Final,conference
+2025-26,2025-10-18,Saint Mary's,Acadia,0,2,Final,conference
+2025-26,2025-10-18,Mount Allison,Cape Breton,0,6,Final,conference
+2025-26,2025-10-18,Moncton,Dalhousie,0,0,Final,conference
+2025-26,2025-10-23,Memorial,Acadia,1,0,Final,non-conference
+2025-26,2025-10-23,Cape Breton,StFX,2,1,Final,non-conference
+2025-26,2025-10-24,Dalhousie,Memorial,1,1,Final - PK Memorial,non-conference
+2025-26,2025-10-24,UNB,Cape Breton,0,2,Final,non-conference
+2025-26,2025-10-26,Cape Breton,Memorial,2,1,Final,non-conference

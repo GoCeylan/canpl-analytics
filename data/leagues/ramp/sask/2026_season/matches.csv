@@ -1,0 +1,683 @@
+season,division,date,time,home,away,home_goals,away_goals,status,venue
+2026 Season,Female,2026-02-19,12:15 PM,Parkland Valley,South West,,,Scheduled,
+2026 Season,Male,2026-02-19,1:15 PM,South West,Rivers West,,,Scheduled,
+2026 Season,Male,2026-02-19,2:30 PM,Parkland Valley,Prairie Central,,,Scheduled,
+2026 Season,Female,2026-02-19,2:45 PM,Saskatoon,Lakeland,,,Scheduled,
+2026 Season,Female,2026-02-19,3:30 PM,Regina,Rivers West,,,Scheduled,
+2026 Season,Male,2026-02-19,4:30 PM,Lakeland,North,,,Scheduled,
+2026 Season,Female,2026-02-19,5:30 PM,Parkland Valley,Prairie Central,,,Scheduled,
+2026 Season,Male,2026-02-19,6:30 PM,Regina,South West,,,Scheduled,
+2026 Season,Female,2026-02-19,6:45 PM,Saskatoon,South East,,,Scheduled,
+2026 Season,Male,2026-02-19,7:15 PM,Prairie Central,South East,,,Scheduled,
+2026 Season,Female,2026-02-19,7:30 PM,Regina,North,,,Scheduled,
+2026 Season,Male,2026-02-19,8:30 PM,Saskatoon,Lakeland,,,Scheduled,
+2026 Season,Female,2026-02-20,10:00 AM,Prairie Central,South West,,,Scheduled,
+2026 Season,Male,2026-02-20,11:00 AM,Parkland Valley,South East,,,Scheduled,
+2026 Season,Female,2026-02-20,11:15 AM,North,Rivers West,,,Scheduled,
+2026 Season,Male,2026-02-20,3:00 PM,1st Overall,4th Overall,,,Scheduled,
+2026 Season,Female,2026-02-20,3:15 PM,1st Overall,4th Overall,,,Scheduled,
+2026 Season,Male,2026-02-20,4:30 PM,2nd Overall,3rd Overall,,,Scheduled,
+2026 Season,Female,2026-02-20,4:45 PM,2nd Overall,3rd Overall,,,Scheduled,
+2026 Season,Male,2026-02-20,6:00 PM,5th place,6th place,,,Scheduled,
+2026 Season,Female,2026-02-20,6:15 PM,7th place,8th place,,,Scheduled,
+2026 Season,Male,2026-02-20,7:30 PM,7th place,8th place,,,Scheduled,
+2026 Season,Female,2026-02-20,7:45 PM,5th place,6th place,,,Scheduled,
+2026 Season,Male,2026-02-20,8:30 AM,Regina,Rivers West,,,Scheduled,
+2026 Season,Female,2026-02-20,8:45 AM,Lakeland,South East,,,Scheduled,
+2026 Season,Male,2026-02-20,9:45 AM,Saskatoon,North,,,Scheduled,
+2026 Season,Male,2026-02-21,10:00 AM,Loser of game 10,Loser of game 11,,,Scheduled,
+2026 Season,Female,2026-02-21,10:15 AM,Loser of game 10,Loser of game 11,,,Scheduled,
+2026 Season,Male,2026-02-21,11:30 AM,Winner of game 10,Winner of game 11,,,Scheduled,
+2026 Season,Female,2026-02-21,11:45 AM,Winner of game 10,Winner of game 11,,,Scheduled,
+2026 Season,Male,2026-02-21,8:30 AM,Loser of 7th,8th Place vs 9th place,,,Scheduled,
+2026 Season,Female,2026-02-21,8:45 AM,Loser of 7th,8th vs 9th place,,,Scheduled,
+2026 Season,U16 Boys,2026-02-27,11:30 AM,QC United (Dwayne),Battlefords Futsal Academy,3,2,FINISHED,Nationswest Field House
+2026 Season,U16 Boys,2026-02-27,12:40 PM,Yorkton United FC,Excelsior FC,4,8,FINISHED,Nationswest Field House
+2026 Season,U18 Girls,2026-02-27,1:50 PM,Yorkton United FC,Excelsior FC,5,0,FINISHED,Nationswest Field House
+2026 Season,U18 Girls,2026-02-27,3:00 PM,SYSI Futsal,Swift Current United,1,3,FINISHED,Nationswest Field House
+2026 Season,U14 Boys,2026-02-27,3:50 PM,QC United (Steven),Excelsior FC,5,1,FINISHED,
+2026 Season,U16 Boys,2026-02-27,4:10 PM,Excelsior FC,Swift Current United,3,2,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-27,5:00 PM,Battlefords Futsal Academy,Swift Current United,3,2,FINISHED,
+2026 Season,Adult Male,2026-02-27,5:20 PM,Unity FC,SK Villians,4,0,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-27,6:10 PM,QC United (Taylor),Yorkton United FC,4,2,FINISHED,
+2026 Season,U16 Boys,2026-02-27,6:30 PM,Battlefords Futsal Academy,Yorkton United FC,2,2,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-27,7:20 PM,QC United (Sabrina),Excelsior FC,5,2,FINISHED,
+2026 Season,Adult Female,2026-02-27,7:40 PM,Unity FC,Saskatoon G &amp; W,2,1,FINISHED,Nationswest Field House
+2026 Season,U14 Boys,2026-02-27,8:30 PM,Excelsior FC,Yorkton United FC,5,7,FINISHED,
+2026 Season,Adult Male,2026-02-27,9:00 PM,Thunder Buddies,Unity FC,3,4,FINISHED,Nationswest Field House
+2026 Season,U14 Boys,2026-02-28,10:20 AM,Yorkton United FC,QC United (Steven),7,2,FINISHED,
+2026 Season,U16 Boys,2026-02-28,10:20 AM,Excelsior FC,QC United (Dwayne),5,0,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-28,11:30 AM,Battlefords Futsal Academy,Yorkton United FC,1,6,FINISHED,
+2026 Season,U16 Boys,2026-02-28,11:30 AM,Swift Current United,Yorkton United FC,6,2,FINISHED,Nationswest Field House
+2026 Season,Adult Male,2026-02-28,12:40 PM,SK Villians,Thunder Buddies,2,2,FINISHED,Nationswest Field House
+2026 Season,U12 Boys,2026-02-28,12:40 PM,Battlefords Futsal Academy,Excelsior FC,,,Scheduled,
+2026 Season,U14 Girls,2026-02-28,1:30 PM,QC United (Taylor),Excelsior FC,5,0,FINISHED,
+2026 Season,U18 Girls,2026-02-28,1:50 PM,Yorkton United FC,SYSI Futsal,4,3,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-28,2:40 PM,QC United (Sabrina),Swift Current United,3,1,FINISHED,
+2026 Season,Adult Female,2026-02-28,3:00 PM,Saskatoon G &amp; W,Unity FC,1,0,FINISHED,Nationswest Field House
+2026 Season,U12 Boys,2026-02-28,3:50 PM,Excelsior FC,Battlefords Futsal Academy,,,Scheduled,
+2026 Season,U18 Girls,2026-02-28,4:10 PM,Swift Current United,Excelsior FC,5,2,FINISHED,Nationswest Field House
+2026 Season,U14 Boys,2026-02-28,4:40 PM,2nd Place,3rd Place,6,2,FINISHED,
+2026 Season,U16 Boys,2026-02-28,5:20 PM,QC United (Dwayne),Swift Current United,0,4,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-28,5:50 PM,Excelsior FC,Battlefords Futsal Academy,0,4,FINISHED,
+2026 Season,U16 Boys,2026-02-28,6:30 PM,Battlefords Futsal Academy,Excelsior FC,2,4,FINISHED,Nationswest Field House
+2026 Season,Adult Female,2026-02-28,7:40 PM,Unity FC,Saskatoon G &amp; W,0,1,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-28,8:00 AM,Yorkton United FC,QC United (Sabrina),6,2,FINISHED,
+2026 Season,U18 Girls,2026-02-28,8:00 AM,Excelsior FC,SYSI Futsal,1,2,FINISHED,Nationswest Field House
+2026 Season,Adult Male,2026-02-28,9:00 PM,2nd Place,3rd Place,3,4,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-02-28,9:10 AM,Swift Current United,QC United (Taylor),2,5,FINISHED,
+2026 Season,U18 Girls,2026-02-28,9:10 AM,Swift Current United,Yorkton United FC,0,0,FINISHED,Nationswest Field House
+2026 Season,U16 Boys,2026-03-01,10:30 AM,Yorkton United FC,QC United (Dwayne),4,4,FINISHED,Nationswest Field House
+2026 Season,U14 Boys,2026-03-01,10:40 AM,1st Place,Winner of Game 31,7,2,FINISHED,
+2026 Season,U18 Boys,2026-03-01,11:40 AM,Swift Current United,SYSI Futsal,5,2,FINISHED,Nationswest Field House
+2026 Season,Adult Male,2026-03-01,12:50 PM,1st Place,Winner of Game 36,5,0,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-03-01,1:30 PM,Winner of Game 37,Winner of Game 40,3,5,FINISHED,
+2026 Season,U16 Boys,2026-03-01,2:10 PM,1st Place,2nd Place,5,2,FINISHED,Nationswest Field House
+2026 Season,U18 Boys,2026-03-01,3:30 PM,SYSI Futsal,Swift Current United,2,5,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-03-01,8:00 AM,1st Place,4th Place,7,2,FINISHED,
+2026 Season,U16 Boys,2026-03-01,8:00 AM,Swift Current United,Battlefords Futsal Academy,2,0,FINISHED,Nationswest Field House
+2026 Season,U18 Girls,2026-03-01,9:10 AM,1st Place,2nd Place,3,0,FINISHED,Nationswest Field House
+2026 Season,U14 Girls,2026-03-01,9:20 AM,2nd Place,3rd Place,3,0,FINISHED,
+2026 Season,U15 Boys,2026-03-12,11:15 AM,Forge FC,QC United (Dwayne),1,6,FINISHED,Yara Red/Yellow
+2026 Season,U15 Girls,2026-03-12,11:15 AM,FCR Current,Forge FC,2,3,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-12,12:20 PM,FCR Legacy,QC United (Taylor),2,0,FINISHED,Yara Green/Blue
+2026 Season,U17 Girls,2026-03-12,12:20 PM,FCR Metz,FCR Lyonnes,3,2,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-12,1:25 PM,Swift Current United,QC United (Josh),0,3,FINISHED,Yara Green/Blue
+2026 Season,U19 Boys,2026-03-12,1:25 PM,Excelsior FC,FCR Bluestars,2,4,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-12,2:30 PM,Aurora Celtics,FCR Lazio,3,0,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-12,2:30 PM,ASTRA,FC Regina,3,1,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-12,3:35 PM,ASTRA,FCR Juventus,9,4,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-12,3:35 PM,Lakewood Leipzig,FCR Como,2,1,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-12,4:40 PM,Eastside Atalanta,Battlefords United FC,5,0,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-12,4:40 PM,ASTRA Blue,Excelsior FC,6,1,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-12,5:45 PM,PA Celtic,Eastside Juventus,4,2,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-12,5:45 PM,Lakewood Fiorentina,Battlefords United FC,3,1,FINISHED,Yara Green/Blue
+2026 Season,U19 Boys,2026-03-12,8:00 PM,Eastside Rangers,PA Celtic,1,6,FINISHED,Yara Red/Yellow
+2026 Season,U19 Boys,2026-03-12,9:00 PM,SUSC Madrid,ASTRA,0,3,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-13,10:00 AM,ASTRA,FCR Como,2,1,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-13,10:00 AM,PA Celtic,QC United (Dwayne),1,3,FINISHED,Yara Red/Yellow
+2026 Season,U15 Girls,2026-03-13,11:00 AM,ASTRA Red,Eastside Spurs,3,1,FINISHED,Yara Red/Yellow
+2026 Season,U17 Girls,2026-03-13,11:00 AM,PA Celtic,Battlefords United FC,3,0,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-13,12:00 PM,Excelsior FC,FCR Legacy,1,6,FINISHED,Yara Red/Yellow
+2026 Season,U15 Girls,2026-03-13,12:00 PM,QC United (Taylor),ASTRA Blue,3,5,FINISHED,Yara Green/Blue
+2026 Season,U17 Boys,2026-03-13,1:00 PM,Battlefords United FC,ASTRA,2,3,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-13,1:00 PM,FC Regina,Swift Current United,2,1,FINISHED,Yara Green/Blue
+2026 Season,U17 Boys,2026-03-13,2:00 PM,QC United (Josh),Lakewood Fiorentina,5,0,FINISHED,Yara Green/Blue
+2026 Season,U19 Boys,2026-03-13,2:00 PM,FCR Bluestars,Eastside Rangers,3,0,FINISHED,Yara Red/Yellow
+2026 Season,U19 Boys,2026-03-13,3:00 PM,ASTRA,Excelsior FC,6,2,FINISHED,Yara Red/Yellow
+2026 Season,U19 Boys,2026-03-13,3:00 PM,PA Celtic,SUSC Madrid,2,2,FINISHED,Yara Green/Blue
+2026 Season,U17 Girls,2026-03-13,4:00 PM,Battlefords United FC,FCR Metz,0,5,FINISHED,Yara Red/Yellow
+2026 Season,U17 Girls,2026-03-13,4:00 PM,FCR Lyonnes,PA Celtic,3,3,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-13,5:00 PM,Eastside Spurs,FCR Current,0,1,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-13,5:00 PM,Forge FC,ASTRA Red,0,2,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-13,6:00 PM,Eastside Juventus,Forge FC,7,2,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-13,6:00 PM,QC United (Dwayne),Aurora Celtics,1,5,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-13,8:00 AM,Aurora Celtics,Eastside Juventus,4,1,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-13,8:00 AM,Forge FC,FCR Lazio,4,3,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-13,9:00 AM,Eastside Atalanta,FCR Juventus,7,2,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-13,9:00 AM,Lakewood Leipzig,Battlefords United FC,5,0,FINISHED,Yara Green/Blue
+2026 Season,U17 Girls,2026-03-14,10:00 AM,Battlefords United FC,FCR Lyonnes,0,5,FINISHED,Yara Red/Yellow
+2026 Season,U17 Girls,2026-03-14,10:00 AM,FCR Metz,PA Celtic,1,2,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-14,11:00 AM,Eastside Spurs,Forge FC,0,1,FINISHED,Yara Red/Yellow
+2026 Season,U15 Girls,2026-03-14,11:00 AM,FCR Legacy,ASTRA Blue,5,0,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-14,12:00 PM,Excelsior FC,QC United (Taylor),2,7,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-14,12:00 PM,FCR Current,ASTRA Red,0,4,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-14,4:00 PM,FC Regina,Lakewood Fiorentina,2,1,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-14,4:00 PM,QC United (Josh),ASTRA,2,2,FINISHED,Yara Green/Blue
+2026 Season,U17 Boys,2026-03-14,5:05 PM,Battlefords United FC,Swift Current United,3,2,FINISHED,Yara Green/Blue
+2026 Season,U19 Boys,2026-03-14,5:05 PM,SUSC Madrid,FCR Bluestars,1,6,FINISHED,Yara Red/Yellow
+2026 Season,U19 Boys,2026-03-14,6:10 PM,Eastside Rangers,ASTRA,0,4,FINISHED,Yara Green/Blue
+2026 Season,U19 Boys,2026-03-14,6:10 PM,Excelsior FC,PA Celtic,6,4,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-14,7:15 PM,1st Place Pool A/B,2nd Place Pool C/D,5,2,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-14,7:15 PM,1st Place Pool C/D,2nd Place Pool A/B,2,0,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-14,8:00 AM,Battlefords United FC,ASTRA,0,5,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-14,8:00 AM,FCR Como,Eastside Atalanta,0,3,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-03-14,9:00 AM,FCR Juventus,Lakewood Leipzig,1,4,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-14,9:00 AM,FCR Lazio,PA Celtic,4,4,FINISHED,Yara Red/Yellow
+2026 Season,U19 Boys,2026-03-15,10:30 AM,1st Place,4th Place,0,1,FINISHED,Yara Green/Blue
+2026 Season,U19 Boys,2026-03-15,10:30 AM,2nd Place,3rd Place,5,0,FINISHED,Yara Red/Yellow
+2026 Season,U17 Girls,2026-03-15,11:45 AM,1st Place,2nd Place,0,5,FINISHED,Yara Green/Blue
+2026 Season,U15 Boys,2026-03-15,12:00 PM,Winner Semifinal 1,Winner Semifinal 2,2,1,FINISHED,Yara Red/Yellow
+2026 Season,U15 Girls,2026-03-15,1:15 PM,Winner Semifinal 1,Winner Semifinal 2,2,1,FINISHED,Yara Green/Blue
+2026 Season,U17 Boys,2026-03-15,1:30 PM,Winner Semifinal 1,Winner Semifinal 2,2,0,FINISHED,Yara Red/Yellow
+2026 Season,U19 Boys,2026-03-15,3:00 PM,Winner Semifinal 1,Winner Semifinal 2,2,1,FINISHED,Yara Red/Yellow
+2026 Season,U15 Girls,2026-03-15,8:15 AM,1st In Pool A,2nd in Pool B,3,0,FINISHED,Yara Green/Blue
+2026 Season,U15 Girls,2026-03-15,8:15 AM,1st in Pool B,2nd In Pool A,7,2,FINISHED,Yara Red/Yellow
+2026 Season,U17 Boys,2026-03-15,9:15 AM,1st Place,4th Place,5,1,FINISHED,Yara Green/Blue
+2026 Season,U17 Boys,2026-03-15,9:15 AM,2nd Place,3rd Place,4,1,FINISHED,Yara Red/Yellow
+2026 Season,U15 Boys,2026-05-22,5:00 PM,U15 Humboldt Hurricanes,U15 Meadow Lake Boreals,6,0,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U15 Boys,2026-05-22,5:15 PM,U15 Humboldt Hurricanes B,U15 Nipawin FC,8,2,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U15 Boys,2026-05-22,6:15 PM,U15 Estevan Youth Soccer,U15 Prairie West FC,3,3,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U15 Boys,2026-05-22,6:30 PM,U15 Stoughton Soccer Club,U15 Kindersley Storm,7,2,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U19 Boys,2026-05-22,7:30 PM,U19 Humboldt Hurricanes,U19 Lanigan Lightning,6,1,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U17 Boys,2026-05-22,7:45 PM,U17 Humboldt Hurricanes,U17 Prairie West FC,6,0,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U11 Boys,2026-05-23,10:00 AM,U11 FCR Atletico,U11 Nipawin Football Club,,,Scheduled,Glenn Hall Park
+2026 Season,U13 Boys,2026-05-23,10:00 AM,U13 Quad Town Vandals,U13 Melfort FC,,,Scheduled,Glenn Hall Park
+2026 Season,U9 Boys,2026-05-23,10:00 AM,U9 Celtics Black,U9 Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,U15 Boys,2026-05-23,10:15 AM,U15 Humboldt Hurricanes,U15 Prairie West FC,7,1,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U15 Boys,2026-05-23,10:30 AM,U15 Kindersley Storm,U15 Humboldt Hurricanes B,1,7,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U11 Boys,2026-05-23,11:00 AM,U11 Boys Meadow Lake,U13G Lanigan Lightning,,,Scheduled,Glenn Hall Park
+2026 Season,U13 Boys,2026-05-23,11:00 AM,U13B Humboldt Hurricanes,U13 Meadow Lake Youth Soccer,,,Scheduled,Glenn Hall Park
+2026 Season,U9 Boys,2026-05-23,11:00 AM,U11G Humboldt Hurricanes,U9 Kindersley Storm,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U13 Boys,2026-05-23,11:10 AM,Forge FC East,ASTRA Soccer Academy,4,1,FINISHED,Logan Green SW 1
+2026 Season,PSL U13 Boys,2026-05-23,11:10 AM,Forge FC West,Forza Soccer Academy U13 Boys,0,6,FINISHED,Vanier Collegiate East
+2026 Season,U17 Boys,2026-05-23,11:30 AM,U17 Estevan Youth Soccer,U17 Humboldt Hurricanes,2,2,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U19 Boys,2026-05-23,11:45 AM,U19 Nipawin FC,U19 Humboldt Hurricanes,3,5,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U13 Boys,2026-05-23,12:00 PM,U13 Lanigan Lightning,U13 Nipawin FC,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U13 Boys,2026-05-23,12:10 PM,QC United,Eastside Arsenal,3,4,FINISHED,Richardson Park 1
+2026 Season,PSL U13 Girls,2026-05-23,12:10 PM,ASTRA Soccer Academy,FCR Bluestars Silver,0,1,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U15 Boys,2026-05-23,12:15 PM,ASTRA Soccer Academy,FCR Bluestars,1,3,FINISHED,Umea 4
+2026 Season,U13 Boys,2026-05-23,1:00 PM,U13 Estevan Youth Soccer,U13 Tisdale Stingers,,,Scheduled,Glenn Hall Park
+2026 Season,U9 Boys,2026-05-23,1:00 PM,U9 Prairie West FC,U9 Celtics Black,,,Scheduled,Glenn Hall Park
+2026 Season,,2026-05-23,1:10 AM,Forge FC U13G,FCR bluestars,1,5,FINISHED,Riverside (Swift Current)
+2026 Season,PSL U13 Boys,2026-05-23,1:10 PM,Lakewood Celtic,Prince Albert Celtic,4,3,FINISHED,Kavia Auto Body
+2026 Season,PSL U13 Girls,2026-05-23,1:10 PM,Forge FC U13G,FCR Bluestars Blue,1,5,FINISHED,Riverside (Swift Current)
+2026 Season,PSL U15 Girls,2026-05-23,1:15 PM,Forge FC U15G,FCR Bluestars,0,5,FINISHED,Parkland Field
+2026 Season,PSL U17 Boys,2026-05-23,1:15 PM,Forge FC U17B,FCR Bluestars,7,0,FINISHED,Jubilee Park
+2026 Season,U11 Boys,2026-05-23,1:30 PM,U11 Nipawin Football Club,U11 Prairie West FC,,,Scheduled,Glenn Hall Park
+2026 Season,U15 Boys,2026-05-23,1:30 PM,U15 Humboldt Hurricanes,U15 Estevan Youth Soccer,6,0,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U15 Boys,2026-05-23,1:45 PM,U15 Humboldt Hurricanes B,U15 Stoughton Soccer Club,2,1,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U13 Boys,2026-05-23,2:00 PM,U13 Melfort FC,U13B Humboldt Hurricanes #2,,,Scheduled,Glenn Hall Park
+2026 Season,U11 Boys,2026-05-23,2:30 PM,U11B Humboldt Hurricanes,U11 Boys Meadow Lake,,,Scheduled,Glenn Hall Park
+2026 Season,U15 Boys,2026-05-23,2:45 PM,U15 Meadow Lake Boreals,U15 Prairie West FC,1,5,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U13 Boys,2026-05-23,3:00 PM,U13 Kindersley Storm,U13 Quad Town Vandals,,,Scheduled,Glenn Hall Park
+2026 Season,U15 Boys,2026-05-23,3:00 PM,U15 Nipawin FC,U15 Kindersley Storm,6,0,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,PSL U15 Boys,2026-05-23,3:15 PM,Forge FC U15B,U15B Saskatoon Alliance Black,4,4,FINISHED,Irwin
+2026 Season,U11 Boys,2026-05-23,3:30 PM,U11 FCR Atletico,U13G Lanigan Lightning,,,Scheduled,Glenn Hall Park
+2026 Season,U13 Boys,2026-05-23,4:00 PM,U13 Meadow Lake Youth Soccer,U13 Lanigan Lightning,,,Scheduled,Glenn Hall Park
+2026 Season,U9 Boys,2026-05-23,4:00 PM,U9 Kindersley Storm,U9 Prairie West FC,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U13 Boys,2026-05-23,4:15 PM,FCR Bluestars Blue,Hollandia U13BP,3,3,FINISHED,Back Field AffinityPlex
+2026 Season,PSL U13 Boys,2026-05-23,4:15 PM,FCR Bluestars Silver,Aurora Borealis,1,3,FINISHED,Front Field AffinityPlex
+2026 Season,PSL U17 Girls,2026-05-23,4:15 PM,Prince Albert Celtic,U17G Saskatoon Alliance  Blue,0,8,FINISHED,Max Clunie
+2026 Season,U17 Boys,2026-05-23,4:15 PM,U17 Prairie West FC,U17 Estevan Youth Soccer,0,6,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U19 Boys,2026-05-23,4:30 PM,U19 Lanigan Lightning,U19 Nipawin FC,3,3,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U13 Boys,2026-05-23,5:00 PM,U13 Nipawin FC,U13 Estevan Youth Soccer,,,Scheduled,Glenn Hall Park
+2026 Season,U9 Boys,2026-05-23,5:00 PM,U11G Humboldt Hurricanes,U9 Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U15 Boys,2026-05-23,5:15 PM,U15B Saskatoon Alliance  Blue,Prince Albert Celtic,5,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Girls,2026-05-23,5:45 PM,Forza Soccer Academy U15 Girls,ASTRA Soccer Academy,2,6,FINISHED,Newsham 3
+2026 Season,U13 Boys,2026-05-23,6:00 PM,U13 Tisdale Stingers,U13B Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U17 Boys,2026-05-23,6:15 PM,Prince Albert Celtic,ASTRA Soccer Academy,7,3,FINISHED,Max Clunie
+2026 Season,U11 Boys,2026-05-23,9:00 AM,U11 Prairie West FC,U11B Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,U13 Boys,2026-05-23,9:00 AM,U13B Humboldt Hurricanes #2,U13 Kindersley Storm,,,Scheduled,Glenn Hall Park
+2026 Season,U15 Boys,2026-05-23,9:00 AM,U15 Meadow Lake Boreals,U15 Estevan Youth Soccer,3,3,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U15 Boys,2026-05-23,9:15 AM,U15 Nipawin FC,U15 Stoughton Soccer Club,1,4,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U13 Boys,2026-05-24,10:00 AM,U13 Kindersley Storm,U13 Melfort FC,,,Scheduled,Glenn Hall Park
+2026 Season,U11 Boys,2026-05-24,10:10 AM,U13G Lanigan Lightning,U11 Prairie West FC,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U13 Boys,2026-05-24,10:40 AM,QC United,Aurora Borealis,2,2,FINISHED,Richardson Park 1
+2026 Season,U13 Boys,2026-05-24,11:00 AM,U13 Estevan Youth Soccer,U13 Meadow Lake Youth Soccer,,,Scheduled,Glenn Hall Park
+2026 Season,,2026-05-24,11:10 AM,Forge FC U13G,QC United,3,2,FINISHED,Riverside (Swift Current)
+2026 Season,PSL U13 Boys,2026-05-24,11:10 AM,Forge FC East,Forza Soccer Academy U13 Boys,3,2,FINISHED,Logan Green SW 1
+2026 Season,PSL U13 Girls,2026-05-24,11:10 AM,Forge FC U13G,QC United,3,2,FINISHED,Riverside (Swift Current)
+2026 Season,PSL U17 Boys,2026-05-24,11:15 AM,ASTRA Soccer Academy,U17B Saskatoon Alliance Black,1,6,FINISHED,Umea 4
+2026 Season,U13 Boys,2026-05-24,12:00 PM,U13B Humboldt Hurricanes,U13 Nipawin FC,,,Scheduled,Glenn Hall Park
+2026 Season,U11 Boys,2026-05-24,12:05 PM,U11 Boys Meadow Lake,U11 FCR Atletico,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U13 Girls,2026-05-24,12:10 PM,ASTRA Soccer Academy,Lakewood Chelsea,0,3,FINISHED,Martensville Recreation Centre
+2026 Season,U15 Boys,2026-05-24,12:30 PM,Winner of Game 163,Winner of Game 164,4,2,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U9 Boys,2026-05-24,12:30 PM,U9 Kindersley Storm,U9 Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,U11 Boys,2026-05-24,12:55 PM,U13G Lanigan Lightning,U11 Nipawin Football Club,,,Scheduled,Glenn Hall Park
+2026 Season,U13 Boys,2026-05-24,1:00 PM,U13 Lanigan Lightning,U13 Tisdale Stingers,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U13 Girls,2026-05-24,1:10 PM,Aurora Rangers,FCR Bluestars Silver,6,0,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Girls,2026-05-24,1:15 PM,Forge FC U15G,QC United,7,0,FINISHED,Parkland Field
+2026 Season,PSL U17 Boys,2026-05-24,1:15 PM,Forge FC U17B,QC United,1,2,FINISHED,Irwin
+2026 Season,PSL U17 Girls,2026-05-24,1:15 PM,Prince Albert Celtic,U17G Saskatoon Alliance Black,0,4,FINISHED,Max Clunie
+2026 Season,U9 Boys,2026-05-24,1:15 PM,U11G Humboldt Hurricanes,U9 Prairie West FC,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U15 Girls,2026-05-24,1:45 PM,ASTRA Soccer Academy,U15G Saskatoon Alliance Black,0,1,FINISHED,Umea 4
+2026 Season,U11 Boys,2026-05-24,1:45 PM,U11B Humboldt Hurricanes,U11 Prairie West FC,,,Scheduled,Glenn Hall Park
+2026 Season,U17 Boys,2026-05-24,1:45 PM,1st Place,Winner of Game 175,2,0,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,PSL U13 Boys,2026-05-24,2:00 PM,Forge FC West,ASTRA Soccer Academy,2,4,FINISHED,Vanier Collegiate East
+2026 Season,U9 Boys,2026-05-24,2:00 PM,U9 Kindersley Storm,U9 Celtics Black,,,Scheduled,Glenn Hall Park
+2026 Season,PSL U17 Boys,2026-05-24,2:15 PM,U17B Saskatoon Alliance  Blue,Prince Albert Celtic,2,1,FINISHED,Kinsmen Turf Field
+2026 Season,U19 Boys,2026-05-24,2:15 PM,1st Place,Winner of Game 194,,,Scheduled,Humboldt Collegiate Institute Field North
+2026 Season,PSL U15 Boys,2026-05-24,3:15 PM,Forge FC U15B,U15B Saskatoon Alliance  Blue,2,4,FINISHED,Irwin
+2026 Season,PSL U13 Boys,2026-05-24,4:15 PM,FCR Bluestars Blue,Eastside Arsenal,3,4,FINISHED,Mount Pleasant North 1
+2026 Season,PSL U13 Boys,2026-05-24,4:15 PM,FCR Bluestars Silver,Hollandia U13BP,3,3,FINISHED,Mount Pleasant North 2
+2026 Season,PSL U15 Boys,2026-05-24,4:15 PM,ASTRA Soccer Academy,QC United,1,0,FINISHED,Umea 4
+2026 Season,PSL U15 Boys,2026-05-24,4:15 PM,U15B Saskatoon Alliance Black,Prince Albert Celtic,2,4,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-05-24,4:45 PM,Forza Soccer Academy U15 Boys,FCR Bluestars,0,4,FINISHED,Newsham 3
+2026 Season,U15 Boys,2026-05-24,8:00 AM,1st in Pool A,2nd in Pool B,5,1,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U15 Boys,2026-05-24,8:15 AM,1st in Pool B,2nd in Pool A,7,5,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,U11 Boys,2026-05-24,8:30 AM,U11 Nipawin Football Club,U11 Boys Meadow Lake,,,Scheduled,Glenn Hall Park
+2026 Season,U9 Boys,2026-05-24,8:45 AM,U9 Prairie West FC,U9 Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,U13 Boys,2026-05-24,9:00 AM,U13 Quad Town Vandals,U13B Humboldt Hurricanes #2,,,Scheduled,Glenn Hall Park
+2026 Season,U11 Boys,2026-05-24,9:20 AM,U11B Humboldt Hurricanes,U11 FCR Atletico,,,Scheduled,Glenn Hall Park
+2026 Season,,2026-05-24,9:30 AM,SASK EXCEL Female,Bonivital,,,Scheduled,SMF Field
+2026 Season,U17 Boys,2026-05-24,9:30 AM,2nd Place,3rd Place,9,3,FINISHED,Humboldt Collegiate Institute Field North
+2026 Season,U9 Boys,2026-05-24,9:30 AM,U9 Celtics Black,U11G Humboldt Hurricanes,,,Scheduled,Glenn Hall Park
+2026 Season,U19 Boys,2026-05-24,9:45 AM,2nd Place,3rd Place,2,3,FINISHED,Humboldt Collegiate Institute Field South
+2026 Season,PSL U17 Boys,2026-05-25,6:00 PM,FCR Bluestars,QC United,0,8,FINISHED,Mosaic Stadium
+2026 Season,PSL U15 Boys,2026-05-26,5:45 PM,U15B Saskatoon Alliance  Blue,U15B Saskatoon Alliance Black,5,1,FINISHED,Saskatoon Indoor Full Field
+2026 Season,PSL U13 Girls,2026-05-27,5:30 PM,FCR Bluestars Blue,QC United,1,3,FINISHED,Mount Pleasant North 1
+2026 Season,PSL U13 Boys,2026-05-28,6:40 PM,Eastside Arsenal,Lakewood Celtic,3,0,FINISHED,Trail Appliance
+2026 Season,PSL U13 Girls,2026-05-28,6:40 PM,Eastside Barca,Aurora Rangers,3,4,FINISHED,Kavia Auto Body
+2026 Season,PSL U17 Girls,2026-05-30,10:15 AM,FCR Bluestars,U17G Saskatoon Alliance  Blue,3,1,FINISHED,Leibel Field
+2026 Season,PSL U13 Boys,2026-05-30,12:10 PM,ASTRA Soccer Academy,FCR Bluestars Blue,1,4,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U17 Boys,2026-05-30,12:15 PM,FCR Bluestars,U17B Saskatoon Alliance Black,1,9,FINISHED,Mosaic Stadium
+2026 Season,PSL U13 Boys,2026-05-30,1:00 PM,Forge FC East,Hollandia U13BP,2,2,FINISHED,Credit Union Spark Centre
+2026 Season,PSL U13 Girls,2026-05-30,1:10 PM,Lakewood Chelsea,FCR Bluestars Blue,6,1,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Boys,2026-05-30,1:15 PM,Forge FC U15B,ASTRA Soccer Academy,3,2,FINISHED,Irwin
+2026 Season,PSL U13 Boys,2026-05-30,2:10 PM,Forza Soccer Academy U13 Boys,FCR Bluestars Silver,3,2,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U13 Girls,2026-05-30,3:10 PM,Prince Albert Celtic,Forge FC U13G,3,1,FINISHED,Carlton Park
+2026 Season,PSL U15 Boys,2026-05-30,3:15 PM,Prince Albert Celtic,Forza Soccer Academy U15 Boys,2,1,FINISHED,Kinsmen Park
+2026 Season,PSL U15 Boys,2026-05-30,3:30 PM,FCR Bluestars,U15B Saskatoon Alliance  Blue,0,2,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U15 Boys,2026-05-30,4:15 PM,QC United,U15B Saskatoon Alliance Black,0,2,FINISHED,U of R Turf
+2026 Season,PSL U13 Boys,2026-05-30,5:10 PM,Prince Albert Celtic,QC United,2,7,FINISHED,Carlton Park
+2026 Season,PSL U15 Girls,2026-05-30,5:15 PM,Forza Soccer Academy U15 Girls,Forge FC U15G,3,3,FINISHED,Newsham 3
+2026 Season,PSL U17 Boys,2026-05-30,5:15 PM,Prince Albert Celtic,Forge FC U17B,4,2,FINISHED,Kinsmen Park
+2026 Season,PSL U15 Girls,2026-05-30,6:15 PM,FCR Bluestars,U15G Saskatoon Alliance Black,1,2,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U15 Girls,2026-05-30,6:15 PM,QC United,U15G Saskatoon Alliance Blue,0,1,FINISHED,U of R Turf
+2026 Season,PSL U17 Boys,2026-05-30,8:15 PM,QC United,U17B Saskatoon Alliance  Blue,1,1,FINISHED,U of R Turf
+2026 Season,PSL U15 Boys,2026-05-31,10:15 AM,QC United,U15B Saskatoon Alliance  Blue,0,9,FINISHED,Realtors West Athletic Field
+2026 Season,PSL U13 Boys,2026-05-31,11:10 AM,Forge FC West,Hollandia U13BP,4,7,FINISHED,Vanier Collegiate East
+2026 Season,PSL U13 Boys,2026-05-31,12:10 PM,ASTRA Soccer Academy,FCR Bluestars Silver,1,2,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U13 Girls,2026-05-31,12:10 PM,ASTRA Soccer Academy,Prince Albert Celtic,1,1,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U15 Girls,2026-05-31,12:15 PM,QC United,U15G Saskatoon Alliance Black,0,3,FINISHED,Realtors West Athletic Field
+2026 Season,PSL U17 Girls,2026-05-31,12:15 PM,FCR Bluestars,U17G Saskatoon Alliance Black,6,2,FINISHED,Mosaic Stadium
+2026 Season,PSL U15 Girls,2026-05-31,12:45 PM,ASTRA Soccer Academy,Forge FC U15G,3,0,FINISHED,Umea 5
+2026 Season,PSL U15 Boys,2026-05-31,1:15 PM,Forge FC U15B,Forza Soccer Academy U15 Boys,3,1,FINISHED,Irwin
+2026 Season,PSL U15 Girls,2026-05-31,1:15 PM,FCR Bluestars,U15G Saskatoon Alliance Blue,3,1,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U13 Girls,2026-05-31,1:40 PM,Eastside Barca,FCR Bluestars Blue,2,1,FINISHED,Kavia Auto Body
+2026 Season,PSL U13 Boys,2026-05-31,2:10 PM,Forza Soccer Academy U13 Boys,QC United,5,1,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U17 Boys,2026-05-31,2:15 PM,QC United,U17B Saskatoon Alliance Black,2,0,FINISHED,Realtors West Athletic Field
+2026 Season,PSL U13 Boys,2026-05-31,3:10 PM,Prince Albert Celtic,FCR Bluestars Blue,3,4,FINISHED,Carlton Park
+2026 Season,PSL U13 Girls,2026-05-31,3:10 PM,Lakewood Chelsea,QC United,2,2,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Boys,2026-05-31,3:15 PM,FCR Bluestars,U15B Saskatoon Alliance Black,0,2,FINISHED,Leibel Field
+2026 Season,PSL U17 Boys,2026-05-31,3:15 PM,ASTRA Soccer Academy,Forge FC U17B,3,6,FINISHED,Umea 5
+2026 Season,PSL U17 Boys,2026-05-31,3:15 PM,FCR Bluestars,U17B Saskatoon Alliance  Blue,0,10,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U13 Girls,2026-05-31,4:40 PM,Aurora Rangers,Forge FC U13G,4,0,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Boys,2026-05-31,5:15 PM,Prince Albert Celtic,ASTRA Soccer Academy,1,3,FINISHED,Max Clunie
+2026 Season,PSL U15 Girls,2026-06-01,6:00 PM,FCR Bluestars,QC United,2,0,FINISHED,Mosaic Stadium
+2026 Season,PSL U17 Boys,2026-06-04,5:15 PM,U17B Saskatoon Alliance Black,ASTRA Soccer Academy,3,0,FINISHED,Cherry Insurance Field
+2026 Season,PSL U17 Boys,2026-06-05,6:45 PM,ASTRA Soccer Academy,QC United,0,4,FINISHED,Umea 4
+2026 Season,PSL U13 Boys,2026-06-06,11:10 AM,Aurora Borealis,Forge FC East,2,1,FINISHED,Kavia Auto Body
+2026 Season,PSL U13 Boys,2026-06-06,11:10 AM,Eastside Arsenal,Forza Soccer Academy U13 Boys,0,4,FINISHED,Trail Appliance
+2026 Season,PSL U17 Boys,2026-06-06,11:15 AM,ASTRA Soccer Academy,FCR Bluestars,2,3,FINISHED,Umea 5
+2026 Season,PSL U13 Boys,2026-06-06,11:55 AM,QC United,Forge FC West,13,3,FINISHED,Richardson Park 1
+2026 Season,PSL U13 Boys,2026-06-06,12:10 PM,ASTRA Soccer Academy,Hollandia U13BP,2,6,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U13 Girls,2026-06-06,12:40 PM,Eastside Barca,Forge FC U13G,5,2,FINISHED,Trail Appliance
+2026 Season,PSL U13 Girls,2026-06-06,12:40 PM,Lakewood Chelsea,FCR Bluestars Silver,3,2,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Boys,2026-06-06,1:15 PM,Forge FC U15B,FCR Bluestars,1,1,FINISHED,Irwin
+2026 Season,PSL U13 Girls,2026-06-06,1:40 PM,QC United,ASTRA Soccer Academy,1,0,FINISHED,Richardson Park 1
+2026 Season,PSL U15 Girls,2026-06-06,1:45 PM,ASTRA Soccer Academy,FCR Bluestars,3,0,FINISHED,Umea 5
+2026 Season,PSL U15 Boys,2026-06-06,2:30 PM,U15B Saskatoon Alliance  Blue,Forza Soccer Academy U15 Boys,3,0,FINISHED,Saskatoon Indoor Full Field
+2026 Season,PSL U17 Boys,2026-06-06,3:15 PM,Forge FC U17B,U17B Saskatoon Alliance Black,4,3,FINISHED,Irwin
+2026 Season,PSL U13 Boys,2026-06-06,4:15 PM,FCR Bluestars Silver,Lakewood Celtic,7,3,FINISHED,Leibel Field North
+2026 Season,PSL U15 Boys,2026-06-06,4:15 PM,QC United,Prince Albert Celtic,1,5,FINISHED,U of R Turf
+2026 Season,PSL U17 Boys,2026-06-06,4:15 PM,Prince Albert Celtic,QC United,0,4,FINISHED,Max Clunie
+2026 Season,PSL U17 Girls,2026-06-06,4:30 PM,U17G Saskatoon Alliance Black,FCR Bluestars,5,4,FINISHED,Saskatoon Indoor Full Field
+2026 Season,PSL U15 Girls,2026-06-06,5:45 PM,Forza Soccer Academy U15 Girls,QC United,1,1,FINISHED,Forest Park 3
+2026 Season,PSL U17 Girls,2026-06-06,6:15 PM,Prince Albert Celtic,U17G Saskatoon Alliance  Blue,0,4,FINISHED,Max Clunie
+2026 Season,PSL U15 Boys,2026-06-06,6:30 PM,U15B Saskatoon Alliance Black,ASTRA Soccer Academy,1,3,FINISHED,Saskatoon Indoor Full Field
+2026 Season,,2026-06-07,11:00 AM,SASK EXCEL Female,QC United,,,Scheduled,SMF Field
+2026 Season,PSL U13 Boys,2026-06-07,11:10 AM,Eastside Arsenal,Forge FC East,2,5,FINISHED,Kavia Auto Body
+2026 Season,PSL U13 Boys,2026-06-07,11:10 AM,Hollandia U13BP,Forza Soccer Academy U13 Boys,3,5,FINISHED,Trail Appliance
+2026 Season,PSL U13 Boys,2026-06-07,11:15 AM,FCR Bluestars Blue,Lakewood Celtic,1,2,FINISHED,Leibel Field North
+2026 Season,PSL U13 Boys,2026-06-07,11:15 AM,FCR Bluestars Silver,Forge FC West,8,2,FINISHED,Leibel Field South
+2026 Season,PSL U15 Boys,2026-06-07,11:15 AM,Forza Soccer Academy U15 Boys,U15B Saskatoon Alliance Black,3,2,FINISHED,Forest Park 4
+2026 Season,PSL U17 Boys,2026-06-07,12:15 PM,Forge FC U17B,U17B Saskatoon Alliance  Blue,1,3,FINISHED,Irwin
+2026 Season,PSL U13 Girls,2026-06-07,1:10 PM,Prince Albert Celtic,FCR Bluestars Silver,1,1,FINISHED,Carlton Park
+2026 Season,PSL U13 Girls,2026-06-07,1:15 PM,FCR Bluestars Blue,ASTRA Soccer Academy,2,1,FINISHED,Leibel Field North
+2026 Season,PSL U15 Boys,2026-06-07,1:15 PM,FCR Bluestars,Prince Albert Celtic,2,4,FINISHED,Mosaic Stadium
+2026 Season,PSL U15 Girls,2026-06-07,1:15 PM,Forza Soccer Academy U15 Girls,FCR Bluestars,0,2,FINISHED,Forest Park 4
+2026 Season,PSL U17 Boys,2026-06-07,1:15 PM,Prince Albert Celtic,FCR Bluestars,5,1,FINISHED,Max Clunie
+2026 Season,PSL U15 Girls,2026-06-07,2:15 PM,Forge FC U15G,U15G Saskatoon Alliance Black,1,3,FINISHED,Irwin
+2026 Season,PSL U13 Boys,2026-06-07,3:10 PM,Prince Albert Celtic,Aurora Borealis,1,5,FINISHED,Carlton Park
+2026 Season,PSL U15 Girls,2026-06-07,4:15 PM,ASTRA Soccer Academy,QC United,5,0,FINISHED,Umea 4
+2026 Season,PSL U17 Girls,2026-06-07,4:15 PM,U17G Saskatoon Alliance  Blue,FCR Bluestars,0,4,FINISHED,Saskatoon Indoor Full Field
+2026 Season,PSL U15 Boys,2026-06-08,6:00 PM,FCR Bluestars,QC United,1,2,FINISHED,Mosaic Stadium
+2026 Season,PSL U13 Boys,2026-06-11,7:10 PM,Aurora Borealis,Lakewood Celtic,5,3,FINISHED,Cherry Insurance Field - A
+2026 Season,U17 Boys,2026-06-12,5:30 PM,FCR Rennes,Estevan Youth Soccer,2,1,FINISHED,Mount Pleasant South
+2026 Season,U17 Boys,2026-06-12,5:30 PM,QC United,Lakewood Fiorentina,1,3,FINISHED,Mount Pleasant North
+2026 Season,U15 Boys,2026-06-12,6:30 PM,FCR Cagliari,Eastside Roma,1,0,FINISHED,Mount Pleasant South
+2026 Season,U15 Boys,2026-06-12,6:30 PM,QC United,Eastside Milan,0,2,FINISHED,Mount Pleasant North
+2026 Season,PSL U15 Boys,2026-06-12,7:15 PM,Forza Soccer Academy U15 Boys,U15B Saskatoon Alliance  Blue,0,7,FINISHED,Forest Park 5
+2026 Season,U15 Boys,2026-06-12,7:40 PM,Humboldt Hurricanes,East Central Soccer Academy,2,0,FINISHED,Mount Pleasant North
+2026 Season,U15 Boys,2026-06-12,7:40 PM,Lakewood Bayern,Estevan Youth Soccer,5,0,FINISHED,Mount Pleasant South
+2026 Season,U15 Boys,2026-06-13,10:40 AM,Eastside Roma,Lakewood Bayern,1,0,FINISHED,Mount Pleasant South
+2026 Season,U15 Boys,2026-06-13,10:40 AM,Estevan Youth Soccer,FCR Cagliari,1,6,FINISHED,Mount Pleasant North
+2026 Season,PSL U15 Girls,2026-06-13,11:15 AM,U15G Saskatoon Alliance Blue,FCR Bluestars,1,1,FINISHED,Kinsmen Turf Field
+2026 Season,U15 Boys,2026-06-13,11:50 AM,East Central Soccer Academy,QC United,0,1,FINISHED,Mount Pleasant North
+2026 Season,U15 Boys,2026-06-13,11:50 AM,Eastside Milan,Humboldt Hurricanes,2,1,FINISHED,Mount Pleasant South
+2026 Season,PSL U13 Girls,2026-06-13,12:10 PM,QC United,Eastside Barca,3,0,FINISHED,Richardson Park 1
+2026 Season,PSL U13 Girls,2026-06-13,1:10 PM,Forge FC U13G,ASTRA Soccer Academy,1,3,FINISHED,Vanier Collegiate East
+2026 Season,PSL U15 Girls,2026-06-13,1:15 PM,Forge FC U15G,Forza Soccer Academy U15 Girls,3,1,FINISHED,Jubilee Park
+2026 Season,PSL U17 Boys,2026-06-13,1:15 PM,Forge FC U17B,Prince Albert Celtic,3,2,FINISHED,Parkland Field
+2026 Season,PSL U17 Boys,2026-06-13,1:15 PM,U17B Saskatoon Alliance  Blue,FCR Bluestars,4,0,FINISHED,Kinsmen Turf Field
+2026 Season,U17 Boys,2026-06-13,1:30 PM,Humboldt Hurricanes,FCR Rennes,5,0,FINISHED,Mount Pleasant South
+2026 Season,PSL U15 Boys,2026-06-13,2:15 PM,FCR Bluestars,Forza Soccer Academy U15 Boys,4,2,FINISHED,Mount Pleasant North
+2026 Season,U17 Boys,2026-06-13,2:40 PM,Lakewood Fiorentina,Battlefords United FC Lightning,1,1,FINISHED,Mount Pleasant South
+2026 Season,PSL U13 Boys,2026-06-13,3:10 PM,Eastside Arsenal,ASTRA Soccer Academy,4,6,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-06-13,3:10 PM,Lakewood Celtic,Forge FC West,18,1,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U17 Girls,2026-06-13,3:15 PM,U17G Saskatoon Alliance Black,Prince Albert Celtic,9,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-13,3:30 PM,FCR Bluestars Blue,Aurora Borealis,3,2,FINISHED,Front Field AffinityPlex
+2026 Season,PSL U13 Girls,2026-06-13,3:30 PM,FCR Bluestars Blue,Aurora Rangers,3,1,FINISHED,Back Field AffinityPlex
+2026 Season,U15 Boys,2026-06-13,4:10 PM,FCR Cagliari,Lakewood Bayern,0,2,FINISHED,Mount Pleasant North
+2026 Season,U17 Boys,2026-06-13,4:10 PM,Estevan Youth Soccer,QC United,1,2,FINISHED,Mount Pleasant South
+2026 Season,PSL U13 Girls,2026-06-13,4:40 PM,Lakewood Chelsea,Prince Albert Celtic,7,1,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Boys,2026-06-13,5:10 PM,Prince Albert Celtic,Forza Soccer Academy U13 Boys,3,6,FINISHED,Carlton Park
+2026 Season,PSL U15 Boys,2026-06-13,5:15 PM,Prince Albert Celtic,Forge FC U15B,2,2,FINISHED,Max Clunie
+2026 Season,U15 Boys,2026-06-13,5:20 PM,Estevan Youth Soccer,Eastside Roma,0,5,FINISHED,Mount Pleasant South
+2026 Season,U15 Boys,2026-06-13,5:20 PM,QC United,Humboldt Hurricanes,0,0,FINISHED,Mount Pleasant North
+2026 Season,PSL U13 Boys,2026-06-13,5:30 PM,FCR Bluestars Silver,Forge FC East,7,2,FINISHED,Front Field AffinityPlex
+2026 Season,U15 Boys,2026-06-13,6:30 PM,East Central Soccer Academy,Eastside Milan,2,5,FINISHED,Mount Pleasant South
+2026 Season,U17 Boys,2026-06-13,6:30 PM,FCR Rennes,Lakewood Fiorentina,0,4,FINISHED,Mount Pleasant North
+2026 Season,U17 Boys,2026-06-13,7:40 PM,Humboldt Hurricanes,Battlefords United FC Lightning,1,1,FINISHED,Mount Pleasant South
+2026 Season,PSL U15 Girls,2026-06-13,9:15 AM,U15G Saskatoon Alliance Black,ASTRA Soccer Academy,0,1,FINISHED,Kinsmen Turf Field
+2026 Season,U17 Boys,2026-06-13,9:30 AM,Battlefords United FC Lightning,Estevan Youth Soccer,4,2,FINISHED,Mount Pleasant North
+2026 Season,U17 Boys,2026-06-13,9:30 AM,QC United,Humboldt Hurricanes,0,1,FINISHED,Mount Pleasant South
+2026 Season,,2026-06-14,10:00 AM,SASK EXCEL Female,Lucania,,,Scheduled,RALPH CANTAFIO SOCCER COMPLEX
+2026 Season,U19 Girls,2026-06-14,11:00 AM,2nd Place,3rd Place,1,3,FINISHED,Mount Pleasant North
+2026 Season,PSL U15 Girls,2026-06-14,11:15 AM,U15G Saskatoon Alliance Black,FCR Bluestars,1,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U17 Girls,2026-06-14,11:15 AM,Prince Albert Celtic,FCR Bluestars,0,6,FINISHED,Max Clunie
+2026 Season,PSL U13 Boys,2026-06-14,12:10 PM,QC United,Forge FC East,3,4,FINISHED,Richardson Park 2
+2026 Season,PSL U13 Girls,2026-06-14,12:10 PM,QC United,Aurora Rangers,7,0,FINISHED,Richardson Park 1
+2026 Season,U15 Boys,2026-06-14,12:30 PM,Winner of Game 163,Winner of Game 164,0,1,FINISHED,Mount Pleasant South
+2026 Season,PSL U13 Girls,2026-06-14,1:10 PM,Forge FC U13G,Lakewood Chelsea,0,6,FINISHED,Jubilee Park
+2026 Season,PSL U15 Boys,2026-06-14,1:15 PM,Prince Albert Celtic,FCR Bluestars,1,1,FINISHED,Max Clunie
+2026 Season,PSL U17 Boys,2026-06-14,1:15 PM,U17B Saskatoon Alliance Black,FCR Bluestars,4,0,FINISHED,Kinsmen Turf Field
+2026 Season,U17 Boys,2026-06-14,2:00 PM,Winner of Game 180,Winner of Game 181,,,Scheduled,Mount Pleasant North
+2026 Season,PSL U13 Girls,2026-06-14,2:15 PM,FCR Bluestars Silver,Eastside Barca,2,1,FINISHED,Leibel Field North
+2026 Season,PSL U15 Girls,2026-06-14,2:15 PM,U15G Saskatoon Alliance Blue,Forza Soccer Academy U15 Girls,2,1,FINISHED,Saskatoon Indoor Full Field
+2026 Season,U19 Girls,2026-06-14,3:00 PM,1st Place,Winner of Game 194,,,Scheduled,Mount Pleasant South
+2026 Season,PSL U13 Boys,2026-06-14,3:10 PM,Eastside Arsenal,Forge FC West,10,4,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Boys,2026-06-14,3:10 PM,Lakewood Celtic,ASTRA Soccer Academy,5,2,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U15 Boys,2026-06-14,3:15 PM,U15B Saskatoon Alliance Black,Forge FC U15B,1,4,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-14,4:40 PM,Hollandia U13BP,Aurora Borealis,2,1,FINISHED,Cherry Insurance Field - A
+2026 Season,U15 Boys,2026-06-14,8:30 AM,1st in Pool A,2nd in Pool B,2,1,FINISHED,Mount Pleasant North
+2026 Season,U15 Boys,2026-06-14,8:30 AM,1st in Pool B,2nd in Pool A,0,1,FINISHED,Mount Pleasant South
+2026 Season,U17 Boys,2026-06-14,9:45 AM,1st Place,4th Place,1,2,FINISHED,Mount Pleasant North
+2026 Season,U17 Boys,2026-06-14,9:45 AM,2nd Place,3rd Place,1,0,FINISHED,Mount Pleasant South
+2026 Season,PSL U15 Girls,2026-06-16,5:45 PM,U15G Saskatoon Alliance Black,U15G Saskatoon Alliance Blue,4,0,FINISHED,Saskatoon Indoor Full Field
+2026 Season,PSL U15 Boys,2026-06-17,5:15 PM,QC United,Forge FC U15B,1,3,FINISHED,Realtors West Athletic Field
+2026 Season,PSL U15 Boys,2026-06-17,6:15 PM,ASTRA Soccer Academy,Forza Soccer Academy U15 Boys,2,2,FINISHED,Cherry Insurance Field
+2026 Season,PSL U17 Girls,2026-06-18,5:45 PM,U17G Saskatoon Alliance Black,U17G Saskatoon Alliance  Blue,4,4,FINISHED,Cherry Insurance Field
+2026 Season,PSL U13 Girls,2026-06-18,6:40 PM,Aurora Rangers,Lakewood Chelsea,1,5,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Boys,2026-06-20,11:15 AM,U15B Saskatoon Alliance Black,U15B Saskatoon Alliance  Blue,0,10,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Girls,2026-06-20,11:15 AM,Forza Soccer Academy U15 Girls,U15G Saskatoon Alliance Blue,0,3,FINISHED,Forest Park 3
+2026 Season,PSL U15 Girls,2026-06-20,1:15 PM,U15G Saskatoon Alliance Black,QC United,6,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-20,1:40 PM,Forza Soccer Academy U13 Boys,Aurora Borealis,0,3,FINISHED,Forest Park F06 A
+2026 Season,PSL U13 Boys,2026-06-20,2:10 PM,ASTRA Soccer Academy,QC United,1,2,FINISHED,Trail Appliance
+2026 Season,PSL U13 Boys,2026-06-20,3:10 PM,Hollandia U13BP,Eastside Arsenal,4,7,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-06-20,3:10 PM,Prince Albert Celtic,FCR Bluestars Silver,5,2,FINISHED,Carlton Park
+2026 Season,PSL U17 Boys,2026-06-20,3:15 PM,U17B Saskatoon Alliance Black,QC United,2,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-06-20,4:15 PM,QC United,Forza Soccer Academy U15 Boys,1,0,FINISHED,U of R Turf
+2026 Season,PSL U17 Girls,2026-06-20,5:15 PM,U17G Saskatoon Alliance  Blue,Prince Albert Celtic,6,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U17 Boys,2026-06-20,6:15 PM,Prince Albert Celtic,U17B Saskatoon Alliance  Blue,0,5,FINISHED,Max Clunie
+2026 Season,PSL U13 Boys,2026-06-21,11:10 AM,Forge FC West,Forge FC East,3,16,FINISHED,Logan Green SW 1
+2026 Season,PSL U15 Girls,2026-06-21,11:15 AM,Forza Soccer Academy U15 Girls,U15G Saskatoon Alliance Black,0,2,FINISHED,Forest Park 3
+2026 Season,PSL U17 Girls,2026-06-21,11:15 AM,Prince Albert Celtic,U17G Saskatoon Alliance Black,0,7,FINISHED,Max Clunie
+2026 Season,PSL U13 Boys,2026-06-21,12:10 PM,ASTRA Soccer Academy,Prince Albert Celtic,2,2,FINISHED,Trail Appliance
+2026 Season,PSL U13 Girls,2026-06-21,1:10 PM,Prince Albert Celtic,Eastside Barca,2,0,FINISHED,Carlton Park
+2026 Season,PSL U17 Boys,2026-06-21,1:15 PM,Prince Albert Celtic,U17B Saskatoon Alliance Black,1,4,FINISHED,Max Clunie
+2026 Season,PSL U15 Girls,2026-06-21,2:15 PM,U15G Saskatoon Alliance Blue,QC United,1,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-21,3:10 PM,Aurora Borealis,Eastside Arsenal,2,2,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-06-21,3:10 PM,Hollandia U13BP,QC United,1,0,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U15 Boys,2026-06-21,3:15 PM,Prince Albert Celtic,U15B Saskatoon Alliance Black,2,3,FINISHED,Max Clunie
+2026 Season,PSL U15 Girls,2026-06-21,4:15 PM,Forge FC U15G,ASTRA Soccer Academy,0,4,FINISHED,Parkland Field
+2026 Season,PSL U17 Boys,2026-06-21,4:15 PM,U17B Saskatoon Alliance  Blue,QC United,4,0,FINISHED,Kinsmen Turf Field
+2026 Season,,2026-06-21,6:15 PM,SASK EXCEL Female,LAFC,,,Scheduled,Saskatoon Indoor Full Field
+2026 Season,PSL U17 Boys,2026-06-23,4:45 PM,ASTRA Soccer Academy,U17B Saskatoon Alliance  Blue,0,4,FINISHED,Umea 4
+2026 Season,PSL U15 Boys,2026-06-24,5:15 PM,U15B Saskatoon Alliance  Blue,ASTRA Soccer Academy,6,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-06-24,7:30 PM,QC United,FCR Bluestars,1,3,FINISHED,Realtors West Athletic Field
+2026 Season,PSL U15 Boys,2026-06-25,4:45 PM,ASTRA Soccer Academy,U15B Saskatoon Alliance Black,1,1,FINISHED,Umea 5
+2026 Season,PSL U17 Boys,2026-06-25,5:45 PM,U17B Saskatoon Alliance Black,U17B Saskatoon Alliance  Blue,0,1,FINISHED,Cherry Insurance Field
+2026 Season,PSL U15 Girls,2026-06-27,11:15 AM,U15G Saskatoon Alliance Blue,Forge FC U15G,1,3,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-27,12:10 PM,ASTRA Soccer Academy,Forza Soccer Academy U13 Boys,3,4,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U13 Boys,2026-06-27,1:00 PM,Forge FC West,FCR Bluestars Blue,2,11,FINISHED,Riverside (Swift Current)
+2026 Season,PSL U13 Boys,2026-06-27,1:10 PM,Forge FC East,Prince Albert Celtic,6,2,FINISHED,Jubilee Park
+2026 Season,PSL U17 Boys,2026-06-27,1:15 PM,U17B Saskatoon Alliance  Blue,Forge FC U17B,1,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U17 Boys,2026-06-27,3:15 PM,FCR Bluestars,ASTRA Soccer Academy,0,2,FINISHED,Mosaic Stadium
+2026 Season,PSL U17 Boys,2026-06-27,6:15 PM,QC United,Prince Albert Celtic,2,1,FINISHED,U of R Turf
+2026 Season,PSL U17 Girls,2026-06-27,8:30 PM,U17G Saskatoon Alliance Black,FCR Bluestars,1,3,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-28,11:10 AM,Forza Soccer Academy U13 Boys,FCR Bluestars Blue,0,2,FINISHED,Forest Park F06 A
+2026 Season,PSL U15 Girls,2026-06-28,11:15 AM,U15G Saskatoon Alliance Black,Forge FC U15G,1,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U17 Boys,2026-06-28,11:15 AM,QC United,ASTRA Soccer Academy,3,0,FINISHED,Realtors West Athletic Field
+2026 Season,PSL U13 Girls,2026-06-28,12:10 PM,ASTRA Soccer Academy,Eastside Barca,1,1,FINISHED,Martensville Recreation Centre
+2026 Season,PSL U13 Boys,2026-06-28,1:00 PM,Forge FC West,Prince Albert Celtic,2,0,FINISHED,Riverside (Swift Current)
+2026 Season,PSL U13 Girls,2026-06-28,1:10 PM,Prince Albert Celtic,Aurora Rangers,3,2,FINISHED,Carlton Park
+2026 Season,PSL U17 Boys,2026-06-28,1:15 PM,U17B Saskatoon Alliance Black,Forge FC U17B,2,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-06-28,3:15 PM,FCR Bluestars,ASTRA Soccer Academy,1,1,FINISHED,Mosaic Stadium
+2026 Season,PSL U17 Girls,2026-06-28,3:15 PM,U17G Saskatoon Alliance  Blue,FCR Bluestars,0,3,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-06-28,4:25 PM,Aurora Borealis,ASTRA Soccer Academy,2,0,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-06-28,4:25 PM,Lakewood Celtic,QC United,2,1,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Boys,2026-06-28,4:45 PM,FCR Bluestars Silver,Eastside Arsenal,5,1,FINISHED,Leibel Field South
+2026 Season,,2026-06-28,6:15 PM,SASK EXCEL Female,Green and White,,,Scheduled,Kinsmen (Saskatoon)
+2026 Season,PSL U15 Girls,2026-06-28,9:15 AM,ASTRA Soccer Academy,U15G Saskatoon Alliance Blue,2,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-06-30,3:15 PM,Forge FC U15B,QC United,5,3,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U15 Boys,2026-06-30,4:45 PM,ASTRA Soccer Academy,U15B Saskatoon Alliance  Blue,3,2,FINISHED,Umea 4
+2026 Season,PSL U13 Girls,2026-06-30,5:40 PM,Eastside Barca,Lakewood Chelsea,0,5,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Boys,2026-06-30,7:00 PM,Forza Soccer Academy U15 Boys,Prince Albert Celtic,1,2,FINISHED,Forest Park 5
+2026 Season,PSL U13 Boys,2026-06-30,7:10 PM,Lakewood Celtic,Hollandia U13BP,2,2,FINISHED,Kavia Auto Body
+2026 Season,PSL U13 Boys,2026-07-02,5:10 PM,QC United,FCR Bluestars Blue,1,0,FINISHED,Front Field AffinityPlex
+2026 Season,PSL U13 Boys,2026-07-04,11:10 AM,Aurora Borealis,Forge FC West,9,0,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-04,12:40 PM,Hollandia U13BP,Prince Albert Celtic,6,3,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Boys,2026-07-04,12:40 PM,Lakewood Celtic,Forge FC East,3,8,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U15 Girls,2026-07-04,12:45 PM,QC United,Forge FC U15G,0,3,FINISHED,U of R Turf
+2026 Season,PSL U17 Girls,2026-07-04,2:15 PM,FCR Bluestars,Prince Albert Celtic,10,0,FINISHED,Mosaic Stadium
+2026 Season,PSL U13 Girls,2026-07-04,2:25 PM,FCR Bluestars Blue,Prince Albert Celtic,0,5,FINISHED,Back Field AffinityPlex
+2026 Season,PSL U17 Boys,2026-07-04,2:30 PM,ASTRA Soccer Academy,Prince Albert Celtic,2,3,FINISHED,Umea 5
+2026 Season,PSL U15 Boys,2026-07-04,3:15 PM,U15B Saskatoon Alliance Black,Forza Soccer Academy U15 Boys,0,3,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-07-04,4:15 PM,FCR Bluestars Blue,FCR Bluestars Silver,0,2,FINISHED,Mount Pleasant North 1
+2026 Season,PSL U13 Girls,2026-07-04,4:15 PM,FCR Bluestars Silver,QC United,0,4,FINISHED,Mount Pleasant North 2
+2026 Season,PSL U15 Boys,2026-07-04,5:15 PM,U15B Saskatoon Alliance  Blue,Forge FC U15B,6,2,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-07-04,6:15 PM,Prince Albert Celtic,QC United,2,3,FINISHED,Max Clunie
+2026 Season,PSL U17 Boys,2026-07-04,6:15 PM,QC United,Forge FC U17B,1,0,FINISHED,U of R Turf
+2026 Season,,2026-07-04,7:00 PM,SASK EXCEL Female,Thunder Bay,,,Scheduled,SMF Field
+2026 Season,PSL U17 Girls,2026-07-04,7:15 PM,U17G Saskatoon Alliance  Blue,U17G Saskatoon Alliance Black,2,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Girls,2026-07-04,9:10 AM,Aurora Rangers,ASTRA Soccer Academy,7,3,FINISHED,Kavia Auto Body
+2026 Season,PSL U15 Girls,2026-07-04,9:15 AM,ASTRA Soccer Academy,Forza Soccer Academy U15 Girls,4,0,FINISHED,Umea 5
+2026 Season,PSL U17 Boys,2026-07-04,9:15 AM,U17B Saskatoon Alliance  Blue,U17B Saskatoon Alliance Black,3,2,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Girls,2026-07-05,10:10 AM,FCR Bluestars Silver,Forge FC U13G,3,0,FINISHED,Front Field AffinityPlex
+2026 Season,PSL U13 Boys,2026-07-05,11:10 AM,QC United,FCR Bluestars Silver,2,4,FINISHED,Richardson Park 1
+2026 Season,PSL U15 Girls,2026-07-05,11:45 AM,U15G Saskatoon Alliance Black,Forza Soccer Academy U15 Girls,6,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-07-05,12:15 PM,ASTRA Soccer Academy,Forge FC U15B,2,1,FINISHED,Umea 5
+2026 Season,PSL U15 Girls,2026-07-05,12:15 PM,FCR Bluestars,Forge FC U15G,2,1,FINISHED,Mosaic Stadium
+2026 Season,PSL U13 Boys,2026-07-05,12:40 PM,Eastside Arsenal,Prince Albert Celtic,4,3,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-05,1:10 PM,Forge FC East,FCR Bluestars Blue,5,3,FINISHED,Jubilee Park
+2026 Season,PSL U15 Boys,2026-07-05,1:15 PM,Prince Albert Celtic,U15B Saskatoon Alliance  Blue,1,9,FINISHED,Max Clunie
+2026 Season,PSL U17 Boys,2026-07-05,1:45 PM,U17B Saskatoon Alliance Black,Prince Albert Celtic,6,3,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Girls,2026-07-05,2:10 PM,QC United,Prince Albert Celtic,0,1,FINISHED,Richardson Park 1
+2026 Season,PSL U17 Boys,2026-07-05,2:15 PM,FCR Bluestars,Forge FC U17B,1,1,FINISHED,Mosaic Stadium
+2026 Season,PSL U17 Boys,2026-07-05,3:45 PM,U17B Saskatoon Alliance  Blue,ASTRA Soccer Academy,5,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U17 Girls,2026-07-05,4:15 PM,FCR Bluestars,Prince Albert Celtic,11,0,FINISHED,Mosaic Stadium
+2026 Season,PSL U15 Boys,2026-07-05,5:15 PM,Forza Soccer Academy U15 Boys,QC United,6,0,FINISHED,Forest Park 3
+2026 Season,,2026-07-05,6:15 PM,SASK EXCEL Female,Alliance,,,Scheduled,Kinsmen (Saskatoon)
+2026 Season,PSL U13 Boys,2026-07-05,7:25 PM,Forza Soccer Academy U13 Boys,Lakewood Celtic,2,3,FINISHED,Forest Park F06 A
+2026 Season,PSL U15 Girls,2026-07-05,9:45 AM,U15G Saskatoon Alliance Blue,ASTRA Soccer Academy,0,4,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Girls,2026-07-06,6:10 PM,FCR Bluestars Silver,FCR Bluestars Blue,2,2,FINISHED,Front Field AffinityPlex
+2026 Season,PSL U17 Girls,2026-07-08,5:30 PM,U17G Saskatoon Alliance  Blue,U17G Saskatoon Alliance Black,1,4,FINISHED,Cherry Insurance Field
+2026 Season,PSL U15 Boys,2026-07-08,6:30 PM,FCR Bluestars,Forge FC U15B,2,1,FINISHED,Full Field - AffinityPlex
+2026 Season,,2026-07-08,8:35 PM,SASK EXCEL Female,Alliance,,,Scheduled,Kinsmen (Saskatoon)
+2026 Season,PSL U17 Boys,2026-07-09,5:00 PM,QC United,FCR Bluestars,2,0,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U15 Boys,2026-07-09,6:15 PM,Forza Soccer Academy U15 Boys,ASTRA Soccer Academy,0,1,FINISHED,Newsham 4
+2026 Season,PSL U15 Girls,2026-07-09,6:30 PM,QC United,FCR Bluestars,0,5,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U17 Boys,2026-07-10,5:15 PM,FCR Bluestars,Prince Albert Celtic,3,0,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U15 Boys,2026-07-10,6:15 PM,QC United,ASTRA Soccer Academy,0,3,FINISHED,U of R Turf
+2026 Season,PSL U13 Girls,2026-07-11,10:00 AM,Team 1,Team 8,4,1,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Girls,2026-07-11,10:00 AM,Team 2,Team 7,3,0,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Girls,2026-07-11,10:00 AM,Team 3,Team 6,4,2,FINISHED,Forest Park F06 A
+2026 Season,PSL U13 Girls,2026-07-11,10:00 AM,Team 4,Team 5,0,4,FINISHED,Forest Park F06 B
+2026 Season,PSL U15 Girls,2026-07-11,10:15 PM,Forge FC U15G,U15G Saskatoon Alliance Blue,4,0,FINISHED,Yara East
+2026 Season,,2026-07-11,11:00 AM,SASK EXCEL Female,FCM,,,Scheduled,SMF Field
+2026 Season,PSL U13 Boys,2026-07-11,12:00 PM,Eastside Arsenal,2nd Lowest Seeded QF Loser,2,3,FINISHED,Forest Park F06 A
+2026 Season,PSL U13 Boys,2026-07-11,12:00 PM,Highest seeded QF Loser,2nd Highest seeded QF Loser,6,0,FINISHED,Forest Park F06 B
+2026 Season,PSL U13 Boys,2026-07-11,12:00 PM,Team 11,Team 12,8,1,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-11,12:00 PM,Team 9,Team 10,6,2,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U15 Girls,2026-07-11,12:15 PM,QC United,Forza Soccer Academy U15 Girls,0,1,FINISHED,U of R Turf
+2026 Season,PSL U17 Boys,2026-07-11,12:15 PM,Forge FC U17B,ASTRA Soccer Academy,1,1,FINISHED,Yara West
+2026 Season,PSL U15 Boys,2026-07-11,1:15 PM,Forge FC U15B,Prince Albert Celtic,3,0,FINISHED,Irwin
+2026 Season,PSL U15 Girls,2026-07-11,1:15 PM,FCR Bluestars,ASTRA Soccer Academy,1,0,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U13 Boys,2026-07-11,1:45 PM,2nd Highest Seeded QF Winner,2nd Lowest Seeded QF Winner,1,4,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-11,1:45 PM,Highest Seeded QF Winner,Lowest Seeded QF Winner,1,0,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Girls,2026-07-11,1:45 PM,Highest seeded QF Loser,2nd Highest seeded QF loser,1,4,FINISHED,Forest Park F06 B
+2026 Season,PSL U13 Girls,2026-07-11,1:45 PM,Lowest Seeded QF Loser,Team 9,1,2,FINISHED,Forest Park F06 A
+2026 Season,PSL U15 Boys,2026-07-11,3:15 PM,U15B Saskatoon Alliance Black,FCR Bluestars,2,8,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Girls,2026-07-11,3:45 PM,2nd Highest Seeded QF Winner,2nd Lowest Seeded QF Winner,1,2,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Girls,2026-07-11,3:45 PM,Highest Seeded QF Winner,Lowest Seeded QF Winner,3,1,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Boys,2026-07-11,5:00 PM,Team 12,Team 10,,,Scheduled,Trail Appliance
+2026 Season,PSL U15 Boys,2026-07-11,5:15 PM,U15B Saskatoon Alliance  Blue,QC United,4,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U13 Boys,2026-07-11,5:30 PM,Team 11,Team 9,,,Scheduled,Cherry Insurance Field - A
+2026 Season,PSL U13 Girls,2026-07-11,5:30 PM,Team 9,2nd Lowest Seeded QF Loser,,,Scheduled,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-11,8:10 AM,Team 1,Team 8,1,2,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Boys,2026-07-11,8:10 AM,Team 2,Team 7,3,0,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-11,8:10 AM,Team 3,Team 6,3,2,FINISHED,Forest Park F06 A
+2026 Season,PSL U13 Boys,2026-07-11,8:10 AM,Team 4,Team 5,3,2,FINISHED,Forest Park F06 B
+2026 Season,PSL U15 Girls,2026-07-12,11:15 AM,QC United,ASTRA Soccer Academy,0,2,FINISHED,U of R Turf
+2026 Season,PSL U15 Girls,2026-07-12,11:15 AM,U15G Saskatoon Alliance Blue,U15G Saskatoon Alliance Black,0,3,FINISHED,Cherry Insurance Field
+2026 Season,PSL U13 Boys,2026-07-12,11:30 AM,Lowest Seeded QF Loser,2nd Highest seeded QF Loser,,,Scheduled,Forest Park F06 A
+2026 Season,PSL U13 Girls,2026-07-12,11:30 AM,2nd highest Seeded QF Loser,Team 9,,,Scheduled,Forest Park F06 B
+2026 Season,PSL U15 Boys,2026-07-12,12:15 PM,ASTRA Soccer Academy,Prince Albert Celtic,7,0,FINISHED,Umea 4
+2026 Season,PSL U15 Boys,2026-07-12,1:15 PM,U15B Saskatoon Alliance  Blue,FCR Bluestars,10,1,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Girls,2026-07-12,1:15 PM,FCR Bluestars,Forza Soccer Academy U15 Girls,5,1,FINISHED,Full Field - AffinityPlex
+2026 Season,PSL U13 Boys,2026-07-12,1:25 PM,Winner of Semi-Final 1,Winner of Semi-final 2,2,1,FINISHED,Cherry Insurance Field - A
+2026 Season,PSL U13 Girls,2026-07-12,1:50 PM,Winner of Semi-Final 1,Winner of Semi-final 2,1,2,FINISHED,Cherry Insurance Field - B
+2026 Season,PSL U15 Boys,2026-07-12,3:15 PM,Forza Soccer Academy U15 Boys,Forge FC U15B,0,6,FINISHED,Martensville Recreation Centre
+2026 Season,,2026-07-12,6:15 PM,SASK EXCEL Female,ASTRA,,,Scheduled,Kinsmen (Saskatoon)
+2026 Season,PSL U13 Boys,2026-07-12,8:10 AM,Loser of Semi-Final 1,Loser of Semi-Final 2,,,Scheduled,Cherry Insurance Field - A
+2026 Season,PSL U13 Girls,2026-07-12,8:10 AM,2nd Lowest Seeded QF Loser,Highest seeded QF Loser,,,Scheduled,Forest Park F06 B
+2026 Season,PSL U13 Girls,2026-07-12,8:10 AM,2nd highest Seeded QF Loser,Lowest Seeded QF Loser,,,Scheduled,Forest Park F06 A
+2026 Season,PSL U13 Girls,2026-07-12,8:10 AM,Loser of Semi-Final 1,Loser of Semi-Final 2,,,Scheduled,Cherry Insurance Field - B
+2026 Season,PSL U13 Boys,2026-07-12,9:00 AM,Team 12,Team 9,,,Scheduled,Trail Appliance
+2026 Season,PSL U13 Boys,2026-07-12,9:45 AM,2nd Lowest Seeded QF Loser,Highest seeded QF Loser,,,Scheduled,Forest Park F06 B
+2026 Season,PSL U13 Boys,2026-07-12,9:45 AM,Team 10,Team 11,,,Scheduled,Forest Park F06 A
+2026 Season,PSL U15 Boys,2026-07-13,6:40 PM,U15B Saskatoon Alliance Black,QC United,3,3,FINISHED,Cherry Insurance Field
+2026 Season,,2026-07-16,7:00 PM,SASK EXCEL Female,Lucania,,,Scheduled,SMF field
+2026 Season,PSL U15 Boys,2026-07-18,11:00 AM,1st Place,4th Place,3,0,FINISHED,Cherry Insurance Field
+2026 Season,PSL U15 Girls,2026-07-18,11:30 AM,1st Place,4th Place,7,0,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U17 Boys,2026-07-18,1:00 PM,2nd Place,3rd Place,2,0,FINISHED,Leibel Field
+2026 Season,PSL U17 Boys,2026-07-18,1:30 PM,1st Place,4th Place,2,1,FINISHED,Cherry Insurance Field
+2026 Season,PSL U15 Girls,2026-07-18,2:00 PM,2nd Place,3rd Place,1,2,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-07-18,4:00 PM,2nd Place,3rd Place,0,3,FINISHED,Cherry Insurance Field
+2026 Season,PSL U17 Girls,2026-07-18,9:00 AM,2nd Place,3rd Place,4,3,FINISHED,Kinsmen Turf Field
+2026 Season,PSL U15 Boys,2026-07-24,5:00 PM,Winner of Semi-Final,Winner of Semi-Final,5,0,FINISHED,Mosaic Stadium
+2026 Season,PSL U15 Girls,2026-07-24,7:30 PM,Winner of Semi-Final,Winner of Semi-Final,0,1,FINISHED,Mosaic Stadium
+2026 Season,PSL U17 Boys,2026-07-25,5:00 PM,Winner of Semi-Final,Winner of Semi-Final,1,0,FINISHED,Mosaic Stadium
+2026 Season,PSL U17 Girls,2026-07-25,7:30 PM,1st Place,Winner of Semi-Final,3,2,FINISHED,Mosaic Stadium
+2026 Season,U13 Boys,2026-07-29,10:00 AM,MLTC,Touchwood Agency Tribal Council,12,2,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Boys,2026-07-29,10:00 AM,Prince Albert Grand Council,Saskatoon Tribal Council,8,2,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-29,10:00 AM,Team Woodland,FHQTC,4,1,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-29,10:00 AM,Prince Albert Grand Council,FHQTC,4,3,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-29,10:00 AM,Prince Albert Grand Council,Saskatoon Tribal Council,0,6,FINISHED,
+2026 Season,U17 Boys,2026-07-29,10:00 AM,Prince Albert Grand Council,Saskatoon Tribal Council,2,4,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-29,11:00 AM,Agency Chiefs Tribal Council,Battlefords Agency Tribal Chiefs,0,7,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-29,11:00 AM,BRFN,Yorkton Tribal Council,6,0,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Boys,2026-07-29,11:00 AM,Onion Lake Cree Nation,TBOCN,2,6,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-29,11:00 AM,Saskatoon Tribal Council,Agency Chiefs Tribal Council,6,1,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-29,11:00 AM,MLTC,Agency Chiefs Tribal Council,1,3,FINISHED,
+2026 Season,U17 Boys,2026-07-29,11:00 AM,Agency Chiefs Tribal Council,TBCON,0,9,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-29,12:00 PM,MLTC,Touchwood Agency Tribal Council,14,0,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Girls,2026-07-29,12:00 PM,Prince Albert Grand Council,Saskatoon Tribal Council,7,3,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-29,12:00 PM,Team Woodland,FHQTC 13U Female Soccer,3,4,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-29,12:00 PM,Onion Lake Cree Nation,BRFN,1,5,FINISHED,North Battleford- North Comp
+2026 Season,U17 Boys,2026-07-29,12:00 PM,BRFN,Battlefords Agency Tribal Chiefs,0,1,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-29,1:00 PM,Agency Chiefs Tribal Council,Battlefords Agency Tribal Chiefs,0,12,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-29,1:00 PM,BRFN,Yorkton Tribal Council,18,0,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Girls,2026-07-29,1:00 PM,Onion Lake Cree Nation,TBOCN,0,10,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-29,1:00 PM,Team Woodland,TBOCN,1,5,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-29,1:00 PM,BRFN,FHQTC,6,0,FINISHED,
+2026 Season,U17 Girls,2026-07-29,1:00 PM,Team Woodland,MLTC,17,0,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-29,2:00 PM,FHQTC,Onion Lake Cree Nation,1,3,FINISHED,Holy Family Park -  Field 1
+2026 Season,U13 Boys,2026-07-29,2:00 PM,Saskatoon Tribal Council,Agency Chiefs Tribal Council,2,8,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-29,2:00 PM,Touchwood Agency Tribal Council,BRFN,0,12,FINISHED,Holy Family Park -  Field 3
+2026 Season,U15 Boys,2026-07-29,2:00 PM,Prince Albert Grand Council,Battlefords Agency Tribal Chiefs,0,3,FINISHED,North Battleford- North Comp
+2026 Season,U17 Girls,2026-07-29,2:00 PM,Prince Albert Grand Council,Saskatoon Tribal Council,2,0,FINISHED,Centennial Field 1
+2026 Season,U15 Girls,2026-07-29,2:30 PM,TBOCN,Saskatoon Tribal Council,2,0,FINISHED,
+2026 Season,U13 Boys,2026-07-29,3:00 PM,MLTC,Yorkton Tribal Council,2,5,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Boys,2026-07-29,3:00 PM,Prince Albert Grand Council,Battlefords Agency Tribal Chiefs,0,8,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-29,3:00 PM,TBOCN,Team Woodland,5,1,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-29,3:00 PM,MLTC,Saskatoon Tribal Council,0,4,FINISHED,North Battleford- North Comp
+2026 Season,U17 Girls,2026-07-29,3:00 PM,Agency Chiefs Tribal Council,TBCON,1,9,FINISHED,Centennial Field 1
+2026 Season,U15 Girls,2026-07-29,3:30 PM,Battlefords Agency Tribal Chiefs,Agency Chiefs Tribal Council,2,0,FINISHED,
+2026 Season,U13 Girls,2026-07-29,4:00 PM,FHQTC 13U Female Soccer,Onion Lake Cree Nation,4,1,FINISHED,Holy Family Park -  Field 1
+2026 Season,U13 Girls,2026-07-29,4:00 PM,Saskatoon Tribal Council,Agency Chiefs Tribal Council,8,0,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-29,4:00 PM,Touchwood Agency Tribal Council,BRFN,0,18,FINISHED,Holy Family Park -  Field 3
+2026 Season,U15 Boys,2026-07-29,4:00 PM,FHQTC,Onion Lake Cree Nation,2,4,FINISHED,North Battleford- North Comp
+2026 Season,U17 Girls,2026-07-29,4:00 PM,BRFN,Battlefords Agency Tribal Chiefs,0,4,FINISHED,Centennial Field 1
+2026 Season,U15 Girls,2026-07-29,4:30 PM,BRFN,Team Woodland,4,0,FINISHED,
+2026 Season,U13 Girls,2026-07-29,5:00 PM,Battlefords Agency Tribal Chiefs,Prince Albert Grand Council,13,0,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-29,5:00 PM,TBOCN,Team Woodland,12,0,FINISHED,Holy Family Park -  Field 1
+2026 Season,U13 Girls,2026-07-29,5:00 PM,Yorkton Tribal Council,MLTC,0,15,FINISHED,Holy Family Park -  Field 3
+2026 Season,U15 Boys,2026-07-29,5:00 PM,TBOCN,Agency Chiefs Tribal Council,2,0,FINISHED,North Battleford- North Comp
+2026 Season,U17 Boys,2026-07-29,5:00 PM,Team Woodland,Agency Chiefs Tribal Council,15,0,FINISHED,Centennial Field 1
+2026 Season,U15 Girls,2026-07-29,5:30 PM,TBOCN,Prince Albert Grand Council,3,0,FINISHED,
+2026 Season,U15 Boys,2026-07-29,6:00 PM,Battlefords Agency Tribal Chiefs,BRFN,0,1,FINISHED,North Battleford- North Comp
+2026 Season,U17 Boys,2026-07-29,6:00 PM,BRFN,Prince Albert Grand Council,8,0,FINISHED,Centennial Field 1
+2026 Season,U15 Girls,2026-07-29,6:30 PM,Battlefords Agency Tribal Chiefs,MLTC,6,0,FINISHED,
+2026 Season,U17 Boys,2026-07-29,7:00 PM,TBCON,MLTC,11,0,FINISHED,Centennial Field 1
+2026 Season,U17 Boys,2026-07-29,8:00 PM,Battlefords Agency Tribal Chiefs,Saskatoon Tribal Council,13,1,FINISHED,Centennial Field 1
+2026 Season,U15 Boys,2026-07-29,9:00 AM,Team Woodland,MLTC,1,3,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-29,9:00 AM,Team Woodland,FHQTC,6,1,FINISHED,
+2026 Season,U17 Boys,2026-07-29,9:00 AM,Team Woodland,MLTC,7,0,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-30,10:00 AM,FHQTC,TBOCN,0,9,FINISHED,Holy Family Park -  Field 1
+2026 Season,U13 Boys,2026-07-30,10:00 AM,Saskatoon Tribal Council,Battlefords Agency Tribal Chiefs,0,10,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-30,10:00 AM,Touchwood Agency Tribal Council,Yorkton Tribal Council,1,13,FINISHED,Holy Family Park -  Field 3
+2026 Season,U15 Boys,2026-07-30,10:00 AM,Saskatoon Tribal Council,Team Woodland,2,0,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-30,10:00 AM,Team Woodland,MLTC,5,0,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Girls,2026-07-30,10:00 AM,MLTC,Agency Chiefs Tribal Council,0,5,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-30,11:00 AM,BRFN,MLTC,5,0,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Girls,2026-07-30,11:00 AM,Prince Albert Grand Council,Agency Chiefs Tribal Council,5,1,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-30,11:00 AM,Team Woodland,Onion Lake Cree Nation,2,2,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-30,11:00 AM,FHQTC,BRFN,0,8,FINISHED,North Battleford- North Comp
+2026 Season,U17 Girls,2026-07-30,11:00 AM,Battlefords Agency Tribal Chiefs,Prince Albert Grand Council,6,1,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-30,12:00 PM,Battlefords Agency Tribal Chiefs,Saskatoon Tribal Council,9,0,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-30,12:00 PM,FHQTC 13U Female Soccer,TBOCN,0,9,FINISHED,Holy Family Park -  Field 1
+2026 Season,U13 Girls,2026-07-30,12:00 PM,Touchwood Agency Tribal Council,Yorkton Tribal Council,4,0,FINISHED,Holy Family Park -  Field 3
+2026 Season,U15 Boys,2026-07-30,12:00 PM,Agency Chiefs Tribal Council,MLTC,5,2,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-30,12:00 PM,BRFN,TBOCN,0,4,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Girls,2026-07-30,12:00 PM,BRFN,Saskatoon Tribal Council,3,0,FINISHED,Centennial Field 1
+2026 Season,U15 Boys,2026-07-30,1:00 PM,Onion Lake Cree Nation,Battlefords Agency Tribal Chiefs,0,4,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-30,1:00 PM,FHQTC,MLTC,0,0,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Boys,2026-07-30,1:00 PM,Team Woodland,TBCON,0,4,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-30,2:00 PM,BRFN,Team Woodland,5,0,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-30,2:00 PM,TBOCN,Battlefords Agency Tribal Chiefs,0,2,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-30,2:00 PM,Saskatoon Tribal Council,TBOCN,2,0,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-30,2:00 PM,Agency Chiefs Tribal Council,Team Woodland,2,0,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Boys,2026-07-30,2:00 PM,MLTC,Agency Chiefs Tribal Council,2,0,FINISHED,Centennial Field 1
+2026 Season,U15 Boys,2026-07-30,3:00 PM,BRFN,Prince Albert Grand Council,3,3,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-30,3:00 PM,Battlefords Agency Tribal Chiefs,Saskatoon Tribal Council,1,2,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Boys,2026-07-30,3:00 PM,Prince Albert Grand Council,Battlefords Agency Tribal Chiefs,0,5,FINISHED,Centennial Field 1
+2026 Season,U15 Boys,2026-07-30,4:00 PM,Team Woodland,Agency Chiefs Tribal Council,0,0,FINISHED,North Battleford- North Comp
+2026 Season,U17 Boys,2026-07-30,4:00 PM,Saskatoon Tribal Council,BRFN,0,3,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-30,5:00 PM,BRFN,MLTC,,,Scheduled,Holy Family Park -  Field 2
+2026 Season,U13 Girls,2026-07-30,5:00 PM,TBOCN,Battlefords Agency Tribal Chiefs,,,Scheduled,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-30,5:00 PM,FHQTC,Battlefords Agency Tribal Chiefs,0,8,FINISHED,North Battleford- North Comp
+2026 Season,U17 Girls,2026-07-30,5:00 PM,Agency Chiefs Tribal Council,Team Woodland,1,4,FINISHED,Centennial Field 1
+2026 Season,U15 Boys,2026-07-30,6:00 PM,MLTC,TBOCN,0,5,FINISHED,North Battleford- North Comp
+2026 Season,U17 Girls,2026-07-30,6:00 PM,BRFN,Prince Albert Grand Council,1,1,FINISHED,Centennial Field 1
+2026 Season,U17 Girls,2026-07-30,7:00 PM,TBCON,MLTC,12,0,FINISHED,Centennial Field 1
+2026 Season,U17 Girls,2026-07-30,8:00 PM,Battlefords Agency Tribal Chiefs,Saskatoon Tribal Council,9,0,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-30,9:00 AM,MLTC,BRFN,0,10,FINISHED,Holy Family Park -  Field 3
+2026 Season,U13 Boys,2026-07-30,9:00 AM,Prince Albert Grand Council,Agency Chiefs Tribal Council,1,12,FINISHED,Holy Family Park -  Field 2
+2026 Season,U13 Boys,2026-07-30,9:00 AM,Team Woodland,Onion Lake Cree Nation,3,1,FINISHED,Holy Family Park -  Field 1
+2026 Season,U15 Boys,2026-07-30,9:00 AM,Onion Lake Cree Nation,Prince Albert Grand Council,2,1,FINISHED,North Battleford- North Comp
+2026 Season,U15 Girls,2026-07-30,9:00 AM,Agency Chiefs Tribal Council,FHQTC,6,1,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Girls,2026-07-30,9:00 AM,TBCON,Team Woodland,1,2,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-31,10:00 AM,MLTC,TBOCN,0,4,FINISHED,Holy Family Park -  Field 2
+2026 Season,U17 Girls,2026-07-31,10:00 AM,Battlefords Agency Tribal Chiefs,TBCON,5,1,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Girls,2026-07-31,10:00 AM,Team Woodland,BRFN,1,0,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-31,11:00 AM,TBOCN,Team Woodland,8,3,FINISHED,Holy Family Park -  Field 2
+2026 Season,U15 Girls,2026-07-31,11:00 AM,BRFN,Battlefords Agency Tribal Chiefs,1,2,FINISHED,North Battleford- Inside Track
+2026 Season,U15 Girls,2026-07-31,11:00 AM,TBOCN,Saskatoon Tribal Council,0,1,FINISHED,Centennial Field 1
+2026 Season,U13 Girls,2026-07-31,12:00 PM,Battlefords Agency Tribal Chiefs,BRFN,2,0,FINISHED,Holy Family Park -  Field 2
+2026 Season,U15 Boys,2026-07-31,12:00 PM,Battlefords Agency Tribal Chiefs,BRFN,2,0,FINISHED,North Battleford- Inside Track
+2026 Season,U15 Boys,2026-07-31,12:00 PM,Saskatoon Tribal Council,TBOCN,3,2,FINISHED,Centennial Field 1
+2026 Season,U13 Boys,2026-07-31,1:00 PM,Battlefords Agency Tribal Chiefs,BRFN,2,0,FINISHED,Holy Family Park -  Field 2
+2026 Season,U17 Boys,2026-07-31,1:00 PM,BRFN,Team Woodland,0,5,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Boys,2026-07-31,1:00 PM,TBCON,Battlefords Agency Tribal Chiefs,2,3,FINISHED,Centennial Field 1
+2026 Season,U17 Girls,2026-07-31,2:00 PM,BRFN,TBCON,4,0,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Girls,2026-07-31,2:00 PM,Battlefords Agency Tribal Chiefs,Team Woodland,,,Scheduled,Centennial Field 1
+2026 Season,U15 Boys,2026-07-31,8:00 AM,BRFN,TBOCN,,,Scheduled,North Battleford- Inside Track
+2026 Season,U15 Boys,2026-07-31,8:00 AM,Saskatoon Tribal Council,Battlefords Agency Tribal Chiefs,1,0,FINISHED,Centennial Field 1
+2026 Season,U17 Boys,2026-07-31,9:00 AM,Battlefords Agency Tribal Chiefs,Team Woodland,4,0,FINISHED,North Battleford- Inside Track
+2026 Season,U17 Boys,2026-07-31,9:00 AM,TBCON,BRFN,3,2,FINISHED,Centennial Field 1
+2026 Season,Womens Futsal Div 1,2026-11-22,7:30 PM,SK EXCEL W1,Saskatoon GW1,0,10,FINISHED,Family Focus
+2026 Season,Womens Futsal Div 1,2026-11-29,5:30 PM,SK EXCEL W1,TD Soccer Futsal Academy,3,3,FINISHED,Family Focus
+2026 Season,Womens Futsal Div 1,2026-12-05,7:30 PM,SK Unity WFC,SK EXCEL W1,10,2,FINISHED,Family Focus
+2026 Season,Womens Futsal Div 1,2026-12-13,4:30 PM,SK EXCEL W2,SK EXCEL W1,6,4,FINISHED,Family Focus
+2026 Season,Womens Futsal Div 1,2026-12-20,6:30 PM,Saskatoon GW1,SK EXCEL W1,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-01-10,5:30 PM,TD Soccer Futsal Academy,SK EXCEL W1,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-01-17,7:30 PM,SK EXCEL W1,SK Unity WFC,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-01-31,4:30 PM,SK EXCEL W1,SK EXCEL W2,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-02-07,6:30 PM,SK EXCEL W1,Saskatoon GW1,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-02-21,9:30 PM,SK EXCEL W1,TD Soccer Futsal Academy,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-03-07,9:30 PM,SK Unity WFC,SK EXCEL W1,,,Scheduled,Family Focus
+2026 Season,Womens Futsal Div 1,2027-03-14,6:30 PM,SK EXCEL W2,SK EXCEL W1,,,Scheduled,Family Focus

@@ -1,4 +1,5 @@
 const { withMiddleware } = require('../lib/middleware.js');
+const L = require('../lib/leagues.js');
 const { includes, paginate, readCsv } = require('../lib/data.js');
 const { CURRENT_SEASON, getOfficialMatches, normalizeTeam } = require('../lib/sdp.js');
 
@@ -61,7 +62,30 @@ async function loadMatches(requestedSeason) {
   return [...archive.filter((match) => match.season !== CURRENT_SEASON), ...current];
 }
 
+function otherLeagueMatches(req, res, { track, errors }, league) {
+  const order = String(req.query.order || 'asc').toLowerCase();
+  if (!['asc', 'desc'].includes(order)) return errors.badRequest(res, 'order must be asc or desc');
+  let matches = L.matches(league, req.query.season);
+  const status = req.query.status ? String(req.query.status).toUpperCase() : null;
+  if (req.query.team) matches = matches.filter((m) => includes(`${m.home_team} ${m.away_team}`, req.query.team));
+  if (status) matches = matches.filter((m) => m.status === status);
+  if (req.query.date) matches = matches.filter((m) => m.date === req.query.date);
+  if (req.query.from) matches = matches.filter((m) => m.date >= req.query.from);
+  if (req.query.to) matches = matches.filter((m) => m.date <= req.query.to);
+  matches.sort((a, b) => (order === 'asc' ? 1 : -1) * `${a.date}${a.kickoff_utc || ''}`.localeCompare(`${b.date}${b.kickoff_utc || ''}`));
+  const page = paginate(matches, req.query);
+  track(200);
+  return res.status(200).json({
+    league: L.summary(league),
+    total: page.total, count: page.count, limit: page.limit, offset: page.offset,
+    has_more: page.has_more, matches: page.items,
+    coverage: { seasons: L.seasonKeys(league).filter((s) => league.seasons[s].matches).map(L.seasonLabel) },
+  });
+}
+
 async function matchesHandler(req, res, { track, errors, validateNumber }) {
+  const lg = L.leagueParam(req.query);
+  if (!lg.cpl) return lg.league ? otherLeagueMatches(req, res, { track, errors }, lg.league) : L.unknownLeague(res, errors, lg.id);
   const seasonCheck = validateNumber(req.query.season, 'season', 2019, 2030);
   if (!seasonCheck.valid) return errors.badRequest(res, seasonCheck.error);
   const status = req.query.status ? String(req.query.status).toUpperCase() : null;

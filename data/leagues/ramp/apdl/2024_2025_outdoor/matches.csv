@@ -1,0 +1,525 @@
+season,division,date,time,home,away,home_goals,away_goals,status,venue
+2024/2025 Outdoor,U14 Boys,2024-09-07,11:00 AM,St Albert Impact 11B,Calgary Villains 11B,1,2,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Boys,2024-09-07,12:00 PM,Edmonton Scottish 11B,Calgary MUSC 11B,12,0,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U16 Boys,2024-09-07,12:00 PM,Calgary Villains 09B,Edmonton Scottish 09B,6,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-07,12:00 PM,Calgary Villains 09G,Edmonton Scottish 09G,3,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2024-09-07,1:00 PM,St Albert Impact 11G,Calgary Villains 11G,4,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Girls,2024-09-07,2:00 PM,Edmonton Scottish 11G,Calgary MUSC 11G,1,0,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U14 Boys,2024-09-07,2:30 PM,Calgary Blizzard 11B,Edmonton BTB 11B,2,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2024-09-07,2:30 PM,Calgary Rangers 09B,St Albert Impact 09B,2,3,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Girls,2024-09-07,5:00 PM,Calgary Blizzard 11G,Edmonton BTB 11G,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2024-09-07,5:00 PM,Calgary Rangers 09G,St Albert Impact 09G,1,3,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2024-09-07,9:30 AM,Calgary SWU 09B,Calgary Foothills 09B,0,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-07,9:30 AM,Calgary SWU 09G,Calgary Foothills 09G,0,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2024-09-08,11:00 AM,St Albert Impact 10B,Calgary Villains 10B,0,4,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Girls,2024-09-08,12:00 PM,Calgary Blizzard 10G,Edmonton BTB 10G,3,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-09-08,12:00 PM,Calgary Rangers 08B,St Albert Impact 08B,0,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2024-09-08,12:45 PM,Edmonton Scottish 10G,Calgary MUSC 10G,4,0,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U15 Girls,2024-09-08,1:00 PM,St Albert Impact 10G,Calgary Villains 10G,4,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U17 Girls,2024-09-08,2:00 PM,Edmonton Scottish 08G,Calgary Villains 08G,1,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Boys,2024-09-08,2:30 PM,Calgary Blizzard 10B,Edmonton BTB 10B,3,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-09-08,2:30 PM,Calgary Foothills 08B,Edmonton Scottish 08B,1,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U17 Boys,2024-09-08,9:30 AM,Calgary Villains 08B,Calgary SWU 08B,2,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2024-09-10,5:40 PM,Calgary Foothills 11B,Calgary MUSC 11B,8,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2024-09-10,5:40 PM,Calgary SWU 11B,Calgary Blizzard 11B,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2024-09-10,6:10 PM,Calgary Rangers 09G,Calgary MUSC 09G,3,0,FINISHED,Edge School
+2024/2025 Outdoor,U14 Girls,2024-09-10,8:10 PM,Calgary Foothills 11G,Calgary MUSC 11G,8,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-10,8:10 PM,Calgary SWU 11G,Calgary Blizzard 11G,1,6,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-09-12,5:30 PM,Calgary Rangers 08B,Calgary Foothills 08B,2,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2024-09-12,5:40 PM,Calgary Foothills 10G,Calgary MUSC 10G,2,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2024-09-12,8:10 PM,Calgary Foothills 10B,Calgary MUSC 10B,3,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-14,10:00 AM,Edmonton BTB 11G,Calgary SWU 11G,0,1,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U14 Boys,2024-09-14,10:10 AM,Calgary Rangers 11B,Calgary Villains 11B,1,0,FINISHED,Edge School
+2024/2025 Outdoor,U16 Boys,2024-09-14,10:10 AM,Calgary Foothills 09B,Calgary MUSC 09B,1,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2024-09-14,11:00 AM,St Albert Impact 09B,Calgary SWU 09B,2,1,FINISHED,Riel Field 2
+2024/2025 Outdoor,U14 Boys,2024-09-14,12:00 PM,Edmonton BTB 11B,Calgary SWU 11B,3,1,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U16 Boys,2024-09-14,12:00 PM,Edmonton Scottish 09B,Calgary Rangers 09B,2,0,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U14 Boys,2024-09-14,12:40 PM,Calgary MUSC 11B,St Albert Impact 11B,2,3,FINISHED,Edge School
+2024/2025 Outdoor,U16 Girls,2024-09-14,12:40 PM,Calgary Foothills 09G,Calgary MUSC 09G,8,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-14,1:00 PM,St Albert Impact 09G,Calgary SWU 09G,4,0,FINISHED,Riel Field 2
+2024/2025 Outdoor,U16 Girls,2024-09-14,2:00 PM,Edmonton Scottish 09G,Calgary Rangers 09G,1,3,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U14 Boys,2024-09-14,3:10 PM,Calgary Foothills 11B,Edmonton Scottish 11B,0,7,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-14,3:10 PM,Calgary Rangers 11G,Calgary Villains 11G,3,0,FINISHED,Edge School
+2024/2025 Outdoor,U14 Girls,2024-09-14,5:40 PM,Calgary Foothills 11G,Edmonton Scottish 11G,3,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-14,5:40 PM,Calgary MUSC 11G,St Albert Impact 11G,0,3,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-09-15,10:10 AM,Calgary Foothills 10G,Edmonton Scottish 10G,2,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-09-15,10:10 AM,Calgary Rangers 10G,Calgary Villains 10G,2,3,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-09-15,11:00 AM,Edmonton BTB 10G,Calgary SWU 10G,5,0,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U15 Boys,2024-09-15,12:40 PM,Calgary MUSC 10B,St Albert Impact 10B,3,5,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-09-15,12:40 PM,Calgary MUSC 10G,St Albert Impact 10G,0,6,FINISHED,Edge School
+2024/2025 Outdoor,U15 Boys,2024-09-15,1:00 PM,Edmonton BTB 10B,Calgary SWU 10B,4,0,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U17 Boys,2024-09-15,1:00 PM,St Albert Impact 08B,Calgary SWU 08B,2,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Boys,2024-09-15,3:10 PM,Calgary Rangers 10B,Calgary Villains 10B,2,0,FINISHED,Edge School
+2024/2025 Outdoor,U17 Boys,2024-09-15,5:40 PM,Calgary Villains 08B,Edmonton Scottish 08B,3,2,FINISHED,Edge School
+2024/2025 Outdoor,U17 Girls,2024-09-15,8:10 PM,Calgary Villains 08G,Calgary Rangers 08G,2,6,FINISHED,Edge School
+2024/2025 Outdoor,U14 Boys,2024-09-17,5:40 PM,Calgary Villains 11B,Calgary SWU 11B,1,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-17,5:40 PM,Calgary Foothills 11G,Calgary Rangers 11G,0,0,FINISHED,Edge School
+2024/2025 Outdoor,U16 Boys,2024-09-17,5:40 PM,Calgary Villains 09B,Calgary SWU 09B,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2024-09-17,5:45 PM,Edmonton Scottish 09B,St Albert Impact 09B,2,1,FINISHED,Hamish Black Field #2
+2024/2025 Outdoor,U16 Girls,2024-09-17,5:45 PM,Edmonton Scottish 09G,St Albert Impact 09G,3,8,FINISHED,Hamish Black Field #1
+2024/2025 Outdoor,U14 Boys,2024-09-17,8:10 PM,Calgary Foothills 11B,Calgary Rangers 11B,2,1,FINISHED,Edge School
+2024/2025 Outdoor,U14 Girls,2024-09-17,8:10 PM,Calgary Villains 11G,Calgary SWU 11G,4,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-17,8:10 PM,Calgary Villains 09G,Calgary SWU 09G,5,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2024-09-18,5:40 PM,Calgary Foothills 10B,Calgary Rangers 10B,3,2,FINISHED,Edge School
+2024/2025 Outdoor,U15 Boys,2024-09-18,5:40 PM,Calgary Villains 10B,Calgary SWU 10B,6,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-09-18,8:10 PM,Calgary Foothills 08B,Calgary SWU 08B,1,7,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-09-18,8:10 PM,Calgary Villains 08B,Calgary Rangers 08B,4,1,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-09-19,5:40 PM,Calgary Foothills 10G,Calgary Rangers 10G,4,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-09-19,5:40 PM,Calgary Villains 10G,Calgary SWU 10G,5,1,FINISHED,Edge School
+2024/2025 Outdoor,U17 Girls,2024-09-19,8:10 PM,Calgary Foothills 08G,Calgary Rangers 08G,3,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-21,10:00 AM,Edmonton BTB 11G,Calgary Foothills 11G,1,3,FINISHED,Clareview Turf
+2024/2025 Outdoor,U14 Boys,2024-09-21,10:10 AM,Calgary SWU 11B,Edmonton Scottish 11B,0,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2024-09-21,11:00 AM,St Albert Impact 09B,Calgary Villains 09B,2,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Boys,2024-09-21,12:00 PM,Calgary Rangers 11B,St Albert Impact 11B,1,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Boys,2024-09-21,12:00 PM,Edmonton BTB 11B,Calgary Foothills 11B,0,0,FINISHED,Clareview Turf
+2024/2025 Outdoor,U14 Girls,2024-09-21,12:40 PM,Calgary SWU 11G,Edmonton Scottish 11G,0,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-21,1:00 PM,St Albert Impact 09G,Calgary Villains 09G,3,5,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Girls,2024-09-21,2:30 PM,Calgary Rangers 11G,St Albert Impact 11G,0,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2024-09-21,2:30 PM,Edmonton Scottish 09B,Calgary MUSC 09B,0,0,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U16 Boys,2024-09-21,3:10 PM,Calgary Foothills 09B,Calgary Rangers 09B,4,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-21,4:30 PM,Edmonton Scottish 09G,Calgary MUSC 09G,3,3,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U14 Girls,2024-09-21,5:00 PM,Calgary Blizzard 11G,Calgary MUSC 11G,4,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2024-09-21,5:40 PM,Calgary Foothills 09G,Calgary Rangers 09G,4,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2024-09-21,9:30 AM,Calgary Blizzard 11B,Calgary MUSC 11B,3,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2024-09-22,10:10 AM,Calgary Blizzard 10B,Calgary MUSC 10B,4,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-09-22,11:00 AM,Edmonton BTB 10G,Calgary Foothills 10G,1,3,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U15 Boys,2024-09-22,12:00 PM,Calgary Rangers 10B,St Albert Impact 10B,2,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2024-09-22,1:00 PM,Edmonton BTB 10B,Calgary Foothills 10B,0,2,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U17 Boys,2024-09-22,1:00 PM,St Albert Impact 08B,Calgary Foothills 08B,2,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Girls,2024-09-22,2:30 PM,Calgary Rangers 10G,St Albert Impact 10G,0,4,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U17 Girls,2024-09-22,3:00 PM,Edmonton Scottish 08G,Calgary Foothills 08G,2,7,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Girls,2024-09-22,3:10 PM,Calgary SWU 10G,Edmonton Scottish 10G,0,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Boys,2024-09-22,5:40 PM,Calgary SWU 08B,Edmonton Scottish 08B,0,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-09-22,9:30 AM,Calgary Blizzard 10G,Calgary MUSC 10G,7,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Boys,2024-09-24,5:30 PM,Calgary Rangers 11B,Calgary MUSC 11B,9,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Boys,2024-09-24,5:30 PM,St Albert Impact 11B,Edmonton BTB 11B,1,11,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Girls,2024-09-24,5:30 PM,St Albert Impact 11G,Edmonton BTB 11G,3,1,FINISHED,Riel Field 2
+2024/2025 Outdoor,U14 Boys,2024-09-24,5:40 PM,Calgary Villains 11B,Calgary Blizzard 11B,3,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2024-09-24,5:40 PM,Calgary MUSC 09B,Calgary Villains 09B,2,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-09-24,7:10 PM,Calgary Rangers 11G,Calgary MUSC 11G,6,0,FINISHED,Edge School
+2024/2025 Outdoor,U14 Girls,2024-09-24,8:10 PM,Calgary Villains 11G,Calgary Blizzard 11G,0,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2024-09-24,8:10 PM,Calgary MUSC 09G,Calgary Villains 09G,2,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2024-09-26,5:30 PM,St Albert Impact 10B,Edmonton BTB 10B,2,2,FINISHED,Riel Field 2
+2024/2025 Outdoor,U15 Girls,2024-09-26,5:30 PM,Calgary Rangers 10G,Calgary MUSC 10G,2,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2024-09-26,5:30 PM,St Albert Impact 10G,Edmonton BTB 10G,2,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Girls,2024-09-26,5:40 PM,Calgary Villains 10G,Calgary Blizzard 10G,0,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-09-26,5:40 PM,Calgary Foothills 08B,Calgary Villains 08B,1,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Boys,2024-09-26,5:45 PM,Edmonton Scottish 08B,St Albert Impact 08B,3,1,FINISHED,Hamish Black Field #2
+2024/2025 Outdoor,U15 Boys,2024-09-26,7:10 PM,Calgary Rangers 10B,Calgary MUSC 10B,0,1,FINISHED,Edge School
+2024/2025 Outdoor,U15 Boys,2024-09-26,8:10 PM,Calgary Villains 10B,Calgary Blizzard 10B,3,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2024-09-28,10:10 AM,Calgary Blizzard 11B,St Albert Impact 11B,8,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2024-09-28,10:10 AM,Calgary SWU 11B,Calgary Foothills 11B,0,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2024-09-28,11:00 AM,St Albert Impact 09B,Calgary Foothills 09B,2,4,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Girls,2024-09-28,12:00 PM,Edmonton Scottish 11G,Calgary Rangers 11G,1,1,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U14 Boys,2024-09-28,12:40 PM,Calgary MUSC 11B,Edmonton BTB 11B,0,7,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2024-09-28,12:40 PM,Calgary Blizzard 11G,St Albert Impact 11G,0,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-28,1:00 PM,St Albert Impact 09G,Calgary Foothills 09G,3,2,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Boys,2024-09-28,2:00 PM,Edmonton Scottish 11B,Calgary Rangers 11B,2,0,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U14 Girls,2024-09-28,3:10 PM,Calgary MUSC 11G,Edmonton BTB 11G,0,7,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-09-28,3:10 PM,Calgary SWU 09G,Edmonton Scottish 09G,3,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2024-09-28,5:40 PM,Calgary SWU 11G,Calgary Foothills 11G,0,7,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2024-09-28,5:40 PM,Calgary SWU 09B,Edmonton Scottish 09B,2,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2024-09-29,10:10 AM,Calgary SWU 10B,Calgary Foothills 10B,2,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2024-09-29,10:10 AM,Calgary SWU 10G,Calgary Foothills 10G,0,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-09-29,12:00 PM,Edmonton Scottish 10G,Calgary Rangers 10G,1,0,FINISHED,Mill Woods Park Turf
+2024/2025 Outdoor,U15 Boys,2024-09-29,12:40 PM,Calgary Blizzard 10B,St Albert Impact 10B,4,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2024-09-29,12:40 PM,Calgary Blizzard 10G,St Albert Impact 10G,4,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2024-09-29,12:40 PM,Calgary Rangers 09B,Calgary MUSC 09B,0,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U17 Boys,2024-09-29,1:00 PM,St Albert Impact 08B,Calgary Villains 08B,0,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U17 Boys,2024-09-29,2:00 PM,Edmonton Scottish 08B,Calgary Rangers 08B,2,1,FINISHED,Mill Woods Park Turf
+2024/2025 Outdoor,U17 Girls,2024-09-29,2:40 PM,Calgary Rangers 08G,Edmonton Scottish 08G,5,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2024-09-29,3:10 PM,Calgary MUSC 10B,Edmonton BTB 10B,1,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2024-09-29,3:10 PM,Calgary MUSC 10G,Edmonton BTB 10G,0,6,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Girls,2024-09-29,5:40 PM,Calgary Villains 08G,Calgary Foothills 08G,1,6,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2024-09-30,5:40 PM,Calgary Villains 09G,Calgary Foothills 09G,0,3,FINISHED,Edge School
+2024/2025 Outdoor,U16 Boys,2024-09-30,8:10 PM,Calgary Villains 09B,Calgary Foothills 09B,1,5,FINISHED,Edge School
+2024/2025 Outdoor,U14 Boys,2024-10-01,5:40 PM,Calgary Blizzard 11B,Calgary Rangers 11B,2,1,FINISHED,Edge School
+2024/2025 Outdoor,U14 Girls,2024-10-01,5:40 PM,Calgary Villains 11G,Calgary Foothills 11G,1,6,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2024-10-01,6:00 PM,Edmonton Scottish 11B,St Albert Impact 11B,6,4,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Girls,2024-10-01,8:00 PM,Edmonton Scottish 11G,St Albert Impact 11G,0,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2024-10-01,8:10 PM,Calgary Villains 11B,Calgary Foothills 11B,4,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-10-01,8:10 PM,Calgary Blizzard 11G,Calgary Rangers 11G,1,2,FINISHED,Edge School
+2024/2025 Outdoor,U15 Boys,2024-10-02,5:40 PM,Calgary Blizzard 10B,Calgary Rangers 10B,1,2,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-10-02,8:10 PM,Calgary Blizzard 10G,Calgary Rangers 10G,4,1,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-10-03,5:30 PM,Edmonton Scottish 10G,St Albert Impact 10G,0,3,FINISHED,Hamish Black Field #1
+2024/2025 Outdoor,U15 Boys,2024-10-03,5:40 PM,Calgary Villains 10B,Calgary Foothills 10B,3,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Boys,2024-10-03,5:40 PM,Calgary SWU 08B,Calgary Rangers 08B,2,2,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-10-03,8:10 PM,Calgary Villains 10G,Calgary Foothills 10G,1,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Girls,2024-10-03,8:10 PM,Calgary Rangers 08G,Calgary Villains 08G,2,0,FINISHED,Edge School
+2024/2025 Outdoor,U14 Boys,2024-10-05,10:10 AM,Calgary MUSC 11B,Calgary SWU 11B,0,7,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2024-10-05,11:00 AM,St Albert Impact 11B,Calgary Foothills 11B,5,6,FINISHED,Riel Field 2
+2024/2025 Outdoor,U14 Girls,2024-10-05,11:00 AM,Edmonton BTB 11G,Calgary Villains 11G,4,1,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U14 Girls,2024-10-05,12:40 PM,Calgary MUSC 11G,Calgary SWU 11G,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2024-10-05,12:40 PM,Calgary Foothills 09B,Edmonton Scottish 09B,5,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2024-10-05,1:00 PM,Edmonton BTB 11B,Calgary Villains 11B,5,0,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U16 Boys,2024-10-05,3:10 PM,Calgary MUSC 09B,St Albert Impact 09B,1,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2024-10-05,3:10 PM,Calgary MUSC 09G,St Albert Impact 09G,1,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2024-10-05,3:15 PM,Edmonton Scottish 11B,Calgary Blizzard 11B,1,2,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U14 Girls,2024-10-05,4:00 PM,St Albert Impact 11G,Calgary Foothills 11G,2,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Girls,2024-10-05,5:15 PM,Edmonton Scottish 11G,Calgary Blizzard 11G,0,4,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U16 Boys,2024-10-05,5:40 PM,Calgary SWU 09B,Calgary Rangers 09B,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2024-10-05,5:40 PM,Calgary Foothills 09G,Edmonton Scottish 09G,2,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2024-10-05,8:10 PM,Calgary SWU 09G,Calgary Rangers 09G,2,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2024-10-06,11:00 AM,St Albert Impact 10B,Calgary Foothills 10B,1,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Girls,2024-10-06,11:00 AM,Edmonton BTB 10G,Calgary Villains 10G,4,2,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U17 Girls,2024-10-06,11:40 AM,Calgary Rangers 08G,Calgary Foothills 08G,0,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2024-10-06,12:40 PM,Calgary MUSC 10B,Calgary SWU 10B,2,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2024-10-06,1:00 PM,Edmonton BTB 10B,Calgary Villains 10B,0,1,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U15 Girls,2024-10-06,1:00 PM,St Albert Impact 10G,Calgary Foothills 10G,2,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U17 Girls,2024-10-06,2:10 PM,Calgary Villains 08G,Edmonton Scottish 08G,2,3,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2024-10-06,2:30 PM,Edmonton Scottish 10G,Calgary Blizzard 10G,1,10,FINISHED,Mill Woods Park Turf
+2024/2025 Outdoor,U17 Boys,2024-10-06,3:00 PM,Edmonton Scottish 08B,Calgary Foothills 08B,4,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-10-06,3:00 PM,St Albert Impact 08B,Calgary Rangers 08B,1,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Girls,2024-10-06,3:10 PM,Calgary MUSC 10G,Calgary SWU 10G,2,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2024-10-06,5:40 PM,Calgary SWU 08B,Calgary Villains 08B,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2024-10-15,5:40 PM,Calgary SWU 11G,Calgary Rangers 11G,0,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-10-15,6:15 PM,Edmonton BTB 11G,Edmonton Scottish 11G,3,1,FINISHED,Clareview Turf
+2024/2025 Outdoor,U14 Boys,2024-10-15,8:00 PM,Edmonton BTB 11B,Edmonton Scottish 11B,1,2,FINISHED,Clareview Turf
+2024/2025 Outdoor,U14 Boys,2024-10-15,8:10 PM,Calgary SWU 11B,Calgary Rangers 11B,6,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2024-10-15,8:30 PM,Calgary MUSC 11B,Calgary Villains 11B,2,2,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U16 Boys,2024-10-15,8:30 PM,Calgary Rangers 09B,Calgary Villains 09B,4,1,FINISHED,Calgary Soccer Centre AT #2
+2024/2025 Outdoor,U16 Girls,2024-10-15,8:30 PM,Calgary Rangers 09G,Calgary Villains 09G,4,1,FINISHED,Calgary Soccer Centre AT #3
+2024/2025 Outdoor,U15 Girls,2024-10-16,5:40 PM,Calgary SWU 10G,Calgary Rangers 10G,0,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2024-10-16,8:10 PM,Calgary MUSC 11G,Calgary Villains 11G,0,6,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2024-10-16,8:30 PM,Calgary MUSC 10B,Calgary Villains 10B,1,5,FINISHED,Calgary Soccer Centre AT #2
+2024/2025 Outdoor,U15 Girls,2024-10-16,8:30 PM,Calgary MUSC 10G,Calgary Villains 10G,0,5,FINISHED,Calgary Soccer Centre AT #3
+2024/2025 Outdoor,U17 Boys,2024-10-17,5:40 PM,Calgary SWU 08B,Calgary Foothills 08B,5,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2024-10-17,6:15 PM,Edmonton BTB 10G,Edmonton Scottish 10G,1,1,FINISHED,Clareview Turf
+2024/2025 Outdoor,U17 Girls,2024-10-17,8:10 PM,Calgary Foothills 08G,Calgary Villains 08G,6,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2024-10-17,8:30 PM,Calgary SWU 10B,Calgary Rangers 10B,1,3,FINISHED,Calgary Soccer Centre AT #3
+2024/2025 Outdoor,U17 Boys,2024-10-17,8:30 PM,Calgary Rangers 08B,Calgary Villains 08B,2,2,FINISHED,Calgary Soccer Centre AT #2
+2024/2025 Outdoor,U16 Boys,2024-10-19,11:00 AM,St Albert Impact 09B,Calgary Rangers 09B,2,0,FINISHED,Riel Field 2
+2024/2025 Outdoor,U16 Girls,2024-10-19,11:10 AM,Calgary MUSC 09G,Calgary SWU 09G,3,2,FINISHED,Edge School
+2024/2025 Outdoor,U16 Girls,2024-10-19,12:00 PM,Edmonton Scottish 09G,Calgary Villains 09G,6,2,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U16 Girls,2024-10-19,1:00 PM,St Albert Impact 09G,Calgary Rangers 09G,0,0,FINISHED,Riel Field 2
+2024/2025 Outdoor,U16 Boys,2024-10-19,2:00 PM,Edmonton Scottish 09B,Calgary Villains 09B,1,0,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U16 Boys,2024-10-19,8:40 AM,Calgary MUSC 09B,Calgary SWU 09B,1,0,FINISHED,Edge School
+2024/2025 Outdoor,U17 Boys,2024-10-20,11:10 AM,Calgary SWU 08B,St Albert Impact 08B,2,1,FINISHED,Edge School
+2024/2025 Outdoor,U17 Boys,2024-10-20,12:00 PM,Edmonton Scottish 08B,Calgary Villains 08B,2,4,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U15 Girls,2024-10-20,1:00 PM,Edmonton BTB 10G,Edmonton Scottish 10G,3,0,FINISHED,Clareview Turf
+2024/2025 Outdoor,U14 Boys,2024-10-20,1:40 PM,Calgary Blizzard 11B,Calgary Foothills 11B,2,1,FINISHED,Edge School
+2024/2025 Outdoor,U17 Girls,2024-10-20,2:00 PM,Edmonton Scottish 08G,Calgary Rangers 08G,1,3,FINISHED,JP Bowl Turf
+2024/2025 Outdoor,U14 Girls,2024-10-20,4:10 PM,Calgary Villains 11G,Calgary SWU 11G,2,0,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-10-23,5:45 PM,Calgary SWU 10G,Calgary Blizzard 10G,0,8,FINISHED,Calgary Soccer Centre AT #2
+2024/2025 Outdoor,U15 Boys,2024-10-23,8:00 PM,Calgary SWU 10B,Calgary Blizzard 10B,1,3,FINISHED,Calgary Soccer Centre AT #2
+2024/2025 Outdoor,U14 Girls,2024-10-26,10:10 AM,Calgary Rangers 11G,Edmonton BTB 11G,1,1,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U16 Boys,2024-10-26,10:10 AM,Calgary Rangers 09B,Edmonton Scottish 09B,2,1,FINISHED,Edge School
+2024/2025 Outdoor,U14 Boys,2024-10-26,11:00 AM,St Albert Impact 11B,Calgary SWU 11B,0,8,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Boys,2024-10-26,12:40 PM,Calgary Rangers 11B,Edmonton BTB 11B,1,3,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U14 Girls,2024-10-26,12:40 PM,Calgary Villains 11G,Edmonton Scottish 11G,5,0,FINISHED,Edge School
+2024/2025 Outdoor,U14 Girls,2024-10-26,1:00 PM,St Albert Impact 11G,Calgary SWU 11G,2,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U14 Boys,2024-10-26,3:10 PM,Calgary Villains 11B,Edmonton Scottish 11B,0,1,FINISHED,Edge School
+2024/2025 Outdoor,U16 Boys,2024-10-26,3:10 PM,Calgary SWU 09B,St Albert Impact 09B,1,3,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U14 Girls,2024-10-26,4:15 PM,Calgary Foothills 11G,Calgary Blizzard 11G,0,1,FINISHED,Calgary Soccer Centre AT #2
+2024/2025 Outdoor,U16 Girls,2024-10-26,5:40 PM,Calgary Rangers 09G,Edmonton Scottish 09G,3,1,FINISHED,Edge School
+2024/2025 Outdoor,U16 Girls,2024-10-26,5:40 PM,Calgary SWU 09G,St Albert Impact 09G,2,7,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U14 Boys,2024-10-26,8:10 PM,Calgary Foothills 11B,Calgary Blizzard 11B,4,2,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U15 Girls,2024-10-27,10:10 AM,Calgary Foothills 10G,Calgary Blizzard 10G,1,2,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U15 Girls,2024-10-27,10:10 AM,Calgary Rangers 10G,Edmonton BTB 10G,0,3,FINISHED,Edge School
+2024/2025 Outdoor,U15 Boys,2024-10-27,11:00 AM,St Albert Impact 10B,Calgary SWU 10B,1,1,FINISHED,Riel Field 1
+2024/2025 Outdoor,U15 Boys,2024-10-27,12:40 PM,Calgary Foothills 10B,Calgary Blizzard 10B,0,2,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U15 Boys,2024-10-27,12:40 PM,Calgary Rangers 10B,Edmonton BTB 10B,0,2,FINISHED,Edge School
+2024/2025 Outdoor,U15 Girls,2024-10-27,1:00 PM,St Albert Impact 10G,Calgary SWU 10G,4,0,FINISHED,Riel Field 1
+2024/2025 Outdoor,U17 Boys,2024-10-27,2:00 PM,Edmonton Scottish 08B,Calgary SWU 08B,2,1,FINISHED,Mill Woods Park Turf
+2024/2025 Outdoor,U15 Girls,2024-10-27,3:10 PM,Calgary Villains 10G,Edmonton Scottish 10G,3,1,FINISHED,Edge School
+2024/2025 Outdoor,U17 Girls,2024-10-27,3:10 PM,Calgary Foothills 08G,Edmonton Scottish 08G,1,1,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U17 Boys,2024-10-27,5:40 PM,Calgary Foothills 08B,St Albert Impact 08B,2,2,FINISHED,Calgary Soccer Centre AT #4
+2024/2025 Outdoor,U16 Boys,2025-04-26,10:10 AM,Calgary MUSC 09B,Edmonton Scottish 09B,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-04-26,12:40 PM,Calgary Villains 09B,St Albert Impact 09B,1,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-04-26,3:10 PM,Calgary Villains 09G,St Albert Impact 09G,1,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-04-26,5:40 PM,Calgary MUSC 09G,Edmonton Scottish 09G,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-04-27,10:10 AM,Calgary Foothills 09B,Calgary SWU 09B,2,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-04-27,12:00 PM,Edmonton Scottish 08G,Calgary Rangers 08G,0,1,FINISHED,Beaumont Composite High School
+2024/2025 Outdoor,U17 Boys,2025-04-27,12:40 PM,Calgary Rangers 08B,Edmonton Scottish 08B,0,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-04-27,3:10 PM,Calgary Villains 08B,St Albert Impact 08B,0,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-04-27,5:40 PM,Calgary Foothills 09G,Calgary SWU 09G,6,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-04-29,5:40 PM,Calgary Blizzard 11B,Calgary SWU 11B,1,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-04-29,5:40 PM,Calgary MUSC 11B,Calgary Foothills 11B,1,8,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-04-29,8:10 PM,Calgary Blizzard 11G,Calgary SWU 11G,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-04-29,8:10 PM,Calgary MUSC 11G,Calgary Foothills 11G,1,9,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-04-30,5:40 PM,Calgary Villains 11G,Calgary Rangers 11G,1,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-04-30,5:40 PM,Calgary MUSC 09B,Calgary Rangers 09B,1,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2025-04-30,8:10 PM,Calgary Villains 11B,Calgary Rangers 11B,2,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-04-30,8:10 PM,Calgary MUSC 09G,Calgary Rangers 09G,0,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2025-05-01,5:40 PM,Calgary Blizzard 10B,Calgary SWU 10B,3,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-01,5:40 PM,Calgary MUSC 10B,Calgary Foothills 10B,1,6,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Boys,2025-05-01,5:40 PM,Calgary Villains 08B,Calgary Foothills 08B,1,0,FINISHED,Edge School
+2024/2025 Outdoor,U17 Boys,2025-05-01,6:30 PM,St Albert Impact 08B,Edmonton Scottish 08B,0,2,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U17 Boys,2025-05-01,6:40 PM,Calgary Rangers 08B,Calgary SWU 08B,5,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2025-05-01,8:10 PM,Calgary Blizzard 10G,Calgary SWU 10G,7,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-05-01,8:10 PM,Calgary MUSC 10G,Calgary Foothills 10G,0,5,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Girls,2025-05-01,8:10 PM,Calgary Foothills 08G,Calgary Villains 08G,2,1,FINISHED,Edge School
+2024/2025 Outdoor,U16 Boys,2025-05-03,12:00 PM,Edmonton Scottish 09B,Calgary SWU 09B,0,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-05-03,12:40 PM,Calgary Rangers 11G,Calgary Foothills 11G,2,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Boys,2025-05-03,1:00 PM,Edmonton BTB 11B,Calgary Blizzard 11B,0,5,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U14 Girls,2025-05-03,1:00 PM,St Albert Impact 11G,Calgary MUSC 11G,8,0,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U16 Girls,2025-05-03,2:00 PM,Edmonton Scottish 09G,Calgary SWU 09G,5,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-03,3:00 PM,Calgary MUSC 11B,Edmonton Scottish 11B,1,7,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-05-03,3:00 PM,Edmonton BTB 11G,Calgary Blizzard 11G,0,5,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U14 Boys,2025-05-03,3:10 PM,Calgary Rangers 11B,Calgary Foothills 11B,3,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-05-03,5:30 PM,Calgary Foothills 09B,St Albert Impact 09B,2,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-05-04,10:00 AM,Calgary Foothills 09G,St Albert Impact 09G,0,8,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-05-04,12:00 PM,Edmonton Scottish 08G,Calgary Villains 08G,1,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-05-04,1:00 PM,Edmonton BTB 10G,Calgary Blizzard 10G,0,5,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U15 Girls,2025-05-04,3:10 PM,Calgary MUSC 10G,Edmonton Scottish 10G,0,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-05-04,3:10 PM,Calgary Rangers 10G,Calgary Foothills 10G,1,9,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2025-05-04,5:40 PM,Calgary Villains 10G,St Albert Impact 10G,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-05-04,8:10 PM,Calgary Foothills 08G,Calgary Rangers 08G,0,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-06,5:40 PM,Calgary MUSC 11B,Calgary Blizzard 11B,0,8,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-06,5:40 PM,Calgary MUSC 09B,Calgary Foothills 09B,0,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-05-06,6:00 PM,St Albert Impact 09B,Edmonton Scottish 09B,1,0,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U16 Girls,2025-05-06,8:00 PM,St Albert Impact 09G,Edmonton Scottish 09G,2,2,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U14 Boys,2025-05-06,8:10 PM,Calgary SWU 11B,Calgary Villains 11B,1,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-05-06,8:10 PM,Calgary MUSC 09G,Calgary Foothills 09G,0,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-05-07,5:40 PM,Calgary MUSC 11G,Calgary Blizzard 11G,0,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-05-07,5:40 PM,Calgary Foothills 08B,Calgary Rangers 08B,0,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-05-07,8:10 PM,Calgary SWU 11G,Calgary Villains 11G,1,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-08,5:40 PM,Calgary MUSC 10B,Calgary Blizzard 10B,2,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-05-08,5:40 PM,Calgary SWU 10G,Calgary Villains 10G,0,6,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-08,8:10 PM,Calgary SWU 10B,Calgary Villains 10B,2,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-05-08,8:10 PM,Calgary MUSC 10G,Calgary Blizzard 10G,0,17,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-05-10,10:00 AM,St Albert Impact 10G,Calgary MUSC 10G,3,0,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U15 Girls,2025-05-10,10:10 AM,Calgary SWU 10G,Edmonton BTB 10G,5,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-05-10,10:10 AM,Calgary SWU 09G,Calgary Villains 09G,0,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-05-10,12:00 PM,St Albert Impact 09B,Calgary MUSC 09B,2,0,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U14 Girls,2025-05-10,12:40 PM,Calgary SWU 11G,Edmonton BTB 11G,5,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-05-10,12:40 PM,Calgary Villains 08G,Calgary Rangers 08G,0,6,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2025-05-10,2:00 PM,St Albert Impact 09G,Calgary MUSC 09G,8,0,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U14 Girls,2025-05-10,3:10 PM,Calgary Villains 11G,St Albert Impact 11G,0,8,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-05-10,3:10 PM,Calgary Rangers 08B,Calgary Foothills 08B,4,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U17 Boys,2025-05-10,4:00 PM,St Albert Impact 08B,Calgary SWU 08B,0,1,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U15 Girls,2025-05-10,5:30 PM,Edmonton Scottish 10G,Calgary Foothills 10G,3,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-05-10,5:40 PM,Calgary Foothills 08G,Edmonton Scottish 08G,2,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-11,10:00 AM,Edmonton Scottish 09B,Calgary Foothills 09B,0,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-11,10:10 AM,Calgary Villains 10B,Calgary Rangers 10B,4,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-11,12:00 PM,St Albert Impact 10B,Calgary MUSC 10B,4,0,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U15 Boys,2025-05-11,12:40 PM,Calgary SWU 10B,Edmonton BTB 10B,0,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-11,2:00 PM,Edmonton Scottish 11B,Calgary Foothills 11B,2,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-11,2:00 PM,St Albert Impact 11B,Calgary MUSC 11B,5,1,FINISHED,Larry Olexiuk Field
+2024/2025 Outdoor,U14 Boys,2025-05-11,3:10 PM,Calgary SWU 11B,Edmonton BTB 11B,5,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-11,5:40 PM,Calgary SWU 09B,Calgary Villains 09B,0,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-13,5:40 PM,Calgary Villains 09B,Calgary MUSC 09B,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-05-13,8:10 PM,Calgary Villains 09G,Calgary MUSC 09G,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-14,5:40 PM,Calgary Rangers 09B,Calgary Foothills 09B,2,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-05-14,8:10 PM,Calgary Rangers 09G,Calgary Foothills 09G,0,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2025-05-24,10:00 AM,Edmonton BTB 10B,Calgary SWU 10B,0,1,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U16 Girls,2025-05-24,10:00 AM,St Albert Impact 09G,Edmonton Scottish 09G,3,0,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-05-24,12:00 PM,Calgary Foothills 11G,Edmonton BTB 11G,3,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-05-24,12:00 PM,St Albert Impact 09B,Edmonton Scottish 09B,3,0,FINISHED,Riel 1
+2024/2025 Outdoor,U17 Boys,2025-05-24,12:00 PM,Calgary Rangers 08B,St Albert Impact 08B,1,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-24,12:40 PM,Calgary Villains 09B,Calgary Rangers 09B,3,5,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2025-05-24,2:00 PM,St Albert Impact 10G,Calgary MUSC 10G,6,0,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-05-24,2:30 PM,Calgary MUSC 11G,St Albert Impact 11G,0,6,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-05-24,2:30 PM,Calgary Rangers 11G,Edmonton Scottish 11G,4,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-05-24,2:30 PM,Edmonton Scottish 08G,Calgary Villains 08G,3,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-05-24,3:10 PM,Calgary Rangers 09G,Calgary MUSC 09G,10,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U17 Boys,2025-05-24,4:30 PM,Edmonton Scottish 08B,Calgary Foothills 08B,4,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-05-24,5:00 PM,Calgary Blizzard 11G,Calgary Villains 11G,4,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-24,5:00 PM,Calgary MUSC 09B,Calgary SWU 09B,3,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-05-24,7:30 PM,Calgary Villains 09G,Calgary SWU 09G,4,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-24,9:30 AM,Calgary SWU 11B,Calgary Villains 11B,1,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-25,12:00 PM,Calgary Rangers 11B,Edmonton BTB 11B,1,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-25,12:00 PM,St Albert Impact 11B,Calgary Blizzard 11B,4,2,FINISHED,Riel 1
+2024/2025 Outdoor,U15 Boys,2025-05-25,12:00 PM,Calgary Foothills 10B,St Albert Impact 10B,6,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2025-05-25,2:30 PM,Edmonton Scottish 11B,Calgary MUSC 11B,7,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-25,2:30 PM,Calgary Rangers 10B,Calgary Villains 10B,0,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-05-25,2:30 PM,Calgary Foothills 10G,Edmonton BTB 10G,2,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-05-25,5:00 PM,Calgary Blizzard 10G,Calgary SWU 10G,6,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-05-25,7:30 PM,Calgary Villains 10G,Calgary Rangers 10G,7,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-05-25,9:30 AM,Calgary Blizzard 10B,Calgary MUSC 10B,3,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-05-28,5:40 PM,Calgary Rangers 09B,Calgary Villains 09B,3,5,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2025-05-28,8:00 PM,Calgary Rangers 09G,Calgary Villains 09G,2,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Boys,2025-05-31,10:00 AM,Edmonton Scottish 11B,Calgary SWU 11B,2,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-31,10:10 AM,Calgary Blizzard 11B,Calgary Villains 11B,3,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-05-31,10:10 AM,Calgary Villains 09B,Edmonton Scottish 09B,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-31,12:00 PM,St Albert Impact 11B,Calgary Rangers 11B,2,1,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-05-31,12:00 PM,Edmonton Scottish 11G,Calgary SWU 11G,0,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-05-31,12:40 PM,Calgary Foothills 11B,Edmonton BTB 11B,1,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-05-31,12:40 PM,Calgary MUSC 09B,Calgary SWU 09B,2,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-05-31,12:40 PM,Calgary Rangers 09B,St Albert Impact 09B,1,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-05-31,2:00 PM,St Albert Impact 11G,Calgary Rangers 11G,0,3,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-05-31,3:10 PM,Calgary Foothills 11G,Edmonton BTB 11G,1,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-05-31,3:10 PM,Calgary MUSC 09G,Calgary SWU 09G,0,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2025-05-31,3:10 PM,Calgary Villains 09G,Edmonton Scottish 09G,4,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-05-31,5:40 PM,Calgary Blizzard 11G,Calgary Villains 11G,1,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2025-05-31,5:40 PM,Calgary Rangers 09G,St Albert Impact 09G,3,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-06-01,10:00 AM,Edmonton Scottish 08G,Calgary Foothills 08G,0,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-01,10:10 AM,Calgary Foothills 10B,Edmonton BTB 10B,3,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-01,12:00 PM,St Albert Impact 10B,Calgary Rangers 10B,2,2,FINISHED,Riel 1
+2024/2025 Outdoor,U15 Girls,2025-06-01,12:00 PM,Edmonton Scottish 10G,Calgary SWU 10G,1,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-06-01,12:40 PM,Calgary Foothills 10G,Edmonton BTB 10G,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-06-01,2:00 PM,St Albert Impact 10G,Calgary Rangers 10G,2,0,FINISHED,Riel 1
+2024/2025 Outdoor,U15 Girls,2025-06-01,3:10 PM,Calgary Blizzard 10G,Calgary Villains 10G,4,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-06-01,4:00 PM,St Albert Impact 08B,Calgary Foothills 08B,0,0,FINISHED,Riel 1
+2024/2025 Outdoor,U17 Boys,2025-06-01,5:40 PM,Calgary SWU 08B,Edmonton Scottish 08B,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-01,7:40 AM,Calgary Blizzard 10B,Calgary Villains 10B,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-06-01,8:10 PM,Calgary Villains 08B,Calgary Rangers 08B,2,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-06-02,6:30 PM,Edmonton BTB 11G,St Albert Impact 11G,1,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U14 Boys,2025-06-02,8:30 PM,Edmonton BTB 11B,St Albert Impact 11B,2,3,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U14 Boys,2025-06-03,5:40 PM,Calgary Foothills 11B,Calgary SWU 11B,1,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2025-06-03,5:40 PM,Calgary MUSC 11B,Calgary Rangers 11B,1,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-06-03,8:10 PM,Calgary Foothills 11G,Calgary SWU 11G,8,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-06-03,8:10 PM,Calgary MUSC 11G,Calgary Rangers 11G,0,10,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-06-04,5:40 PM,Calgary Rangers 09B,Calgary SWU 09B,4,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2025-06-04,6:30 PM,Edmonton BTB 10G,St Albert Impact 10G,0,1,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Girls,2025-06-04,8:00 PM,Calgary Rangers 09G,Calgary SWU 09G,5,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2025-06-04,8:30 PM,Edmonton BTB 10B,St Albert Impact 10B,3,2,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Boys,2025-06-05,5:40 PM,Calgary Foothills 10B,Calgary SWU 10B,2,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Boys,2025-06-05,5:40 PM,Calgary MUSC 10B,Calgary Rangers 10B,0,6,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-06-05,6:40 PM,Calgary Rangers 08G,Calgary Villains 08G,2,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2025-06-05,8:10 PM,Calgary Foothills 10G,Calgary SWU 10G,7,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-06-05,8:10 PM,Calgary MUSC 10G,Calgary Rangers 10G,2,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-07,10:00 AM,St Albert Impact 11B,Calgary Blizzard 11B,2,1,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-06-07,10:00 AM,Edmonton BTB 11G,Calgary MUSC 11G,1,0,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U14 Girls,2025-06-07,12:00 PM,St Albert Impact 11G,Calgary Blizzard 11G,3,0,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Boys,2025-06-07,12:15 PM,Edmonton BTB 11B,Calgary MUSC 11B,6,0,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U14 Boys,2025-06-07,12:40 PM,Calgary Rangers 11B,Edmonton Scottish 11B,2,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-06-07,12:40 PM,Calgary Foothills 11G,Calgary Villains 11G,3,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-06-07,2:00 PM,St Albert Impact 09B,Calgary SWU 09B,4,0,FINISHED,Riel 1
+2024/2025 Outdoor,U16 Boys,2025-06-07,2:30 PM,Edmonton Scottish 09B,Calgary Rangers 09B,3,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-07,3:10 PM,Calgary Foothills 11B,Calgary Villains 11B,3,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-06-07,3:10 PM,Calgary Rangers 11G,Edmonton Scottish 11G,4,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-06-07,4:00 PM,St Albert Impact 09G,Calgary SWU 09G,4,0,FINISHED,Riel 1
+2024/2025 Outdoor,U16 Girls,2025-06-07,4:30 PM,Edmonton Scottish 09G,Calgary Rangers 09G,0,6,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-06-07,5:40 PM,Calgary Foothills 09B,Calgary Villains 09B,5,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-06-07,8:10 PM,Calgary Foothills 09G,Calgary Villains 09G,1,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-08,10:00 AM,Edmonton BTB 10B,Calgary MUSC 10B,2,0,FINISHED,Bill Gilhespy ESA Artifical Turf 12
+2024/2025 Outdoor,U15 Girls,2025-06-08,10:00 AM,Edmonton BTB 10G,Calgary MUSC 10G,8,0,FINISHED,Bill Gilhespy ESA Artifical Turf 11
+2024/2025 Outdoor,U15 Boys,2025-06-08,10:10 AM,Calgary Foothills 10B,Calgary Villains 10B,0,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-08,12:00 PM,St Albert Impact 10B,Calgary Blizzard 10B,5,2,FINISHED,Riel 1
+2024/2025 Outdoor,U15 Girls,2025-06-08,12:40 PM,Calgary Rangers 10G,Edmonton Scottish 10G,0,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-06-08,2:00 PM,St Albert Impact 10G,Calgary Blizzard 10G,1,1,FINISHED,Riel 1
+2024/2025 Outdoor,U17 Boys,2025-06-08,2:30 PM,Edmonton Scottish 08B,Calgary Rangers 08B,2,1,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-06-08,3:10 PM,Calgary Rangers 08G,Edmonton Scottish 08G,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-06-08,5:40 PM,Calgary Foothills 10G,Calgary Villains 10G,0,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-10,5:40 PM,Calgary Rangers 11B,Calgary Blizzard 11B,4,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-06-10,5:40 PM,Calgary MUSC 09B,Calgary Villains 09B,5,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-06-10,8:00 PM,Calgary Rangers 11G,Calgary Blizzard 11G,2,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2025-06-10,8:10 PM,Calgary MUSC 09G,Calgary Villains 09G,2,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-12,5:40 PM,Calgary SWU 10B,Calgary MUSC 10B,1,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-06-12,5:40 PM,Calgary Foothills 08B,Calgary Villains 08B,0,5,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Boys,2025-06-12,6:00 PM,Edmonton Scottish 08B,St Albert Impact 08B,3,0,FINISHED,Hamish Black Field
+2024/2025 Outdoor,U15 Girls,2025-06-12,8:00 PM,Calgary Rangers 10G,Calgary Blizzard 10G,1,9,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Girls,2025-06-12,8:10 PM,Calgary SWU 10G,Calgary MUSC 10G,0,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-06-12,8:10 PM,Calgary Villains 08G,Calgary Foothills 08G,1,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-06-14,10:00 AM,Edmonton Scottish 09B,Calgary MUSC 09B,0,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-14,10:10 AM,Calgary Foothills 11B,St Albert Impact 11B,4,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2025-06-14,10:10 AM,Calgary Villains 11B,Edmonton BTB 11B,0,6,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-06-14,12:00 PM,St Albert Impact 09B,Calgary Villains 09B,2,3,FINISHED,Riel 1
+2024/2025 Outdoor,U16 Girls,2025-06-14,12:00 PM,Edmonton Scottish 09G,Calgary MUSC 09G,1,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-14,12:40 PM,Calgary Blizzard 11B,Edmonton Scottish 11B,2,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-06-14,12:40 PM,Calgary Foothills 11G,St Albert Impact 11G,2,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-06-14,2:00 PM,St Albert Impact 09G,Calgary Villains 09G,3,1,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-06-14,3:10 PM,Calgary Villains 11G,Edmonton BTB 11G,3,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-06-14,3:10 PM,Calgary Foothills 09B,Calgary Rangers 09B,3,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-06-14,5:40 PM,Calgary Blizzard 11G,Edmonton Scottish 11G,1,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-06-14,5:40 PM,Calgary Foothills 09G,Calgary Rangers 09G,0,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-06-14,7:40 AM,Calgary SWU 11G,Calgary MUSC 11G,5,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-14,8:10 PM,Calgary SWU 11B,Calgary MUSC 11B,10,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-15,10:10 AM,Calgary Villains 10B,Edmonton BTB 10B,1,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-15,12:40 PM,Calgary Foothills 10B,St Albert Impact 10B,1,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-06-15,12:40 PM,Calgary Villains 10G,Edmonton BTB 10G,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-06-15,2:00 PM,Edmonton Scottish 08B,Calgary Foothills 08B,1,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-06-15,2:00 PM,St Albert Impact 08B,Calgary Rangers 08B,1,1,FINISHED,Riel 1
+2024/2025 Outdoor,U15 Girls,2025-06-15,3:10 PM,Calgary Blizzard 10G,Edmonton Scottish 10G,3,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-06-15,3:10 PM,Calgary Foothills 10G,St Albert Impact 10G,0,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Girls,2025-06-15,5:40 PM,Calgary Villains 08G,Edmonton Scottish 08G,1,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-21,12:00 PM,Calgary SWU 11B,Edmonton Scottish 11B,0,1,FINISHED,Taurus Field
+2024/2025 Outdoor,U14 Boys,2025-06-21,2:00 PM,St Albert Impact 11B,Edmonton BTB 11B,1,2,FINISHED,Taurus Field
+2024/2025 Outdoor,U16 Girls,2025-06-21,3:00 PM,St Albert Impact 09G,Calgary Foothills 09G,3,1,FINISHED,Riel 2
+2024/2025 Outdoor,U15 Boys,2025-06-21,4:00 PM,Calgary Villains 10B,Calgary Blizzard 10B,3,4,FINISHED,Taurus Field
+2024/2025 Outdoor,U16 Girls,2025-06-21,5:40 PM,Calgary SWU 09G,Edmonton Scottish 09G,3,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-06-21,6:00 PM,Calgary Foothills 10B,Calgary SWU 10B,3,2,FINISHED,Taurus Field
+2024/2025 Outdoor,U16 Girls,2025-06-21,8:10 PM,Calgary Villains 09G,Calgary Rangers 09G,4,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-06-22,12:00 PM,Calgary Foothills 09B,Calgary MUSC 09B,3,4,FINISHED,Taurus Field
+2024/2025 Outdoor,U16 Boys,2025-06-22,2:00 PM,2009B,2009B,0,7,FINISHED,Taurus Field
+2024/2025 Outdoor,U17 Boys,2025-06-22,4:00 PM,Calgary Villains 08B,Edmonton Scottish 08B,0,1,FINISHED,Taurus Field
+2024/2025 Outdoor,U17 Boys,2025-06-22,6:00 PM,Calgary SWU 08B,St Albert Impact 08B,1,2,FINISHED,Taurus Field
+2024/2025 Outdoor,U16 Boys,2025-06-24,5:40 PM,Calgary SWU 09B,Calgary MUSC 09B,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-06-24,8:10 PM,Calgary SWU 09G,Calgary MUSC 09G,1,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-06-26,5:40 PM,Calgary SWU 08B,Calgary Villains 08B,1,4,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-06-26,6:30 PM,St Albert Impact 11B,Edmonton Scottish 11B,1,2,FINISHED,Riel 1
+2024/2025 Outdoor,U17 Girls,2025-06-26,8:10 PM,Calgary Rangers 08G,Calgary Foothills 08G,4,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-06-28,12:00 PM,Calgary Blizzard 11G,Calgary Rangers 11G,1,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Boys,2025-06-28,12:00 PM,St Albert Impact 09B,Calgary Foothills 09B,0,0,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Girls,2025-06-28,2:00 PM,Calgary Foothills 11G,St Albert Impact 11G,2,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Girls,2025-06-28,4:00 PM,Calgary Foothills 10G,Calgary Blizzard 10G,2,3,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Boys,2025-06-28,5:40 PM,Calgary SWU 09B,Edmonton Scottish 09B,1,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-06-28,6:00 PM,2010G,2010G,0,3,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Boys,2025-06-28,8:10 PM,Calgary Villains 09B,Calgary Rangers 09B,5,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-06-29,12:00 PM,Calgary Foothills 09G,Calgary Rangers 09G,0,2,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Girls,2025-06-29,2:00 PM,St Albert Impact 09G,Calgary Villains 09G,1,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U17 Boys,2025-06-29,2:30 PM,Edmonton Scottish 08B,Calgary Villains 08B,5,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-06-29,4:00 PM,Calgary Foothills 08G,Edmonton Scottish 08G,1,2,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U17 Girls,2025-06-29,6:00 PM,Calgary Villains 08G,Calgary Rangers 08G,1,3,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Girls,2025-07-03,6:30 PM,St Albert Impact 10G,Edmonton Scottish 10G,5,0,FINISHED,Riel 1
+2024/2025 Outdoor,U14 Boys,2025-07-05,10:00 AM,Edmonton Scottish 11B,Calgary Villains 11B,5,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-07-05,10:10 AM,Calgary Blizzard 11B,Calgary Foothills 11B,1,3,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-07-05,11:00 AM,Edmonton BTB 11G,Calgary Rangers 11G,1,2,FINISHED,Emerald Hills
+2024/2025 Outdoor,U14 Girls,2025-07-05,12:00 PM,Edmonton Scottish 11G,Calgary Villains 11G,1,0,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-07-05,12:40 PM,Calgary SWU 11B,St Albert Impact 11B,3,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Boys,2025-07-05,1:00 PM,Edmonton BTB 11B,Calgary Rangers 11B,1,1,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U14 Girls,2025-07-05,3:10 PM,Calgary SWU 11G,St Albert Impact 11G,0,4,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-07-05,5:40 PM,Calgary Blizzard 11G,Calgary Foothills 11G,1,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-07-06,11:00 AM,Edmonton BTB 10G,Calgary Rangers 10G,2,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Boys,2025-07-06,1:00 PM,Edmonton BTB 10B,Calgary Rangers 10B,2,1,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Girls,2025-07-06,2:00 PM,Edmonton Scottish 10G,Calgary Villains 10G,3,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-07-06,3:10 PM,Calgary SWU 10G,St Albert Impact 10G,0,7,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-07-06,4:00 PM,Edmonton Scottish 11G,Calgary Foothills 11G,1,4,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-07-06,5:40 PM,Calgary SWU 10B,St Albert Impact 10B,2,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-07-06,8:10 PM,Calgary Blizzard 10G,Calgary Foothills 10G,0,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U14 Girls,2025-07-08,5:40 PM,Calgary Villains 11G,Calgary MUSC 11G,9,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-07-08,5:40 PM,Calgary Rangers 10G,Calgary SWU 10G,3,2,FINISHED,Maxwell Soccer Centre Dome Quarter NE
+2024/2025 Outdoor,U16 Girls,2025-07-08,5:40 PM,Calgary Rangers 09G,Calgary MUSC 09G,9,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Girls,2025-07-08,6:00 PM,Edmonton Scottish 11G,Edmonton BTB 11G,0,1,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U14 Boys,2025-07-08,8:00 PM,Calgary Rangers 11B,Calgary SWU 11B,2,2,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Boys,2025-07-08,8:00 PM,Edmonton Scottish 11B,Edmonton BTB 11B,0,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U14 Boys,2025-07-08,8:10 PM,Calgary Villains 11B,Calgary MUSC 11B,5,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-07-08,8:10 PM,Calgary SWU 08B,Calgary Foothills 08B,1,0,FINISHED,Maxwell Soccer Centre Dome Quarter NE
+2024/2025 Outdoor,U16 Boys,2025-07-09,5:40 PM,Calgary Rangers 09B,Calgary MUSC 09B,2,5,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Girls,2025-07-09,5:40 PM,Calgary SWU 09G,Calgary Foothills 09G,0,5,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-07-09,8:00 PM,Calgary Rangers 11G,Calgary SWU 11G,5,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2025-07-09,8:10 PM,Calgary Blizzard 10B,Calgary Foothills 10B,0,0,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-07-09,8:10 PM,Calgary SWU 09B,Calgary Foothills 09B,0,2,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-07-10,5:40 PM,Calgary Villains 10G,Calgary MUSC 10G,4,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Girls,2025-07-10,6:00 PM,Edmonton Scottish 10G,Edmonton BTB 10G,3,3,FINISHED,Hamish Black Field
+2024/2025 Outdoor,U17 Girls,2025-07-10,8:00 PM,Calgary Rangers 08G,Calgary Foothills 08G,3,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2025-07-10,8:10 PM,Calgary Villains 10B,Calgary MUSC 10B,4,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Boys,2025-07-12,10:00 AM,2011B,2011B,0,3,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Boys,2025-07-12,12:30 PM,2010B,2010B,1,5,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Boys,2025-07-12,3:00 PM,2009B,2009B,2,5,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U17 Boys,2025-07-12,5:30 PM,2008B,2008B,3,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U14 Girls,2025-07-13,10:00 AM,2011G,2011G,1,0,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Boys,2025-07-13,12:30 PM,Calgary Villains 10B,St Albert Impact 10B,6,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U15 Girls,2025-07-13,12:30 PM,2010G,2010G,2,1,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U15 Girls,2025-07-13,3:00 PM,Calgary Villains 10G,Calgary Rangers 10G,7,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-07-13,3:00 PM,2009G,2009G,1,4,FINISHED,Emerald Hills Turf Field
+2024/2025 Outdoor,U17 Girls,2025-07-13,5:30 PM,2008G,2008G,,,Scheduled,Emerald Hills Turf Field
+2024/2025 Outdoor,U16 Boys,2025-07-15,5:40 PM,Calgary Foothills 09B,Calgary MUSC 09B,3,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Boys,2025-07-15,5:40 PM,Calgary Villains 09B,Calgary SWU 09B,0,3,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-07-15,6:00 PM,Edmonton Scottish 09B,St Albert Impact 09B,3,0,FINISHED,Hamish Black Field
+2024/2025 Outdoor,U16 Girls,2025-07-15,6:00 PM,Edmonton Scottish 09G,St Albert Impact 09G,1,5,FINISHED,Hamish Black Field #1
+2024/2025 Outdoor,U16 Girls,2025-07-15,8:10 PM,Calgary Foothills 09G,Calgary MUSC 09G,1,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-07-15,8:10 PM,Calgary Villains 09G,Calgary SWU 09G,3,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-07-17,5:40 PM,Calgary Rangers 08B,Calgary SWU 08B,3,5,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U14 Girls,2025-07-17,6:30 PM,St Albert Impact 11G,Edmonton Scottish 11G,5,0,FINISHED,Riel 1
+2024/2025 Outdoor,U17 Girls,2025-07-17,8:00 PM,Calgary Rangers 08G,Calgary Villains 08G,3,0,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U15 Boys,2025-07-17,8:30 PM,Calgary Rangers 10B,Calgary Blizzard 10B,4,2,FINISHED,Maxwell Soccer Centre Dome Quarter NE
+2024/2025 Outdoor,U15 Boys,2025-07-19,12:00 PM,Edmonton BTB 10B,Calgary Blizzard 10B,2,4,FINISHED,Emerald Hills
+2024/2025 Outdoor,U14 Boys,2025-07-19,12:40 PM,Calgary Villains 11B,St Albert Impact 11B,2,0,FINISHED,Maxwell Soccer Centre Dome Quarter NE
+2024/2025 Outdoor,U16 Boys,2025-07-19,12:40 PM,Calgary Villains 09B,Calgary Foothills 09B,1,7,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U14 Girls,2025-07-19,3:00 PM,Calgary MUSC 11G,Edmonton Scottish 11G,3,7,FINISHED,Maxwell Soccer Centre Dome Quarter NE
+2024/2025 Outdoor,U15 Boys,2025-07-19,3:00 PM,Calgary Rangers 10B,Calgary Foothills 10B,5,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-07-19,3:10 PM,Calgary SWU 09B,Calgary Rangers 09B,6,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-07-19,5:40 PM,Calgary Villains 09G,Calgary Foothills 09G,0,0,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U16 Girls,2025-07-19,8:10 PM,Calgary SWU 09G,Calgary Rangers 09G,1,6,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Boys,2025-07-20,12:40 PM,Calgary Villains 08B,St Albert Impact 08B,3,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-07-20,2:30 PM,Edmonton Scottish 08G,Calgary Rangers 08G,0,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U17 Girls,2025-07-20,3:10 PM,Calgary Foothills 08G,Calgary Villains 08G,2,1,FINISHED,Shane Homes West Soccer Dome
+2024/2025 Outdoor,U15 Boys,2025-07-22,5:40 PM,Calgary Rangers 10B,Calgary SWU 10B,2,1,FINISHED,Webber Athletic Park - Rangers Field
+2024/2025 Outdoor,U16 Boys,2025-07-26,10:10 AM,Calgary Foothills 09B,Edmonton Scottish 09B,1,2,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-07-26,12:00 PM,Edmonton Scottish 09G,Calgary Foothills 09G,2,2,FINISHED,Edmonton Soccer Dome
+2024/2025 Outdoor,U16 Boys,2025-07-26,12:40 PM,Calgary MUSC 09B,St Albert Impact 09B,4,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-07-26,3:10 PM,Calgary MUSC 09G,St Albert Impact 09G,1,9,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U17 Girls,2025-07-27,12:40 PM,Calgary Foothills 08G,Edmonton Scottish 08G,3,1,FINISHED,Macron Performance Centre - Centre
+2024/2025 Outdoor,U16 Girls,2025-07-27,3:00 PM,Calgary Foothills 09G,Edmonton Scottish 09G,0,2,FINISHED,Macron Performance Centre - Centre

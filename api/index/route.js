@@ -13,8 +13,7 @@ const ENDPOINTS = [
   ['referees', 'Match officials and referee summaries'],
   ['venues', 'Stadium capacity, surface, city, and coordinates'],
   ['weather', 'Historical match weather observations'],
-  ['odds', 'Closing match odds'],
-  ['odds-quotes', 'Timestamped bookmaker price snapshots'],
+  ['leagues', 'Other Canadian leagues: NSL, provincial premier leagues (all divisions, U-20), U SPORTS, RSEQ university and college'],
   ['seasons', 'Coverage and season identifiers'],
   ['health', 'Service health and dataset checks'],
 ];

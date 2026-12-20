@@ -1,0 +1,112 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2025-26,2025-08-16,Queen's,McGill,1,1,Final,non-conference
+2025-26,2025-08-25,Carleton,McGill,3,3,Final,non-conference
+2025-26,2025-08-26,McGill,McMaster,1,0,Final,non-conference
+2025-26,2025-08-28,York,Laurier,2,0,Final,conference
+2025-26,2025-08-29,Carleton,RMC,4,0,Final,conference
+2025-26,2025-08-29,Queen's,Laurentian,2,1,Final,conference
+2025-26,2025-08-29,Western,Waterloo,0,3,Final,conference
+2025-26,2025-08-29,Guelph,Windsor,0,0,Final,conference
+2025-26,2025-08-29,Ontario Tech,Toronto,0,2,Final,conference
+2025-26,2025-08-30,Algoma,Brock,0,1,Final,conference
+2025-26,2025-08-30,Trent,Nipissing,1,0,Final,conference
+2025-26,2025-08-31,Ontario Tech,Nipissing,2,1,Final,conference
+2025-26,2025-08-31,Toronto,Carleton,2,2,Final,conference
+2025-26,2025-08-31,Waterloo,Western,2,1,Final,conference
+2025-26,2025-08-31,RMC,Queen's,0,5,Final,conference
+2025-26,2025-08-31,Algoma,Brock,0,1,Final,conference
+2025-26,2025-08-31,Trent,Toronto Metropolitan,2,5,Final,conference
+2025-26,2025-08-31,Windsor,Guelph,3,3,Final,conference
+2025-26,2025-08-31,Laurier,York,1,0,Final,conference
+2025-26,2025-09-04,Toronto Metropolitan,Queen's,1,1,Final,conference
+2025-26,2025-09-05,McMaster,York,0,3,Final,conference
+2025-26,2025-09-05,Brock,Laurier,1,1,Final,conference
+2025-26,2025-09-05,Windsor,Waterloo,1,3,Final,conference
+2025-26,2025-09-05,Algoma,Guelph,0,1,Final,conference
+2025-26,2025-09-06,Carleton,Laurentian,2,2,Final,conference
+2025-26,2025-09-06,Trent,Ontario Tech,2,1,Final,conference
+2025-26,2025-09-07,Carleton,Nipissing,1,1,Final,conference
+2025-26,2025-09-07,Toronto,Queen's,2,1,Final,conference
+2025-26,2025-09-07,York,McMaster,1,1,Final,conference
+2025-26,2025-09-07,RMC,Toronto Metropolitan,0,2,Final,conference
+2025-26,2025-09-07,Waterloo,Windsor,3,2,Final,conference
+2025-26,2025-09-07,Ontario Tech,Laurentian,5,1,Final,conference
+2025-26,2025-09-07,Algoma,Guelph,0,0,Final,conference
+2025-26,2025-09-07,Laurier,Brock,2,4,Final,conference
+2025-26,2025-09-10,Nipissing,Laurentian,0,0,Final,conference
+2025-26,2025-09-12,Windsor,York,0,4,Final,conference
+2025-26,2025-09-12,Guelph,Brock,2,0,Final,conference
+2025-26,2025-09-12,McMaster,Western,2,0,Final,conference
+2025-26,2025-09-12,Waterloo,Laurier,2,0,Final,conference
+2025-26,2025-09-13,Laurentian,Toronto Metropolitan,2,3,Final,conference
+2025-26,2025-09-13,RMC,Trent,0,6,Final,conference
+2025-26,2025-09-13,Ontario Tech,Carleton,1,3,Final - Weather Delay,conference
+2025-26,2025-09-13,Queen's,Toronto,0,1,Final,conference
+2025-26,2025-09-14,Nipissing,Toronto Metropolitan,1,1,Final,conference
+2025-26,2025-09-14,RMC,Toronto,0,9,Final,conference
+2025-26,2025-09-14,Brock,Waterloo,2,2,Final,conference
+2025-26,2025-09-14,Guelph,McMaster,1,3,Final,conference
+2025-26,2025-09-14,Western,Algoma,2,0,Final,conference
+2025-26,2025-09-14,Windsor,Laurier,2,1,Final,conference
+2025-26,2025-09-19,Trent,Queen's,3,4,Final,conference
+2025-26,2025-09-19,Waterloo,York,2,2,Final,conference
+2025-26,2025-09-19,Western,Brock,0,1,Final,conference
+2025-26,2025-09-19,Toronto,Toronto Metropolitan,1,0,Final,conference
+2025-26,2025-09-19,Windsor,McMaster,1,1,Final,conference
+2025-26,2025-09-20,Laurentian,Carleton,0,4,Final,conference
+2025-26,2025-09-20,Nipissing,RMC,6,0,Final,conference
+2025-26,2025-09-21,Nipissing,Carleton,0,1,Final,conference
+2025-26,2025-09-21,Laurentian,RMC,4,0,Final,conference
+2025-26,2025-09-21,Toronto Metropolitan,Trent,3,1,Final,conference
+2025-26,2025-09-21,McMaster,Algoma,2,2,Final,conference
+2025-26,2025-09-21,Laurier,Western,3,2,Final,conference
+2025-26,2025-09-21,Toronto,Ontario Tech,1,3,Final,conference
+2025-26,2025-09-21,Brock,Windsor,3,0,Final,conference
+2025-26,2025-09-22,York,Guelph,2,1,Final,conference
+2025-26,2025-09-25,Ontario Tech,Queen's,2,0,Final,conference
+2025-26,2025-09-26,Guelph,Waterloo,4,0,Final,conference
+2025-26,2025-09-26,McMaster,Laurier,3,0,Final,conference
+2025-26,2025-09-26,Carleton,Trent,3,3,Final,conference
+2025-26,2025-09-26,Western,York,1,4,Final,conference
+2025-26,2025-09-27,Toronto Metropolitan,RMC,3,0,Final,conference
+2025-26,2025-09-27,Toronto,Nipissing,7,0,Final,conference
+2025-26,2025-09-27,Algoma,Windsor,4,1,Final,conference
+2025-26,2025-09-28,Queen's,Trent,2,3,Final,conference
+2025-26,2025-09-28,Laurentian,Ontario Tech,2,2,Final,conference
+2025-26,2025-09-28,Toronto Metropolitan,Nipissing,2,0,Final,conference
+2025-26,2025-09-28,Waterloo,Guelph,2,3,Final,conference
+2025-26,2025-09-28,Laurier,McMaster,1,1,Final,conference
+2025-26,2025-09-28,Algoma,Windsor,3,2,Final,conference
+2025-26,2025-09-28,RMC,Carleton,1,2,Final,conference
+2025-26,2025-09-29,York,Western,5,1,Final,conference
+2025-26,2025-10-03,York,Brock,3,0,Final,conference
+2025-26,2025-10-03,Waterloo,McMaster,4,4,Final,conference
+2025-26,2025-10-03,Guelph,Western,2,3,Final,conference
+2025-26,2025-10-04,Toronto Metropolitan,Laurentian,4,2,Final,conference
+2025-26,2025-10-04,Trent,Toronto,2,6,Final,conference
+2025-26,2025-10-04,Laurier,Algoma,1,0,Final,conference
+2025-26,2025-10-04,Ontario Tech,RMC,7,0,Final - Weather Delay,conference
+2025-26,2025-10-04,Queen's,Nipissing,2,1,Final,conference
+2025-26,2025-10-05,Toronto,Laurentian,3,0,Final,conference
+2025-26,2025-10-05,Laurier,Algoma,3,3,Final,conference
+2025-26,2025-10-05,Queen's,Carleton,0,2,Final,conference
+2025-26,2025-10-05,Western,Guelph,1,1,Final,conference
+2025-26,2025-10-05,Trent,RMC,2,0,Final,conference
+2025-26,2025-10-05,Brock,York,0,1,Final,conference
+2025-26,2025-10-05,McMaster,Waterloo,1,2,Final,conference
+2025-26,2025-10-06,Toronto Metropolitan,Ontario Tech,1,0,Final,conference
+2025-26,2025-10-08,Brock,McMaster,0,0,Final,conference
+2025-26,2025-10-10,Waterloo,Algoma,4,0,Final,conference
+2025-26,2025-10-10,Queen's,Ontario Tech,3,0,Final,conference
+2025-26,2025-10-10,Windsor,Western,1,3,Final,conference
+2025-26,2025-10-10,Guelph,Laurier,2,2,Final,conference
+2025-26,2025-10-10,Carleton,Toronto Metropolitan,1,1,Final,conference
+2025-26,2025-10-11,Nipissing,Trent,2,3,Final,conference
+2025-26,2025-10-11,Laurentian,Toronto,0,4,Final,conference
+2025-26,2025-10-11,York,Algoma,2,1,Final,conference
+2025-26,2025-10-11,Western,Windsor,5,0,Final,conference
+2025-26,2025-10-11,McMaster,Brock,0,1,Final,conference
+2025-26,2025-10-12,RMC,Ontario Tech,0,3,Final,conference
+2025-26,2025-10-12,Laurentian,Trent,2,1,Final,conference
+2025-26,2025-10-12,Nipissing,Toronto,0,4,Final,conference
+2025-26,2025-10-12,Carleton,Queen's,1,2,Final,conference

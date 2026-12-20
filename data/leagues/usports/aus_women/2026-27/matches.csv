@@ -1,0 +1,78 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2026-27,2026-08-20,Saint Mary's,Moncton,1,1,Final,non-conference
+2026-27,2026-08-21,UNB,Concordia,0,2,Final,non-conference
+2026-27,2026-08-22,Moncton,UPEI,1,2,Final,non-conference
+2026-27,2026-08-22,Mount Allison,Acadia,1,4,Final,exhibition
+2026-27,2026-08-23,Saint Mary's,Cape Breton,1,2,Final,non-conference
+2026-27,2026-08-24,Concordia,Memorial,3,0,Final,non-conference
+2026-27,2026-08-24,StFX,UPEI,0,1,Final,non-conference
+2026-27,2026-08-24,Dalhousie,Acadia,3,1,Final,non-conference
+2026-27,2026-08-25,UNB,Victoria,1,4,Final,non-conference
+2026-27,2026-08-26,UQAM,Memorial,0,0,Final,non-conference
+2026-27,2026-08-26,Laval,UNB,2,0,Final,non-conference
+2026-27,2026-08-27,Bishop's,Memorial,1,2,Final,non-conference
+2026-27,2026-08-28,Saint Mary's,UKC Blue Devils,6,0,Final,non-conference
+2026-27,2026-08-28,Acadia,StFX,3,3,Final,non-conference
+2026-27,2026-08-29,Mount Allison,UPEI,0,1,Final,non-conference
+2026-27,2026-08-30,Mount Allison,St. Thomas,3,1,Final,non-conference
+2026-27,2026-08-30,Saint Mary's,Dalhousie,1,1,Final,non-conference
+2026-27,2026-09-04,StFX,Mount Allison,6,0,Final,conference
+2026-27,2026-09-04,UPEI,Moncton,1,1,Final,conference
+2026-27,2026-09-05,Saint Mary's,UNB,4,3,Final,conference
+2026-27,2026-09-05,Memorial,Acadia,0,0,Final,conference
+2026-27,2026-09-05,Cape Breton,Mount Allison,7,1,Final - OT,conference
+2026-27,2026-09-06,Memorial,Acadia,0,1,Final,conference
+2026-27,2026-09-06,Saint Mary's,UPEI,1,2,Final,conference
+2026-27,2026-09-06,Dalhousie,UNB,2,2,Final,conference
+2026-27,2026-09-06,Cape Breton,StFX,2,0,Final,conference
+2026-27,2026-09-11,Moncton,Cape Breton,2,5,Final,conference
+2026-27,2026-09-11,Acadia,StFX,1,1,Final,conference
+2026-27,2026-09-11,Dalhousie,Saint Mary's,8,0,Final,conference
+2026-27,2026-09-11,Mount Allison,UPEI,0,1,Final,conference
+2026-27,2026-09-11,UNB,Memorial,0,0,Final,conference
+2026-27,2026-09-13,Moncton,Memorial,0,0,Final,conference
+2026-27,2026-09-13,UNB,Cape Breton,1,0,Final,conference
+2026-27,2026-09-13,Dalhousie,Mount Allison,5,0,Final,conference
+2026-27,2026-09-13,UPEI,Acadia,0,1,Final,conference
+2026-27,2026-09-18,Saint Mary's,Moncton,0,1,Final,conference
+2026-27,2026-09-18,StFX,UPEI,2,1,Final,conference
+2026-27,2026-09-19,Memorial,Dalhousie,2,1,Final,conference
+2026-27,2026-09-20,Memorial,Dalhousie,0,2,Final,conference
+2026-27,2026-09-20,Mount Allison,StFX,0,4,Final,conference
+2026-27,2026-09-20,UNB,Moncton,2,0,Final,conference
+2026-27,2026-09-20,Cape Breton,UPEI,3,0,Final,conference
+2026-27,2026-09-20,Acadia,Saint Mary's,2,2,Final,conference
+2026-27,2026-09-25,UPEI,UNB,0,1,Final,conference
+2026-27,2026-09-25,Saint Mary's,Cape Breton,0,4,Final,conference
+2026-27,2026-09-25,Dalhousie,Acadia,2,1,Final,conference
+2026-27,2026-09-26,Moncton,StFX,0,1,Final,conference
+2026-27,2026-09-26,Dalhousie,Cape Breton,0,0,Final,conference
+2026-27,2026-09-27,UNB,StFX,1,0,Final,conference
+2026-27,2026-09-27,Acadia,Mount Allison,8,0,Final,conference
+2026-27,2026-10-02,Mount Allison,UNB,0,4,Final,conference
+2026-27,2026-10-02,Cape Breton,Memorial,1,0,Final,conference
+2026-27,2026-10-03,Moncton,Acadia,0,3,Final,conference
+2026-27,2026-10-03,UPEI,Dalhousie,0,7,Final,conference
+2026-27,2026-10-04,Moncton,Dalhousie,2,4,Final,conference
+2026-27,2026-10-04,Saint Mary's,Mount Allison,5,1,Final,conference
+2026-27,2026-10-04,UNB,Acadia,2,1,Final,conference
+2026-27,2026-10-04,StFX,Memorial,1,2,Final,conference
+2026-27,2026-10-08,StFX,Saint Mary's,6,1,Final,conference
+2026-27,2026-10-15,UPEI,Mount Allison,6,0,Final,conference
+2026-27,2026-10-16,UPEI,Memorial,0,1,Final,conference
+2026-27,2026-10-16,Acadia,Dalhousie,3,4,Final,conference
+2026-27,2026-10-17,StFX,Moncton,1,2,Final,conference
+2026-27,2026-10-17,Cape Breton,UNB,1,1,Final,conference
+2026-27,2026-10-17,Saint Mary's,Dalhousie,3,6,Final,conference
+2026-27,2026-10-18,Cape Breton,Moncton,2,0,Final,conference
+2026-27,2026-10-18,StFX,UNB,2,1,Final,conference
+2026-27,2026-10-18,Mount Allison,Memorial,0,2,Final,conference
+2026-27,2026-10-18,Acadia,Saint Mary's,1,0,Final,conference
+2026-27,2026-10-23,Memorial,Saint Mary's,5,0,Final,conference
+2026-27,2026-10-23,Dalhousie,StFX,1,2,Final,conference
+2026-27,2026-10-23,Acadia,Cape Breton,1,1,Final,conference
+2026-27,2026-10-23,UNB,UPEI,1,0,Final,conference
+2026-27,2026-10-23,Mount Allison,Moncton,1,4,Final,conference
+2026-27,2026-10-24,Mount Allison,Cape Breton,0,3,Final,conference
+2026-27,2026-10-24,Memorial,Saint Mary's,3,1,Final,conference
+2026-27,2026-10-24,Moncton,UPEI,1,1,Final,conference

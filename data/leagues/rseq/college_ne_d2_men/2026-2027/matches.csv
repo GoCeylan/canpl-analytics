@@ -1,0 +1,49 @@
+season,date,time,home,away,home_goals,away_goals,venue
+2026-2027,2026-08-29,13:30,Sainte-Foy,Garneau,0,3,PEPS-6
+2026-2027,2026-08-29,15:00,Thetford,Alma,0,2,Cégep de Thetford
+2026-2027,2026-08-29,15:00,Lévis,Limoilou,2,2,Cégep de Lévis
+2026-2027,2026-09-03,19:00,Alma,Chicoutimi,2,1,Collège d'Alma
+2026-2027,2026-09-04,20:00,Saint-Félicien,Jonquière,2,4,Cégep de St-Félicien
+2026-2027,2026-09-05,16:00,Lévis,Rimouski,1,1,Cégep de Lévis
+2026-2027,2026-09-06,12:00,Jonquière,Thetford,2,1,Cégep de Jonquière
+2026-2027,2026-09-06,15:00,Rivière-du-Loup,Beauce-Appalaches,1,5,Cégep de Rivière-du-Loup
+2026-2027,2026-09-06,15:00,Garneau,Limoilou,2,3,Cégep Garneau
+2026-2027,2026-09-06,16:30,Chicoutimi,Thetford,1,0,UQAC
+2026-2027,2026-09-12,13:00,Thetford,Saint-Félicien,4,1,Cégep de Thetford
+2026-2027,2026-09-12,15:00,Beauce-Appalaches,Jonquière,0,3,Cégep Beauce-Appalaches
+2026-2027,2026-09-13,12:00,Rivière-du-Loup,Alma,2,6,Cégep de Rivière-du-Loup
+2026-2027,2026-09-13,15:00,Rimouski,Garneau,1,2,Complexe Guillaume-Leblanc
+2026-2027,2026-09-13,15:00,Limoilou,Sainte-Foy,0,2,Patro Charlesbourg
+2026-2027,2026-09-14,19:30,Chicoutimi,Jonquière,2,4,UQAC
+2026-2027,2026-09-17,21:00,Limoilou,Garneau,0,4,Patro Charlesbourg
+2026-2027,2026-09-18,19:00,Alma,Saint-Félicien,2,0,Collège d'Alma
+2026-2027,2026-09-19,14:00,Chicoutimi,Rivière-du-Loup,4,1,UQAC
+2026-2027,2026-09-19,16:00,Beauce-Appalaches,Thetford,0,1,Cégep Beauce-Appalaches
+2026-2027,2026-09-20,12:00,Jonquière,Rivière-du-Loup,4,0,Cégep de Jonquière
+2026-2027,2026-09-20,14:00,Garneau,Lévis,1,1,Cégep Garneau
+2026-2027,2026-09-20,15:00,Rimouski,Sainte-Foy,1,4,Complexe Guillaume-Leblanc
+2026-2027,2026-09-26,12:00,Sainte-Foy,Lévis,3,1,PEPS-6
+2026-2027,2026-09-26,13:00,Saint-Félicien,Chicoutimi,3,5,Cégep de St-Félicien
+2026-2027,2026-09-26,15:00,Limoilou,Rimouski,0,1,Patro Charlesbourg
+2026-2027,2026-09-27,12:00,Rivière-du-Loup,Thetford,0,4,Cégep de Rivière-du-Loup
+2026-2027,2026-09-27,13:00,Alma,Beauce-Appalaches,1,2,Collège d'Alma
+2026-2027,2026-09-27,16:30,Saint-Félicien,Beauce-Appalaches,1,4,Cégep de St-Félicien
+2026-2027,2026-09-30,21:00,Sainte-Foy,Limoilou,1,0,PEPS-6
+2026-2027,2026-10-03,12:00,Lévis,Garneau,0,0,Cégep de Lévis
+2026-2027,2026-10-03,15:00,Beauce-Appalaches,Chicoutimi,4,0,Cégep Beauce-Appalaches
+2026-2027,2026-10-03,15:00,Sainte-Foy,Rimouski,5,1,PEPS-6
+2026-2027,2026-10-04,12:00,Rivière-du-Loup,Saint-Félicien,7,0,Cégep de Rivière-du-Loup
+2026-2027,2026-10-06,20:15,Jonquière,Alma,1,0,Cégep de Jonquière
+2026-2027,2026-10-10,13:00,Jonquière,Chicoutimi,3,1,Cégep de Jonquière
+2026-2027,2026-10-10,14:00,Thetford,Beauce-Appalaches,0,2,Cégep de Thetford
+2026-2027,2026-10-10,15:00,Rimouski,Limoilou,2,2,Complexe Guillaume-Leblanc
+2026-2027,2026-10-11,13:00,Saint-Félicien,Alma,1,5,Cégep de St-Félicien
+2026-2027,2026-10-11,15:00,Rimouski,Lévis,2,4,Complexe Guillaume-Leblanc
+2026-2027,2026-10-11,15:00,Garneau,Sainte-Foy,1,1,Cégep Garneau
+2026-2027,2026-10-15,20:00,Alma,Jonquière,2,2,Collège d'Alma
+2026-2027,2026-10-17,15:00,Limoilou,Lévis,3,3,Patro Charlesbourg
+2026-2027,2026-10-17,15:00,Beauce-Appalaches,Rivière-du-Loup,5,0,Cégep Beauce-Appalaches
+2026-2027,2026-10-18,12:00,Lévis,Sainte-Foy,3,0,Cégep de Lévis
+2026-2027,2026-10-18,13:00,Chicoutimi,Saint-Félicien,5,0,UQAC
+2026-2027,2026-10-18,14:00,Thetford,Rivière-du-Loup,2,1,Cégep de Thetford
+2026-2027,2026-10-18,15:00,Garneau,Rimouski,1,1,Cégep Garneau

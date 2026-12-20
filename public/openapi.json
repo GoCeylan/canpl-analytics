@@ -3,7 +3,7 @@
   "info": {
     "title": "Canada Soccer API",
     "version": "2.0.0",
-    "description": "Open Canadian Premier League match, live, table, player, team, advanced-stat, referee, venue, weather, and odds data from 2019 through the current season.",
+    "description": "Open Canadian Premier League match, live, table, player, team, advanced-stat, referee, venue and weather data from 2019, plus standings, results and player stats from other Canadian leagues through the current season.",
     "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" }
   },
   "servers": [{ "url": "https://canadasoccerapi.com/api/v1", "description": "Production" }],
@@ -18,7 +18,7 @@
     "/matches": {
       "get": {
         "tags": ["Matches"], "summary": "Query the complete match archive and live schedule",
-        "parameters": [
+        "parameters": [{ "$ref": "#/components/parameters/League" }, 
           { "$ref": "#/components/parameters/Season" }, { "$ref": "#/components/parameters/Team" },
           { "name": "status", "in": "query", "schema": { "type": "string", "enum": ["FINISHED", "UPCOMING", "LIVE", "IN_PLAY", "HALF_TIME", "POSTPONED", "CANCELLED", "SUSPENDED"] } },
           { "name": "match_id", "in": "query", "schema": { "type": "string" } },
@@ -53,14 +53,14 @@
     "/standings": {
       "get": {
         "tags": ["Competition"], "summary": "Get official historical or live standings",
-        "parameters": [{ "$ref": "#/components/parameters/Season" }],
+        "parameters": [{ "$ref": "#/components/parameters/League" }, { "$ref": "#/components/parameters/Season" }],
         "responses": { "200": { "$ref": "#/components/responses/Success" } }
       }
     },
     "/players": {
       "get": {
         "tags": ["Players"], "summary": "Query current-season players, advanced stats, and ratings",
-        "parameters": [
+        "parameters": [{ "$ref": "#/components/parameters/League" }, 
           { "$ref": "#/components/parameters/Season" }, { "$ref": "#/components/parameters/Team" },
           { "name": "position", "in": "query", "schema": { "type": "string", "enum": ["Goalkeeper", "Defender", "Midfielder", "Forward"] } },
           { "name": "search", "in": "query", "schema": { "type": "string" } },
@@ -75,7 +75,7 @@
     "/leaderboards": {
       "get": {
         "tags": ["Players"], "summary": "Get rating and statistical leaderboards",
-        "parameters": [
+        "parameters": [{ "$ref": "#/components/parameters/League" }, 
           { "name": "metric", "in": "query", "description": "Comma-separated: rating, goals, assists, goal_involvements, xg, shots, shots_on_target, key_passes, successful_dribbles, tackles, interceptions, recoveries, clearances, saves, pass_accuracy", "schema": { "type": "string" } },
           { "$ref": "#/components/parameters/Team" },
           { "name": "position", "in": "query", "schema": { "type": "string" } },
@@ -87,7 +87,7 @@
     "/teams": {
       "get": {
         "tags": ["Teams"], "summary": "List current and historical clubs",
-        "parameters": [
+        "parameters": [{ "$ref": "#/components/parameters/League" }, 
           { "name": "active_only", "in": "query", "schema": { "type": "boolean" } },
           { "name": "search", "in": "query", "schema": { "type": "string" } }
         ],
@@ -141,27 +141,18 @@
         "responses": { "200": { "$ref": "#/components/responses/Success" } }
       }
     },
-    "/odds": {
+    "/leagues": {
       "get": {
-        "tags": ["Odds"], "summary": "Query recorded closing odds",
+        "tags": ["Competition"], "summary": "Other Canadian leagues: catalogue, or one league's datasets",
+        "description": "NSL, BC/Alberta/Ontario Premier Leagues (all divisions and U-20), U SPORTS (OUA, Canada West, AUS) and RSEQ university and college. Every id here also works as league= on /matches, /standings, /teams, /players and /leaderboards.",
         "parameters": [
-          { "$ref": "#/components/parameters/Season" }, { "$ref": "#/components/parameters/Team" },
-          { "name": "bookmaker", "in": "query", "schema": { "type": "string" } },
-          { "name": "match_id", "in": "query", "schema": { "type": "string" } },
-          { "$ref": "#/components/parameters/Limit" }, { "$ref": "#/components/parameters/Offset" }
-        ],
-        "responses": { "200": { "$ref": "#/components/responses/Success" } }
-      }
-    },
-    "/odds-quotes": {
-      "get": {
-        "tags": ["Odds"], "summary": "Query timestamped bookmaker snapshots",
-        "parameters": [
-          { "$ref": "#/components/parameters/Season" }, { "$ref": "#/components/parameters/Team" },
-          { "name": "bookmaker", "in": "query", "schema": { "type": "string" } },
-          { "name": "market", "in": "query", "schema": { "type": "string" } },
-          { "name": "date", "in": "query", "schema": { "type": "string", "format": "date" } },
-          { "$ref": "#/components/parameters/Limit" }, { "$ref": "#/components/parameters/Offset" }
+          { "name": "league", "in": "query", "schema": { "type": "string", "example": "opl-mens-ontario-premier-league-1" } },
+          { "name": "season", "in": "query", "schema": { "type": "string", "example": "2026" } },
+          { "name": "dataset", "in": "query", "schema": { "type": "string", "enum": ["standings", "matches", "player_stats", "goalkeeper_stats", "club_stats"] } },
+          { "name": "province", "in": "query", "schema": { "type": "string", "example": "ON" } },
+          { "name": "gender", "in": "query", "schema": { "type": "string", "enum": ["men", "women"] } },
+          { "name": "age_group", "in": "query", "schema": { "type": "string", "enum": ["senior", "U20", "university", "college"] } },
+          { "name": "tier", "in": "query", "schema": { "type": "integer" } }
         ],
         "responses": { "200": { "$ref": "#/components/responses/Success" } }
       }
@@ -169,7 +160,8 @@
   },
   "components": {
     "parameters": {
-      "Season": { "name": "season", "in": "query", "schema": { "type": "integer", "minimum": 2019, "example": 2026 } },
+      "Season": { "name": "season", "in": "query", "description": "CPL: a year from 2019. Other leagues: the season label from /leagues, e.g. 2026 or 2026-27.", "schema": { "type": ["integer", "string"], "example": 2026 } },
+      "League": { "name": "league", "in": "query", "description": "cpl (default) or any id from /leagues.", "schema": { "type": "string", "default": "cpl", "example": "nsl" } },
       "Team": { "name": "team", "in": "query", "schema": { "type": "string", "example": "Forge" } },
       "Limit": { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 500, "default": 100 } },
       "Offset": { "name": "offset", "in": "query", "schema": { "type": "integer", "minimum": 0, "default": 0 } },

@@ -1,6 +1,6 @@
 # Canada Soccer API
 
-The open data layer for the Canadian Premier League: complete results and schedules, live scores, official standings, player ratings and leaderboards, advanced player/team/match statistics, referees, venues, weather, and odds.
+The open data layer for the Canadian Premier League: complete results and schedules, live scores, official standings, player ratings and leaderboards, advanced player/team/match statistics, referees, venues, weather, plus other Canadian leagues.
 
 Production: [canadasoccerapi.com](https://canadasoccerapi.com)
 
@@ -40,12 +40,24 @@ const data = await response.json();
 | `GET /api/v1/referees` | Historical assignments and referee summaries |
 | `GET /api/v1/venues` | Capacity, surface, city, and coordinates |
 | `GET /api/v1/weather` | Historical match weather |
-| `GET /api/v1/odds` | Recorded closing prices |
-| `GET /api/v1/odds-quotes` | Timestamped bookmaker snapshots |
+| `GET /api/v1/leagues` | Other Canadian leagues: NSL (incl. player stats), BC/Alberta/Ontario Premier Leagues (all divisions, U-20), U SPORTS (incl. player stats), RSEQ university and college. See [data/leagues/README.md](data/leagues/README.md) |
 | `GET /api/v1/seasons` | Season identifiers and dataset coverage |
 | `GET /api/v1/health` | Service and data-file diagnostics |
 
 Legacy `/api/{resource}` routes remain available. New integrations should use `/api/v1/{resource}`.
+
+## Other Canadian leagues
+
+`/matches`, `/standings`, `/teams`, `/players` and `/leaderboards` take `league=`. It defaults to `cpl`, so existing calls are unchanged. Any id from `/api/v1/leagues` works:
+
+```bash
+curl "https://canadasoccerapi.com/api/v1/standings?league=nsl"
+curl "https://canadasoccerapi.com/api/v1/matches?league=usports-oua-women&season=2026-27"
+curl "https://canadasoccerapi.com/api/v1/leaderboards?league=usports-canadawest-men&metric=goals"
+curl "https://canadasoccerapi.com/api/v1/leagues?province=ON&age_group=U20"
+```
+
+Coverage, sources and what isn't covered: [data/leagues/README.md](data/leagues/README.md). Below the pro tier, only standings and results are published (player stats return 404). The exception is U SPORTS, which publishes player season totals.
 
 ## Player ratings
 

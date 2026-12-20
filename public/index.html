@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Canada Soccer API — Live &amp; Historical CPL Data</title>
-  <meta name="description" content="Free Canadian Premier League API: live matches, standings, player ratings, leaderboards, team and match stats, referees, venues, weather, and odds.">
+  <meta name="description" content="Free Canadian Premier League API: live matches, standings, player ratings, leaderboards, team and match stats, referees, venues, and weather, plus other Canadian leagues.">
   <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
   <script defer src="/_vercel/insights/script.js"></script>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -37,7 +37,7 @@
       </div>
       <div class="max-w-4xl">
         <h1 class="text-5xl sm:text-7xl font-black tracking-[-.04em] leading-[.96]">The complete data layer for <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-orange-400">Canadian soccer.</span></h1>
-        <p class="mt-7 text-lg sm:text-xl leading-8 text-slate-300 max-w-3xl">One free API for every CPL season: live fixtures, the official table, player ratings, statistical leaderboards, deep match and team metrics, officials, venues, weather, and market odds.</p>
+        <p class="mt-7 text-lg sm:text-xl leading-8 text-slate-300 max-w-3xl">One free API for every CPL season: live fixtures, the official table, player ratings, statistical leaderboards, deep match and team metrics, officials, venues, and weather.</p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="#explorer" class="rounded-lg bg-accent px-5 py-3 font-bold text-white hover:bg-rose-500">Try the API</a>
           <a href="/docs/api-reference.html" class="rounded-lg border border-line bg-panel px-5 py-3 font-bold hover:border-mint">Read the docs</a>
@@ -126,15 +126,14 @@
       ['referees','Officials archive','assignments, filters, career summaries'],
       ['venues','Stadium directory','capacity, surface, location, coordinates'],
       ['weather','Match conditions','temperature, wind, precipitation'],
-      ['odds','Closing prices','1X2 and totals where recorded'],
-      ['odds-quotes','Market snapshots','bookmaker, market, handicap, captured time'],
+      ['leagues','Other Canadian leagues','NSL, provincial premier leagues, U-20, U SPORTS, RSEQ'],
       ['seasons','Coverage manifest','season IDs, counts, resource availability'],
       ['health','Service diagnostics','version, data files, rate limits']
     ];
     const select=document.getElementById('endpoint');
     resources.forEach(([name])=>select.add(new Option('/api/v1/'+name,name)));
     document.getElementById('endpoint-grid').innerHTML=resources.map(([name,title,detail])=>`<a class="endpoint rounded-xl border border-line bg-panel/80 p-5" href="/api/v1/${name}"><div class="flex items-center gap-2"><span class="rounded bg-green-600 px-2 py-1 text-[10px] font-black">GET</span><code class="text-mint">/api/v1/${name}</code></div><h3 class="font-bold mt-4">${title}</h3><p class="text-sm text-slate-400 mt-1">${detail}</p></a>`).join('');
-    const endpointDefaults={matches:'season=2026&limit=5',live:'window_hours=72',standings:'season=2026',players:'eligible=true&limit=5',leaderboards:'metric=rating,goals,assists&limit=5','team-stats':'sort=goals',teams:'active_only=true','match-stats':'season=2026',referees:'season=2025&summary=true',venues:'active_only=true',weather:'team=Forge&limit=5',odds:'season=2024', 'odds-quotes':'season=2026&limit=5',seasons:'',health:''};
+    const endpointDefaults={matches:'season=2026&limit=5',live:'window_hours=72',standings:'season=2026',players:'eligible=true&limit=5',leaderboards:'metric=rating,goals,assists&limit=5','team-stats':'sort=goals',teams:'active_only=true','match-stats':'season=2026',referees:'season=2025&summary=true',venues:'active_only=true',weather:'team=Forge&limit=5',leagues:'province=ON',seasons:'',health:''};
     function updateUrl(){const q=document.getElementById('query').value.trim().replace(/^\?/,'');document.getElementById('request-url').textContent=`${location.origin}/api/v1/${select.value}${q?'?'+q:''}`}
     select.addEventListener('change',()=>{document.getElementById('query').value=endpointDefaults[select.value]||'';updateUrl()});document.getElementById('query').addEventListener('input',updateUrl);updateUrl();
     document.getElementById('run').addEventListener('click',async()=>{const url=document.getElementById('request-url').textContent;const output=document.getElementById('response');const status=document.getElementById('status');output.textContent='Loading…';status.textContent='';const start=performance.now();try{const res=await fetch(url);const json=await res.json();status.textContent=`${res.status} · ${Math.round(performance.now()-start)} ms`;status.className=res.ok?'text-mint ml-4':'text-accent ml-4';output.textContent=JSON.stringify(json,null,2)}catch(error){status.textContent='Request failed';output.textContent=error.message}});

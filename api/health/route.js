@@ -57,8 +57,8 @@ function handler(req, res) {
       endpoints: [
         '/api/v1/matches', '/api/v1/live', '/api/v1/standings', '/api/v1/players',
         '/api/v1/leaderboards', '/api/v1/team-stats', '/api/v1/teams', '/api/v1/match-stats',
-        '/api/v1/referees', '/api/v1/venues', '/api/v1/weather', '/api/v1/odds',
-        '/api/v1/odds-quotes', '/api/v1/seasons', '/api/v1/health',
+        '/api/v1/referees', '/api/v1/venues', '/api/v1/weather',
+        '/api/v1/leagues', '/api/v1/seasons', '/api/v1/health',
       ],
       rateLimit: {
         limit: 300,

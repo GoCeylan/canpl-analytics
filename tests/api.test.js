@@ -71,7 +71,7 @@ test('discovery exposes the complete v1 surface', async () => {
   assert.equal(res.statusCode, 200);
   assert.equal(res.body.version, '2.0.0');
   assert.ok(res.body.endpoints['/api/v1/players']);
-  assert.ok(res.body.endpoints['/api/v1/odds-quotes']);
+  assert.ok(res.body.endpoints['/api/v1/leagues']);
 });
 
 test('single serverless router dispatches v1 resources', async () => {
@@ -115,16 +115,14 @@ test('leaderboards provide multiple requested boards', async () => {
 });
 
 test('context datasets are queryable', async () => {
-  const [venues, weather, referees, quotes] = await Promise.all([
+  const [venues, weather, referees] = await Promise.all([
     call('venues', { active_only: 'true' }),
     call('weather', { team: 'Forge', limit: '1' }),
     call('referees', { season: '2025', summary: 'true' }),
-    call('odds-quotes', { season: '2026', limit: '2' }),
   ]);
   assert.ok(venues.body.count >= 1);
   assert.equal(weather.body.count, 1);
   assert.ok(referees.body.count >= 1);
-  assert.equal(quotes.body.count, 2);
 });
 
 test('bulk match stats preserve ISO dates and advanced fields', async () => {
@@ -140,4 +138,57 @@ test('bad query values return a stable error', async () => {
   assert.equal(res.statusCode, 400);
   assert.equal(res.body.status, 400);
   assert.match(res.body.message, /asc or desc/);
+});
+
+test('leagues: catalogue, filters, datasets and errors', async () => {
+  const all = await call('leagues');
+  assert.equal(all.statusCode, 200);
+  assert.ok(all.body.count >= 20);
+  const nsl = all.body.leagues.find((l) => l.id === 'nsl');
+  assert.equal(nsl.tier, 1);
+  assert.equal(nsl.gender, 'women');
+
+  const on = await call('leagues', { province: 'on' });
+  assert.ok(on.body.leagues.every((l) => l.province === 'ON'));
+
+  const st = await call('leagues', { league: 'opl-mens-ontario-premier-league-1', season: '2026', dataset: 'standings' });
+  assert.equal(st.statusCode, 200);
+  assert.ok(st.body.data.standings.length >= 10);
+  assert.ok(st.body.data.standings.every((r) => typeof r.points === 'number'));
+
+  assert.equal((await call('leagues', { league: 'nope' })).statusCode, 404);
+  assert.equal((await call('leagues', { league: 'nsl', season: '1999' })).statusCode, 404);
+});
+
+test('core endpoints accept league= for other Canadian leagues', async () => {
+  const st = await call('standings', { league: 'nsl' });
+  assert.equal(st.statusCode, 200);
+  assert.equal(st.body.league.id, 'nsl');
+  assert.ok(st.body.standings.every((r) => typeof r.points === 'number' && r.team));
+
+  const m = await call('matches', { league: 'usports-oua-men', season: '2026-27', status: 'FINISHED', limit: '5' });
+  assert.equal(m.statusCode, 200);
+  assert.ok(m.body.total > 50);
+  assert.ok(m.body.matches.every((x) => Number.isInteger(x.home_goals) && x.home_team && x.away_team));
+
+  const p = await call('players', { league: 'usports-oua-men', sort: 'goals', limit: '1' });
+  assert.equal(p.statusCode, 200);
+  assert.ok(p.body.players[0].stats.goals >= 1);
+
+  const lb = await call('leaderboards', { league: 'nsl', metric: 'goals' });
+  assert.equal(lb.statusCode, 200);
+  assert.equal(lb.body.leaderboards[0].rows[0].rank, 1);
+
+  const t = await call('teams', { league: 'bcpl-mens-british-columbia-premier-league' });
+  assert.equal(t.statusCode, 200);
+  assert.ok(t.body.count >= 6);
+
+  // Below the pro tier, no player data is published: a clear 404, not an empty list.
+  assert.equal((await call('players', { league: 'opl-mens-ontario-premier-league-1' })).statusCode, 404);
+  assert.equal((await call('matches', { league: 'nope' })).statusCode, 404);
+
+  // league omitted = CPL, unchanged.
+  const cpl = await call('standings', { season: '2025' });
+  assert.equal(cpl.statusCode, 200);
+  assert.equal(cpl.body.league, undefined);
 });

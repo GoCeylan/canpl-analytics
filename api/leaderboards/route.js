@@ -1,4 +1,5 @@
 const { withMiddleware } = require('../lib/middleware.js');
+const L = require('../lib/leagues.js');
 const { applySeasonRatings } = require('../lib/ratings.js');
 const { CURRENT_SEASON, getOfficialPlayers } = require('../lib/sdp.js');
 
@@ -44,9 +45,30 @@ function buildBoard(players, name, limit, team, position) {
   return { metric: name, label: config.label, field: config.field, rows };
 }
 
+function otherLeagueBoards(req, res, { track, errors }, league, limit) {
+  const result = L.players(league, req.query.season);
+  if (!result.available) return errors.notFound(res, `${league.name} does not publish player statistics; standings and results only.`);
+  const metrics = [...new Set(result.rows.flatMap((p) => Object.entries(p.stats).filter(([, v]) => typeof v === 'number').map(([k]) => k)))].sort();
+  const requested = String(req.query.metric || ['goals', 'assists', 'points'].filter((m) => metrics.includes(m)).join(',')).split(',').filter(Boolean);
+  const invalid = requested.filter((m) => !metrics.includes(m));
+  if (invalid.length) return errors.badRequest(res, `unknown metric(s) for ${league.id}: ${invalid.join(', ')}. Available: ${metrics.join(', ')}`);
+  const boards = requested.map((metric) => ({
+    metric,
+    rows: result.rows
+      .filter((p) => typeof p.stats[metric] === 'number' && (!req.query.team || p.team.toLowerCase().includes(String(req.query.team).toLowerCase())))
+      .sort((a, b) => b.stats[metric] - a.stats[metric])
+      .slice(0, limit)
+      .map((p, i) => ({ rank: i + 1, name: p.name, team: p.team, value: p.stats[metric], games: p.stats.games ?? null })),
+  }));
+  track(200);
+  return res.status(200).json({ league: L.summary(league), season: result.season, count: boards.length, available_metrics: metrics, leaderboards: boards, source: league.source });
+}
+
 async function leaderboardsHandler(req, res, { track, errors, validateNumber }) {
   const limitCheck = validateNumber(req.query.limit || '10', 'limit', 1, 100);
   if (!limitCheck.valid) return errors.badRequest(res, limitCheck.error);
+  const lg = L.leagueParam(req.query);
+  if (!lg.cpl) return lg.league ? otherLeagueBoards(req, res, { track, errors }, lg.league, limitCheck.value) : L.unknownLeague(res, errors, lg.id);
   const requested = String(req.query.metric || 'rating,goals,assists,goal_involvements').split(',').filter(Boolean);
   const invalid = requested.filter((name) => !BOARDS[name]);
   if (invalid.length) return errors.badRequest(res, `unknown metric(s): ${invalid.join(', ')}. Available: ${Object.keys(BOARDS).join(', ')}`);

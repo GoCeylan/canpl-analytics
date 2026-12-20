@@ -1,8 +1,18 @@
 const { withMiddleware } = require('../lib/middleware.js');
+const L = require('../lib/leagues.js');
 const { includes, readCsv } = require('../lib/data.js');
 const { CURRENT_SEASON, getOfficialTeamStats, normalizeTeam } = require('../lib/sdp.js');
 
 async function teamsHandler(req, res, { track, errors }) {
+  const lg = L.leagueParam(req.query);
+  if (!lg.cpl) {
+    if (!lg.league) return L.unknownLeague(res, errors, lg.id);
+    let teams = L.teams(lg.league);
+    if (req.query.active_only === 'true') teams = teams.filter((t) => t.current_season);
+    if (req.query.search) teams = teams.filter((t) => includes(t.name, req.query.search));
+    track(200);
+    return res.status(200).json({ league: L.summary(lg.league), count: teams.length, teams });
+  }
   if (req.query.active_only !== undefined && !['true', 'false'].includes(req.query.active_only)) {
     return errors.badRequest(res, 'active_only must be true or false');
   }

@@ -1,0 +1,117 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2025-26,2025-08-06,MacEwan,UNBC,2,1,Final,non-conference
+2025-26,2025-08-07,MacEwan,UNBC,2,0,Final,non-conference
+2025-26,2025-08-14,Laval,Victoria,,,4:00 PM EDT,non-conference
+2025-26,2025-08-14,MacEwan,Thompson Rivers,3,1,Final,non-conference
+2025-26,2025-08-15,MacEwan,UFV,2,1,Final,non-conference
+2025-26,2025-08-16,Memorial,Victoria,0,1,Final,non-conference
+2025-26,2025-08-16,Calgary,UFV,3,0,Final,non-conference
+2025-26,2025-08-20,MacEwan,Regina,4,1,Final,non-conference
+2025-26,2025-08-20,Calgary,Saskatchewan,1,2,Final,non-conference
+2025-26,2025-08-21,MacEwan,Regina,4,1,Final,non-conference
+2025-26,2025-08-22,Calgary,Mount Royal,3,1,Final,non-conference
+2025-26,2025-08-22,Victoria,Trinity Western,1,2,Final,conference
+2025-26,2025-08-22,UBC,UFV,4,0,Final,conference
+2025-26,2025-08-22,UNBC,Thompson Rivers,0,5,Final,conference
+2025-26,2025-08-23,Victoria,UFV,5,0,Final,conference
+2025-26,2025-08-23,UBC,Trinity Western,1,0,Final,conference
+2025-26,2025-08-24,UNBC,Thompson Rivers,0,1,Final,conference
+2025-26,2025-08-28,UFV,UNBC,2,1,Final - Weather Delay,conference
+2025-26,2025-08-29,MacEwan,Manitoba,3,1,Final,conference
+2025-26,2025-08-29,UBCO,Victoria,0,0,Final,conference
+2025-26,2025-08-29,Thompson Rivers,UBC,0,2,Final,conference
+2025-26,2025-08-29,UFV,UNBC,1,0,Final - Weather Delay,conference
+2025-26,2025-08-30,Regina,Calgary,0,6,Final,conference
+2025-26,2025-08-30,MacEwan,Manitoba,3,1,Final,conference
+2025-26,2025-08-30,Lethbridge,Alberta,0,0,Final,conference
+2025-26,2025-08-30,Saskatchewan,Mount Royal,2,3,Final,conference
+2025-26,2025-08-30,UBCO,UBC,0,2,Final,conference
+2025-26,2025-08-30,Thompson Rivers,Victoria,0,1,Final,conference
+2025-26,2025-08-31,Regina,Mount Royal,1,2,Final,conference
+2025-26,2025-08-31,Lethbridge,Alberta,0,1,Final,conference
+2025-26,2025-08-31,Saskatchewan,Calgary,0,2,Final,conference
+2025-26,2025-09-05,Thompson Rivers,UFV,2,0,Final,conference
+2025-26,2025-09-05,UBCO,Trinity Western,2,4,Final,conference
+2025-26,2025-09-05,UNBC,UBC,0,3,Final,conference
+2025-26,2025-09-06,Regina,Manitoba,1,1,Final,conference
+2025-26,2025-09-06,Calgary,MacEwan,1,0,Final,conference
+2025-26,2025-09-06,Mount Royal,Alberta,1,1,Final,conference
+2025-26,2025-09-06,Saskatchewan,Lethbridge,3,1,Final,conference
+2025-26,2025-09-06,Thompson Rivers,Trinity Western,2,1,Final,conference
+2025-26,2025-09-06,UBCO,UFV,1,0,Final,conference
+2025-26,2025-09-07,Regina,Manitoba,1,0,Final,conference
+2025-26,2025-09-07,Calgary,Alberta,4,1,Final,conference
+2025-26,2025-09-07,Mount Royal,MacEwan,2,0,Final,conference
+2025-26,2025-09-07,UNBC,UBC,0,5,Final,conference
+2025-26,2025-09-07,Saskatchewan,Lethbridge,10,0,Final,conference
+2025-26,2025-09-12,Trinity Western,Victoria,3,2,Final,conference
+2025-26,2025-09-12,UNBC,UBCO,0,6,Final,conference
+2025-26,2025-09-13,Manitoba,Mount Royal,1,2,Final,conference
+2025-26,2025-09-13,MacEwan,Regina,6,0,Final,conference
+2025-26,2025-09-13,Alberta,Saskatchewan,1,0,Final,conference
+2025-26,2025-09-13,Lethbridge,Calgary,0,1,Final,conference
+2025-26,2025-09-13,UBC,Thompson Rivers,5,0,Final,conference
+2025-26,2025-09-14,Manitoba,Mount Royal,0,1,Final,conference
+2025-26,2025-09-14,MacEwan,Saskatchewan,1,0,Final,conference
+2025-26,2025-09-14,Alberta,Regina,2,1,Final,conference
+2025-26,2025-09-14,Victoria,UFV,0,0,Final,conference
+2025-26,2025-09-14,Lethbridge,Calgary,0,8,Final,conference
+2025-26,2025-09-19,Manitoba,Saskatchewan,1,3,Final,conference
+2025-26,2025-09-19,UBCO,UBC,0,5,Final,conference
+2025-26,2025-09-19,UFV,Trinity Western,1,2,Final,conference
+2025-26,2025-09-20,MacEwan,Mount Royal,3,2,Final,conference
+2025-26,2025-09-20,Alberta,Calgary,1,2,Final,conference
+2025-26,2025-09-20,Lethbridge,Regina,0,2,Final,conference
+2025-26,2025-09-20,Thompson Rivers,UNBC,5,0,Final,conference
+2025-26,2025-09-20,Manitoba,Saskatchewan,1,2,Final,conference
+2025-26,2025-09-21,MacEwan,Calgary,3,3,Final,conference
+2025-26,2025-09-21,Alberta,Mount Royal,0,2,Final,conference
+2025-26,2025-09-21,Lethbridge,Regina,1,4,Final,conference
+2025-26,2025-09-26,Victoria,UNBC,0,0,Final,conference
+2025-26,2025-09-26,Calgary,Manitoba,3,0,Final,conference
+2025-26,2025-09-26,Trinity Western,Thompson Rivers,2,1,Final,conference
+2025-26,2025-09-26,UFV,UBCO,0,0,Final,conference
+2025-26,2025-09-27,Regina,Alberta,1,2,Final,conference
+2025-26,2025-09-27,Mount Royal,Lethbridge,4,1,Final,conference
+2025-26,2025-09-27,Saskatchewan,MacEwan,2,0,Final,conference
+2025-26,2025-09-27,Victoria,UNBC,4,1,Final,conference
+2025-26,2025-09-27,Calgary,Manitoba,2,0,Final,conference
+2025-26,2025-09-27,Trinity Western,UBCO,1,0,Final,conference
+2025-26,2025-09-27,UFV,Thompson Rivers,1,0,Final,conference
+2025-26,2025-09-28,Regina,MacEwan,1,3,Final,conference
+2025-26,2025-09-28,Mount Royal,Lethbridge,2,0,Final,conference
+2025-26,2025-09-28,Saskatchewan,Alberta,2,1,Final,conference
+2025-26,2025-10-03,Victoria,Thompson Rivers,3,1,Final,conference
+2025-26,2025-10-03,UBC,UBCO,4,0,Final,conference
+2025-26,2025-10-03,UNBC,Trinity Western,0,5,Final,conference
+2025-26,2025-10-04,Calgary,Saskatchewan,0,0,Final,conference
+2025-26,2025-10-04,Alberta,Manitoba,0,1,Final,conference
+2025-26,2025-10-04,Mount Royal,Regina,3,0,Final,conference
+2025-26,2025-10-04,Lethbridge,MacEwan,0,1,Final,conference
+2025-26,2025-10-04,Victoria,UBCO,1,2,Final,conference
+2025-26,2025-10-04,UBC,Thompson Rivers,2,0,Final,conference
+2025-26,2025-10-05,Lethbridge,MacEwan,1,2,Final,conference
+2025-26,2025-10-05,Calgary,Regina,2,0,Final,conference
+2025-26,2025-10-05,Alberta,Manitoba,1,1,Final,conference
+2025-26,2025-10-05,Mount Royal,Saskatchewan,0,2,Final,conference
+2025-26,2025-10-05,UNBC,Trinity Western,0,4,Final,conference
+2025-26,2025-10-10,UFV,Victoria,0,3,Final,conference
+2025-26,2025-10-10,Calgary,Mount Royal,1,0,Final,conference
+2025-26,2025-10-10,Trinity Western,UBC,0,1,Final,conference
+2025-26,2025-10-11,Alberta,MacEwan,3,3,Final,conference
+2025-26,2025-10-11,UBCO,UNBC,4,1,Final,conference
+2025-26,2025-10-11,Trinity Western,Victoria,2,2,Final,conference
+2025-26,2025-10-12,UBCO,UNBC,3,0,Final,conference
+2025-26,2025-10-12,UFV,UBC,0,1,Final,conference
+2025-26,2025-10-17,Regina,Saskatchewan,1,0,Final,conference
+2025-26,2025-10-17,UBC,Victoria,4,0,Final,conference
+2025-26,2025-10-17,Trinity Western,UFV,3,0,Final,conference
+2025-26,2025-10-18,Manitoba,Lethbridge,3,0,Final,conference
+2025-26,2025-10-18,MacEwan,Alberta,3,0,Final,conference
+2025-26,2025-10-18,Thompson Rivers,UBCO,1,2,Final,conference
+2025-26,2025-10-18,UBC,Victoria,3,0,Final,conference
+2025-26,2025-10-18,Saskatchewan,Regina,3,0,Final,conference
+2025-26,2025-10-18,Trinity Western,UFV,3,0,Final,conference
+2025-26,2025-10-19,Manitoba,Lethbridge,6,2,Final,conference
+2025-26,2025-10-19,Mount Royal,Calgary,1,0,Final,conference
+2025-26,2025-10-19,Thompson Rivers,UBCO,0,0,Final,conference

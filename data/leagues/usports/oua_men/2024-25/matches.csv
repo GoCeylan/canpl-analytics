@@ -1,0 +1,115 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-08-19,Saint Mary's,Algoma,3,1,Final,non-conference
+2024-25,2024-08-21,Queen's,McGill,0,3,Final,non-conference
+2024-25,2024-08-22,Toronto,Brock,0,4,Final,non-conference
+2024-25,2024-08-23,Acadia,Algoma,0,0,Final,non-conference
+2024-25,2024-08-23,Queen's,St. Lawrence,1,1,Final,non-conference
+2024-25,2024-08-23,Waterloo,Western,2,0,Final,non-conference
+2024-25,2024-08-29,Guelph,Waterloo,2,1,Final,conference
+2024-25,2024-08-30,Ontario Tech,Queen's,2,1,Final,conference
+2024-25,2024-08-30,Toronto,Trent,4,1,Final,conference
+2024-25,2024-08-30,Brock,Laurier,1,2,Final,conference
+2024-25,2024-08-30,York,McMaster,2,0,Final,conference
+2024-25,2024-08-31,Nipissing,Carleton,2,3,Final,conference
+2024-25,2024-08-31,Algoma,Western,1,1,Final,conference
+2024-25,2024-08-31,Toronto,RMC,8,0,Final,conference
+2024-25,2024-08-31,Toronto Metropolitan,Queen's,4,0,Final,conference
+2024-25,2024-08-31,Waterloo,Windsor,2,2,Final,conference
+2024-25,2024-09-01,Laurentian,Carleton,1,3,Final,conference
+2024-25,2024-09-01,Trent,RMC,4,0,Final,conference
+2024-25,2024-09-01,Algoma,Western,0,2,Final,conference
+2024-25,2024-09-01,York,Laurier,5,1,Final,conference
+2024-25,2024-09-01,Windsor,Guelph,0,3,Final,conference
+2024-25,2024-09-01,McMaster,Brock,2,0,Final,conference
+2024-25,2024-09-06,Carleton,Queen's,6,0,Final,conference
+2024-25,2024-09-06,York,Waterloo,2,2,Final,conference
+2024-25,2024-09-06,Brock,Western,1,2,Final,conference
+2024-25,2024-09-06,Ontario Tech,Nipissing,5,0,Final,conference
+2024-25,2024-09-06,Windsor,McMaster,2,4,Final,conference
+2024-25,2024-09-06,Guelph,Algoma,2,0,Final,conference
+2024-25,2024-09-06,Toronto,Toronto Metropolitan,3,2,Final,conference
+2024-25,2024-09-07,RMC,Laurentian,0,4,Final,conference
+2024-25,2024-09-08,Toronto Metropolitan,Toronto,2,1,Final,conference
+2024-25,2024-09-08,Queen's,Laurentian,0,0,Final,conference
+2024-25,2024-09-08,Western,Brock,1,0,Final,conference
+2024-25,2024-09-08,McMaster,Windsor,2,0,Final,conference
+2024-25,2024-09-08,Laurier,Algoma,0,0,Final,conference
+2024-25,2024-09-08,Carleton,RMC,4,0,Final,conference
+2024-25,2024-09-08,Waterloo,York,0,1,Final,conference
+2024-25,2024-09-13,Nipissing,Laurentian,2,2,Final,conference
+2024-25,2024-09-13,Trent,Toronto Metropolitan,0,2,Final,conference
+2024-25,2024-09-13,McMaster,Western,3,3,Final,conference
+2024-25,2024-09-13,Windsor,Algoma,0,2,Final,conference
+2024-25,2024-09-13,Laurier,Waterloo,1,0,Final,conference
+2024-25,2024-09-13,Guelph,York,0,3,Final,conference
+2024-25,2024-09-14,Queen's,Toronto,0,2,Final,conference
+2024-25,2024-09-14,Ontario Tech,Carleton,0,4,Final,conference
+2024-25,2024-09-15,Laurentian,Nipissing,0,1,Final,conference
+2024-25,2024-09-15,Trent,Carleton,0,4,Final,conference
+2024-25,2024-09-15,RMC,Toronto,0,8,Final,conference
+2024-25,2024-09-15,Brock,Algoma,0,0,Final,conference
+2024-25,2024-09-15,Waterloo,Laurier,0,3,Final,conference
+2024-25,2024-09-15,Western,McMaster,0,2,Final,conference
+2024-25,2024-09-15,Ontario Tech,Toronto Metropolitan,2,2,Final,conference
+2024-25,2024-09-16,York,Guelph,0,0,Final,conference
+2024-25,2024-09-20,RMC,Queen's,0,5,Final,conference
+2024-25,2024-09-20,Carleton,Toronto,1,1,Final,conference
+2024-25,2024-09-20,Laurier,McMaster,0,2,Final,conference
+2024-25,2024-09-20,Guelph,Brock,0,0,Final,conference
+2024-25,2024-09-20,Waterloo,Western,2,0,Final,conference
+2024-25,2024-09-21,Laurentian,Ontario Tech,2,1,Final,conference
+2024-25,2024-09-21,Nipissing,Trent,4,1,Final,conference
+2024-25,2024-09-21,Algoma,York,2,4,Final,conference
+2024-25,2024-09-22,Nipissing,Ontario Tech,2,1,Final,conference
+2024-25,2024-09-22,Laurentian,Trent,4,2,Final,conference
+2024-25,2024-09-22,Algoma,York,3,1,Final,conference
+2024-25,2024-09-22,Western,Windsor,5,0,Final,conference
+2024-25,2024-09-22,Brock,Guelph,4,2,Final,conference
+2024-25,2024-09-22,Queen's,RMC,1,0,Final,conference
+2024-25,2024-09-22,Carleton,Toronto Metropolitan,1,1,Final,conference
+2024-25,2024-09-27,York,Windsor,5,0,Final,conference
+2024-25,2024-09-27,Waterloo,Brock,1,2,Final,conference
+2024-25,2024-09-27,Trent,Ontario Tech,2,5,Final,conference
+2024-25,2024-09-27,Laurier,Guelph,0,1,Final,conference
+2024-25,2024-09-28,Nipissing,Queen's,1,1,Final,conference
+2024-25,2024-09-28,McMaster,Algoma,7,1,Final,conference
+2024-25,2024-09-28,Laurentian,RMC,4,2,Final,conference
+2024-25,2024-09-28,Toronto Metropolitan,Carleton,3,0,Final,conference
+2024-25,2024-09-29,Laurentian,Queen's,1,1,Final,conference
+2024-25,2024-09-29,Nipissing,RMC,4,0,Final,conference
+2024-25,2024-09-29,McMaster,Algoma,3,2,Final,conference
+2024-25,2024-09-29,Guelph,Laurier,0,3,Final,conference
+2024-25,2024-09-29,Ontario Tech,Trent,1,0,Final,conference
+2024-25,2024-09-29,Windsor,York,0,6,Final,conference
+2024-25,2024-09-29,Toronto,Carleton,2,1,Final,conference
+2024-25,2024-09-29,Brock,Waterloo,2,1,Final,conference
+2024-25,2024-10-04,Western,Laurier,1,0,Final,conference
+2024-25,2024-10-04,Windsor,Brock,1,6,Final,conference
+2024-25,2024-10-04,McMaster,Guelph,1,1,Final,conference
+2024-25,2024-10-05,RMC,Nipissing,0,3,Final,conference
+2024-25,2024-10-05,Algoma,Waterloo,1,2,Final,conference
+2024-25,2024-10-05,Queen's,Toronto Metropolitan,2,3,Final,conference
+2024-25,2024-10-05,Trent,Laurentian,6,3,Final,conference
+2024-25,2024-10-05,Ontario Tech,Toronto,2,1,Final,conference
+2024-25,2024-10-06,Queen's,Nipissing,0,1,Final,conference
+2024-25,2024-10-06,RMC,Toronto Metropolitan,1,2,Final,conference
+2024-25,2024-10-06,Laurier,Western,1,2,Final,conference
+2024-25,2024-10-06,Algoma,Waterloo,0,1,Final,conference
+2024-25,2024-10-06,Guelph,McMaster,4,2,Final,conference
+2024-25,2024-10-06,Trent,Toronto,0,4,Final,conference
+2024-25,2024-10-06,Brock,Windsor,1,0,Final,conference
+2024-25,2024-10-09,Toronto Metropolitan,Ontario Tech,2,2,Final,conference
+2024-25,2024-10-09,Laurier,Windsor,3,0,Final,conference
+2024-25,2024-10-11,Carleton,Trent,7,0,Final,conference
+2024-25,2024-10-11,Western,York,1,1,Final,conference
+2024-25,2024-10-12,Toronto Metropolitan,Laurentian,4,0,Final,conference
+2024-25,2024-10-12,Waterloo,McMaster,0,2,Final,conference
+2024-25,2024-10-12,Queen's,Trent,3,0,Final,conference
+2024-25,2024-10-12,Toronto,Nipissing,3,0,Final,conference
+2024-25,2024-10-12,Windsor,Laurier,0,1,Final,conference
+2024-25,2024-10-12,Carleton,Ontario Tech,1,0,Final,conference
+2024-25,2024-10-13,York,Brock,6,1,Final,conference
+2024-25,2024-10-13,Toronto Metropolitan,Nipissing,2,0,Final,conference
+2024-25,2024-10-13,RMC,Ontario Tech,0,4,Final,conference
+2024-25,2024-10-13,Western,Guelph,0,0,Final,conference
+2024-25,2024-10-13,Toronto,Laurentian,11,1,Final,conference

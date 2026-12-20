@@ -1,0 +1,33 @@
+season,group,position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+2022 Outdoor,U14 Boys,1,Calgary Foothills 08B,16,14,1,1,69,16,53,43
+2022 Outdoor,U14 Boys,2,Calgary SWU 08B,16,12,2,2,66,15,51,38
+2022 Outdoor,U14 Boys,3,Calgary Villains 08B,16,12,1,3,59,18,41,37
+2022 Outdoor,U14 Boys,4,Calgary Rangers 08B,16,6,2,8,21,47,-26,20
+2022 Outdoor,U14 Boys,5,St. Albert Impact 08B,16,4,4,8,22,33,-11,16
+2022 Outdoor,U14 Boys,6,EIYSA FC 08B,16,4,4,8,24,47,-23,16
+2022 Outdoor,U14 Boys,7,Edmonton Scottish 08B,16,4,3,9,25,43,-18,15
+2022 Outdoor,U14 Boys,8,Calgary West 08B,16,3,3,10,17,49,-32,12
+2022 Outdoor,U14 Boys,9,Sherwood Park Phoenix 08B,16,3,0,13,30,65,-35,9
+2022 Outdoor,U14 Girls,1,Calgary Foothills 08G,16,14,1,1,84,15,69,43
+2022 Outdoor,U14 Girls,2,Calgary Rangers 08G,16,11,3,2,45,12,33,36
+2022 Outdoor,U14 Girls,3,Calgary West 08G,16,11,2,3,65,20,45,35
+2022 Outdoor,U14 Girls,4,St. Albert Impact 08G,16,11,1,4,32,25,7,34
+2022 Outdoor,U14 Girls,5,Edmonton Scottish 08G,16,8,0,8,36,42,-6,24
+2022 Outdoor,U14 Girls,6,Calgary SWU 08G,16,7,1,8,38,32,6,22
+2022 Outdoor,U14 Girls,7,Sherwood Park Phoenix 08G,16,2,2,12,13,47,-34,8
+2022 Outdoor,U14 Girls,8,Calgary Villains 08G,16,2,1,13,9,66,-57,7
+2022 Outdoor,U14 Girls,9,EIYSA FC 08G,16,0,1,15,6,69,-63,1
+2022 Outdoor,U16 Boys,1,Calgary West 06B,18,16,0,2,56,17,39,48
+2022 Outdoor,U16 Boys,2,Calgary SWU 06B,18,12,3,3,65,21,44,39
+2022 Outdoor,U16 Boys,3,Calgary Foothills 06B,18,12,3,3,41,18,23,39
+2022 Outdoor,U16 Boys,4,Edmonton Scottish 06B,18,5,2,11,30,34,-4,17
+2022 Outdoor,U16 Boys,5,St. Albert Impact 06B,18,3,5,10,24,51,-27,14
+2022 Outdoor,U16 Boys,6,Sherwood Park Phoenix 06B,18,4,2,12,21,55,-34,14
+2022 Outdoor,U16 Boys,7,Calgary Rangers 06B,18,3,1,14,18,59,-41,10
+2022 Outdoor,U16 Girls,1,Calgary Foothills 06G,18,11,4,3,37,19,18,37
+2022 Outdoor,U16 Girls,2,Calgary West 06G,18,11,3,4,42,21,21,36
+2022 Outdoor,U16 Girls,3,Calgary SWU 06G,18,9,6,3,43,22,21,33
+2022 Outdoor,U16 Girls,4,St. Albert Impact 06G,18,10,1,7,35,22,13,31
+2022 Outdoor,U16 Girls,5,Edmonton Scottish 06G,18,8,4,6,44,23,21,28
+2022 Outdoor,U16 Girls,6,Sherwood Park Phoenix 06G,18,3,2,13,24,40,-16,11
+2022 Outdoor,U16 Girls,7,Calgary Rangers 06G,18,1,0,17,17,95,-78,3

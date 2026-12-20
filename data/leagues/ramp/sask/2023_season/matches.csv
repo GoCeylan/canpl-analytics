@@ -1,0 +1,409 @@
+season,division,date,time,home,away,home_goals,away_goals,status,venue
+2023 Season,PSL U17 Boys,2023-05-20,2:00 PM,FCR BlueStars,Forge FC U17B,1,1,FINISHED,Leibel Field
+2023 Season,PSL U17 Girls,2023-05-20,3:00 PM,QC United,Forge FC U17G,0,0,FINISHED,U of R Turf
+2023 Season,PSL U13 Boys,2023-05-20,6:15 PM,QC United,Battlefords United FC,,,Scheduled,Leibel Field South
+2023 Season,PSL U13 Girls,2023-05-20,6:15 PM,QC United,Hollandia United U13G,,,Scheduled,Leibel Field North
+2023 Season,PSL U17 Girls,2023-05-21,12:00 PM,Forge FC U17G,Saskatoon Alliance,2,0,FINISHED,Parkland Field
+2023 Season,PSL U15 Boys,2023-05-21,3:00 PM,QC United,Forge FC U15B,1,3,FINISHED,U of R Turf
+2023 Season,PSL U13 Girls,2023-05-21,4:30 PM,QC United,FCR BlueStars,,,Scheduled,Leibel Field North
+2023 Season,PSL U13 Boys,2023-05-27,12:00 PM,Aurora Borealis,QC United,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Boys,2023-05-27,12:00 PM,FCR BlueStars,ASTRA U13 BOYS,,,Scheduled,Mount Pleasant North 1
+2023 Season,PSL U13 Boys,2023-05-27,12:00 PM,Hollandia United U13B,U13B Lakewood FC,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Girls,2023-05-27,12:00 PM,FCR BlueStars,Aurora Rangers,,,Scheduled,Mount Pleasant North 2
+2023 Season,PSL U15 Boys,2023-05-27,12:00 PM,U15B Saskatoon Alliance Blue,QC United,14,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Boys,2023-05-27,12:00 PM,U15B Saskatoon Alliance White,FCR BlueStars,0,3,FINISHED,Cherry Insurance Field
+2023 Season,PSL U13 Boys,2023-05-27,2:00 PM,Forge FC U13B,Battlefords United FC,0,0,FINISHED,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-05-27,2:00 PM,U13G Lakewood FC,QC United,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U15 Girls,2023-05-27,2:00 PM,U15G Saskatoon Alliance Blue,QC United,3,2,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Girls,2023-05-27,2:00 PM,U15G Saskatoon Alliance White,FCR BlueStars,1,3,FINISHED,Cherry Insurance Field
+2023 Season,PSL U17 Boys,2023-05-27,4:00 PM,U17B Saskatoon Alliance White,FCR BlueStars,1,4,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Girls,2023-05-27,4:00 PM,Saskatoon Alliance,FCR BlueStars,3,0,FINISHED,Cherry Insurance Field
+2023 Season,PSL U13 Boys,2023-05-28,12:00 PM,Battlefords United FC,Hollandia United U13B,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-05-28,12:00 PM,U13G Lakewood FC,Hollandia United U13G,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U15 Boys,2023-05-28,12:00 PM,U15B Saskatoon Alliance White,Forge FC U15B,0,3,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Boys,2023-05-28,12:00 PM,Forge FC U17B,FCR BlueStars,1,0,FINISHED,Parkland Field
+2023 Season,PSL U13 Boys,2023-05-28,2:00 PM,QC United,ASTRA U13 BOYS,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-05-28,2:00 PM,QC United,Aurora Rangers,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U17 Boys,2023-05-28,2:00 PM,U17B Saskatoon Alliance White,U17B Saskatoon Alliance Blue,0,6,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Girls,2023-05-28,4:00 PM,Saskatoon Alliance,Forge FC U17G,1,2,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Boys,2023-05-31,5:00 PM,QC United,FCR BlueStars,0,5,FINISHED,U of R Turf
+2023 Season,PSL U13 Boys,2023-06-03,12:00 PM,Aurora Borealis,Battlefords United FC,,,Scheduled,Morris T. Chernesky F04 A
+2023 Season,PSL U13 Boys,2023-06-03,12:00 PM,FCR BlueStars,Hollandia United U13B,,,Scheduled,Leibel Field North
+2023 Season,PSL U13 Girls,2023-06-03,12:00 PM,Aurora Rangers,U13G Lakewood FC,,,Scheduled,Morris T. Chernesky F04 B
+2023 Season,PSL U13 Girls,2023-06-03,12:00 PM,FCR BlueStars,QC United,,,Scheduled,Leibel Field South
+2023 Season,PSL U15 Boys,2023-06-03,2:00 PM,FCR BlueStars,U15B Saskatoon Alliance Blue,2,4,FINISHED,Leibel Field
+2023 Season,PSL U15 Girls,2023-06-03,6:15 PM,QC United,ASTRA U15 Girls,0,2,FINISHED,U of R Turf
+2023 Season,PSL U13 Boys,2023-06-03,6:30 PM,Forge FC U13B,ASTRA U13 BOYS,,,Scheduled,Leibel Field South
+2023 Season,PSL U13 Boys,2023-06-03,6:30 PM,QC United,U13B Lakewood FC,,,Scheduled,Leibel Field North
+2023 Season,PSL U17 Girls,2023-06-03,8:00 PM,QC United,FCR BlueStars,4,0,FINISHED,U of R Turf
+2023 Season,PSL U13 Boys,2023-06-04,12:00 PM,ASTRA U13 BOYS,Hollandia United U13B,7,0,FINISHED,Morris T. Chernesky F04 A
+2023 Season,PSL U13 Boys,2023-06-04,12:00 PM,FCR BlueStars,Aurora Borealis,,,Scheduled,Mount Pleasant South 1
+2023 Season,PSL U13 Boys,2023-06-04,12:00 PM,Forge FC U13B,QC United,,,Scheduled,Logan Green SW 1
+2023 Season,PSL U13 Girls,2023-06-04,12:00 PM,QC United,U13G Lakewood FC,,,Scheduled,Mount Pleasant South 2
+2023 Season,PSL U15 Boys,2023-06-04,12:00 PM,Forge FC U15B,ASTRA U15 boys,1,4,FINISHED,Parkland Field
+2023 Season,PSL U13 Boys,2023-06-04,2:00 PM,Battlefords United FC,U13B Lakewood FC,,,Scheduled,Morris T. Chernesky F04 A
+2023 Season,PSL U13 Girls,2023-06-04,2:00 PM,Aurora Rangers,Hollandia United U13G,,,Scheduled,Morris T. Chernesky F04 B
+2023 Season,PSL U17 Boys,2023-06-04,2:00 PM,FCR BlueStars,Forge FC U17B,5,1,FINISHED,Mount Pleasant South
+2023 Season,PSL U17 Girls,2023-06-04,2:00 PM,Forge FC U17G,FCR BlueStars,4,1,FINISHED,Parkland Field
+2023 Season,PSL U17 Girls,2023-06-04,5:00 PM,Saskatoon Alliance,QC United,2,1,FINISHED,Cherry Insurance Field
+2023 Season,PSL U15 Girls,2023-06-06,6:00 PM,U15G Saskatoon Alliance Blue,ASTRA U15 Girls,2,1,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Boys,2023-06-06,8:00 PM,U15B Saskatoon Alliance Blue,ASTRA U15 boys,3,1,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U13 Boys,2023-06-10,12:00 PM,Aurora Borealis,Hollandia United U13B,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Boys,2023-06-10,12:00 PM,U13B Lakewood FC,ASTRA U13 BOYS,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U15 Boys,2023-06-10,12:00 PM,Forge FC U15B,FCR BlueStars,1,5,FINISHED,Parkland Field
+2023 Season,PSL U13 Boys,2023-06-10,2:00 PM,Battlefords United FC,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-06-10,2:00 PM,U13G Lakewood FC,FCR BlueStars,3,0,FINISHED,Forest Park F06 B
+2023 Season,PSL U13 Boys,2023-06-10,5:15 PM,QC United,Forge FC U13B,,,Scheduled,Leibel Field North
+2023 Season,PSL U13 Girls,2023-06-10,5:15 PM,QC United,Hollandia United U13G,,,Scheduled,Leibel Field South
+2023 Season,PSL U15 Girls,2023-06-10,5:30 PM,FCR BlueStars,U15G Saskatoon Alliance Blue,2,3,FINISHED,U of R Turf
+2023 Season,PSL U17 Boys,2023-06-10,7:30 PM,FCR BlueStars,U17B Saskatoon Alliance Blue,1,2,FINISHED,U of R Turf
+2023 Season,PSL U13 Boys,2023-06-11,10:00 AM,FCR BlueStars,Forge FC U13B,,,Scheduled,Leibel Field North
+2023 Season,PSL U13 Boys,2023-06-11,12:00 PM,Hollandia United U13B,Battlefords United FC,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Boys,2023-06-11,12:00 PM,U13B Lakewood FC,Aurora Borealis,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U15 Girls,2023-06-11,12:00 PM,ASTRA U15 Girls,U15G Saskatoon Alliance White,2,0,FINISHED,Umea 5
+2023 Season,PSL U13 Girls,2023-06-11,2:00 PM,Hollandia United U13G,FCR BlueStars,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Girls,2023-06-11,2:00 PM,U13G Lakewood FC,Aurora Rangers,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U15 Girls,2023-06-11,6:00 PM,QC United,FCR BlueStars,1,5,FINISHED,Mount Pleasant North
+2023 Season,PSL U17 Boys,2023-06-11,6:00 PM,U17B Saskatoon Alliance Blue,U17B Saskatoon Alliance White,7,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U13 Boys,2023-06-14,6:00 PM,ASTRA U13 BOYS,Aurora Borealis,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-06-14,6:00 PM,U13G Lakewood FC,Hollandia United U13G,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U17 Girls,2023-06-15,6:00 PM,FCR BlueStars,QC United,1,0,FINISHED,Mosaic Stadium
+2023 Season,PSL U13 Boys,2023-06-17,12:00 PM,ASTRA U13 BOYS,Forge FC U13B,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Boys,2023-06-17,12:00 PM,FCR BlueStars,QC United,,,Scheduled,Mount Pleasant North 1
+2023 Season,PSL U13 Boys,2023-06-17,12:00 PM,U13B Lakewood FC,Hollandia United U13B,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U15 Boys,2023-06-17,12:00 PM,ASTRA U15 boys,U15B Saskatoon Alliance White,5,1,FINISHED,Umea 5
+2023 Season,PSL U15 Boys,2023-06-17,12:00 PM,Forge FC U15B,QC United,2,4,FINISHED,Parkland Field
+2023 Season,PSL U17 Boys,2023-06-17,12:00 PM,U17B Saskatoon Alliance Blue,Forge FC U17B,3,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U13 Boys,2023-06-17,2:00 PM,Battlefords United FC,Aurora Borealis,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-06-17,2:00 PM,Hollandia United U13G,Aurora Rangers,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U15 Girls,2023-06-17,2:00 PM,ASTRA U15 Girls,QC United,1,2,FINISHED,Umea 5
+2023 Season,PSL U17 Girls,2023-06-17,2:00 PM,Saskatoon Alliance,Forge FC U17G,1,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U13 Girls,2023-06-17,5:30 PM,QC United,FCR BlueStars,,,Scheduled,Leibel Field North
+2023 Season,PSL U13 Boys,2023-06-18,10:00 AM,Aurora Borealis,U13B Lakewood FC,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Boys,2023-06-18,10:00 AM,Hollandia United U13B,Forge FC U13B,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Boys,2023-06-18,12:00 PM,ASTRA U13 BOYS,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-06-18,12:00 PM,Aurora Rangers,Hollandia United U13G,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Girls,2023-06-18,12:00 PM,FCR BlueStars,U13G Lakewood FC,,,Scheduled,Mount Pleasant North 2
+2023 Season,PSL U15 Boys,2023-06-18,1:00 PM,ASTRA U15 boys,QC United,10,0,FINISHED,Umea 5
+2023 Season,PSL U15 Girls,2023-06-20,6:00 PM,U15G Saskatoon Alliance Blue,ASTRA U15 Girls,1,0,FINISHED,Cherry Insurance Field
+2023 Season,PSL U15 Boys,2023-06-21,6:00 PM,ASTRA U15 boys,U15B Saskatoon Alliance Blue,1,3,FINISHED,Cherry Insurance Field
+2023 Season,PSL U17 Girls,2023-06-22,8:00 PM,QC United,Forge FC U17G,1,3,FINISHED,U of R Turf
+2023 Season,PSL U13 Boys,2023-06-23,5:00 PM,Hollandia United U13B,QC United,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Boys,2023-06-23,5:00 PM,U13B Lakewood FC,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Boys,2023-06-23,7:00 PM,Aurora Borealis,Forge FC U13B,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Girls,2023-06-23,7:00 PM,Aurora Rangers,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U11 Boys,2023-06-24,10:15 AM,Aurora Astrals,QC United (Steven),,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Boys,2023-06-24,10:15 AM,QC United (Rattan),Hollandia Blue,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-24,11:00 AM,Austin,VUSC Rovers,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-24,11:00 AM,Battlefords United FC U11B,Eastside Hoffenheim,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-24,11:45 AM,ASTRA Red,QC United,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Girls,2023-06-24,11:45 AM,Hollandia U11 Girls,ASTRA Blue,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U15 Boys,2023-06-24,12:00 PM,FCR BlueStars,U15B Saskatoon Alliance White,3,0,FINISHED,Mount Pleasant North
+2023 Season,PSL U11 Boys,2023-06-24,12:30 PM,Aurora Asteroids,QC United (Rattan),,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-24,12:30 PM,Battlefords United FC U11G,Prince Albert Celtics,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U13 Boys,2023-06-24,1:00 PM,U13B Lakewood FC,Battlefords United FC,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U11 Boys,2023-06-24,1:15 PM,Aurora Astrals,Martensville Whitecaps,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Boys,2023-06-24,1:15 PM,Hollandia Orange,QC United (Steven),,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-24,2:00 PM,Eastside Hoffenheim,ASTRA Soccer Academy,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Boys,2023-06-24,2:00 PM,Hollandia Blue,VUSC Rovers,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U15 Girls,2023-06-24,2:00 PM,FCR BlueStars,QC United,2,1,FINISHED,Mount Pleasant North
+2023 Season,PSL U11 Girls,2023-06-24,2:45 PM,ASTRA Red,Hollandia U11 Girls,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Girls,2023-06-24,2:45 PM,QC United,Battlefords United FC U11G,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U13 Boys,2023-06-24,3:00 PM,ASTRA U13 BOYS,QC United,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Boys,2023-06-24,3:00 PM,Forge FC U13B,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U11 Boys,2023-06-24,3:30 PM,Battlefords United FC U11B,Austin,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Girls,2023-06-24,3:30 PM,ASTRA Blue,Prince Albert Celtics,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U17 Girls,2023-06-24,4:00 PM,FCR BlueStars,Saskatoon Alliance,0,6,FINISHED,Mount Pleasant North
+2023 Season,PSL U13 Girls,2023-06-24,5:00 PM,Aurora Rangers,QC United,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Girls,2023-06-24,5:00 PM,U13G Lakewood FC,FCR BlueStars,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U11 Boys,2023-06-24,9:30 AM,Aurora Asteroids,Martensville Whitecaps,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-24,9:30 AM,Hollandia Orange,ASTRA Soccer Academy,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Boys,2023-06-25,10:30 AM,Battlefords United FC U11B,Hollandia Orange,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-25,10:30 AM,QC United,ASTRA Blue,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U13 Girls,2023-06-25,10:45 AM,Aurora Rangers,QC United,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U11 Girls,2023-06-25,11:15 AM,Battlefords United FC U11G,ASTRA Red,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-25,11:15 AM,Hollandia U11 Girls,Prince Albert Celtics,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-25,12:00 PM,Hollandia Blue,ASTRA Soccer Academy,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Boys,2023-06-25,12:00 PM,QC United (Steven),Eastside Hoffenheim,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U15 Boys,2023-06-25,12:00 PM,Forge FC U15B,U15B Saskatoon Alliance Blue,2,4,FINISHED,Parkland Field
+2023 Season,PSL U17 Girls,2023-06-25,12:00 PM,FCR BlueStars,Saskatoon Alliance,1,4,FINISHED,Leibel Field
+2023 Season,PSL U13 Boys,2023-06-25,12:30 PM,Battlefords United FC,ASTRA U13 BOYS,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U13 Boys,2023-06-25,12:30 PM,Forge FC U13B,U13B Lakewood FC,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U11 Boys,2023-06-25,12:45 PM,Austin,QC United (Rattan),,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-25,12:45 PM,Battlefords United FC U11G,ASTRA Blue,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-25,1:30 PM,Martensville Whitecaps,Eastside Hoffenheim,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-25,1:30 PM,VUSC Rovers,Hollandia Orange,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U15 Girls,2023-06-25,2:00 PM,ASTRA U15 Girls,FCR BlueStars,2,6,FINISHED,Umea 5
+2023 Season,PSL U17 Boys,2023-06-25,2:00 PM,Forge FC U17B,U17B Saskatoon Alliance White,1,2,FINISHED,Parkland Field
+2023 Season,PSL U11 Boys,2023-06-25,2:15 PM,ASTRA Soccer Academy,Aurora Astrals,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-25,2:15 PM,Austin,QC United (Steven),,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U13 Boys,2023-06-25,2:15 PM,FCR BlueStars,QC United,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-06-25,2:15 PM,Hollandia United U13G,U13G Lakewood FC,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U11 Boys,2023-06-25,3:00 PM,Aurora Asteroids,VUSC Rovers,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U11 Boys,2023-06-25,3:00 PM,Hollandia Blue,Martensville Whitecaps,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U17 Girls,2023-06-25,4:00 PM,Forge FC U17G,QC United,2,2,FINISHED,Parkland Field
+2023 Season,PSL U15 Boys,2023-06-25,5:45 PM,QC United,U15B Saskatoon Alliance White,1,2,FINISHED,U of R Turf
+2023 Season,PSL U15 Girls,2023-06-25,6:00 PM,U15G Saskatoon Alliance White,U15G Saskatoon Alliance Blue,0,3,FINISHED,Saskatoon Indoor Full Field
+2023 Season,PSL U11 Boys,2023-06-25,9:00 AM,Battlefords United FC U11B,Aurora Asteroids,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-25,9:00 AM,QC United,Hollandia U11 Girls,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U13 Boys,2023-06-25,9:00 AM,Hollandia United U13B,Aurora Borealis,,,Scheduled,Forest Park F06 A
+2023 Season,PSL U13 Girls,2023-06-25,9:00 AM,Hollandia United U13G,FCR BlueStars,,,Scheduled,Forest Park F06 B
+2023 Season,PSL U11 Boys,2023-06-25,9:45 AM,QC United (Rattan),Aurora Astrals,,,Scheduled,Arbor Creek F02 B
+2023 Season,PSL U11 Girls,2023-06-25,9:45 AM,ASTRA Red,Prince Albert Celtics,,,Scheduled,Arbor Creek F02 A
+2023 Season,PSL U15 Boys,2023-06-28,7:45 PM,FCR BlueStars,QC United,3,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-06-29,6:00 PM,U15B Saskatoon Alliance Blue,U15B Saskatoon Alliance White,4,1,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Girls,2023-06-29,6:00 PM,U15G Saskatoon Alliance Blue,U15G Saskatoon Alliance White,1,2,FINISHED,Cherry Insurance Field
+2023 Season,PSL U17 Boys,2023-06-29,8:00 PM,U17B Saskatoon Alliance Blue,U17B Saskatoon Alliance White,8,1,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Girls,2023-06-29,8:00 PM,QC United,FCR BlueStars,2,0,FINISHED,U of R Turf
+2023 Season,PSL U15 Boys,2023-07-03,8:00 PM,U15B Saskatoon Alliance White,ASTRA U15 boys,0,6,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Girls,2023-07-06,6:00 PM,FCR BlueStars,Forge FC U17G,3,5,FINISHED,Leibel Field
+2023 Season,U17 Boys,2023-07-07,6:00 PM,FCR Sheisty Boys,Humboldt U17 Hurricanes,2,2,FINISHED,Leibel Field
+2023 Season,U17 Boys,2023-07-07,7:30 PM,YUFC U17 Boys,SUSC Crewe,0,6,FINISHED,Leibel Field
+2023 Season,U15 Boys,2023-07-08,11:00 AM,Hollandia Joslin,FCR Marseille,1,2,FINISHED,Mosaic Stadium
+2023 Season,U17 Boys,2023-07-08,11:00 AM,SUSC Crewe,FCR Sheisty Boys,1,0,FINISHED,Mount Pleasant South
+2023 Season,U19 Girls,2023-07-08,11:00 AM,FCR Chaos,Celtics U19 Girls,0,2,FINISHED,Mount Pleasant North
+2023 Season,PSL U15 Boys,2023-07-08,12:00 PM,ASTRA U15 boys,FCR BlueStars,4,1,FINISHED,Umea 5
+2023 Season,PSL U15 Boys,2023-07-08,12:00 PM,U15B Saskatoon Alliance Blue,Forge FC U15B,7,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Boys,2023-07-08,12:00 PM,U15B Saskatoon Alliance White,QC United,1,0,FINISHED,Cherry Insurance Field
+2023 Season,PSL U17 Girls,2023-07-08,12:00 PM,Forge FC U17G,FCR BlueStars,3,0,FINISHED,Parkland Field
+2023 Season,U19 Boys,2023-07-08,12:30 PM,SUSC Swansea,Stoughton Soccer Club,1,1,FINISHED,Mosaic Stadium
+2023 Season,PSL U15 Girls,2023-07-08,2:00 PM,U15G Saskatoon Alliance White,ASTRA U15 Girls,1,1,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Boys,2023-07-08,2:00 PM,U17B Saskatoon Alliance White,Forge FC U17B,1,2,FINISHED,Cherry Insurance Field
+2023 Season,U15 Girls,2023-07-08,2:00 PM,FCR BlueStars U13G,YUFC U15 Girls,4,0,FINISHED,Mosaic Stadium
+2023 Season,U15 Boys,2023-07-08,3:30 PM,FCR Marseille,Celtics U15 Boys,1,0,FINISHED,Mount Pleasant North
+2023 Season,U17 Boys,2023-07-08,3:30 PM,YUFC U17 Boys,FCR Sheisty Boys,0,10,FINISHED,Mosaic Stadium
+2023 Season,PSL U17 Boys,2023-07-08,4:00 PM,U17B Saskatoon Alliance Blue,FCR BlueStars,2,1,FINISHED,Kinsmen Turf Field
+2023 Season,U17 Boys,2023-07-08,5:00 PM,SUSC Crewe,Humboldt U17 Hurricanes,2,2,FINISHED,Mosaic Stadium
+2023 Season,U19 Girls,2023-07-08,5:00 PM,Celtics U19 Girls,FCR Chaos,5,0,FINISHED,Mount Pleasant North
+2023 Season,U15 Girls,2023-07-08,6:30 PM,YUFC U15 Girls,Celtics U15 Girls,0,3,FINISHED,Leibel Field
+2023 Season,U19 Boys,2023-07-08,6:30 PM,Stoughton Soccer Club,SUSC Swansea,1,1,FINISHED,Mount Pleasant North
+2023 Season,U15 Boys,2023-07-08,8:00 PM,Celtics U15 Boys,Hollandia Joslin,1,1,FINISHED,Leibel Field
+2023 Season,U15 Girls,2023-07-08,9:30 AM,Celtics U15 Girls,FCR BlueStars U13G,1,1,FINISHED,Mount Pleasant North
+2023 Season,U17 Boys,2023-07-08,9:30 AM,Humboldt U17 Hurricanes,YUFC U17 Boys,7,3,FINISHED,Mount Pleasant South
+2023 Season,U15 Boys,2023-07-09,11:00 AM,2nd Place,3rd Place,3,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-09,12:00 PM,ASTRA U15 boys,Forge FC U15B,6,2,FINISHED,Umea 5
+2023 Season,PSL U15 Girls,2023-07-09,12:00 PM,U15G Saskatoon Alliance Blue,FCR BlueStars,0,4,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Girls,2023-07-09,12:00 PM,U15G Saskatoon Alliance White,QC United,1,1,FINISHED,Cherry Insurance Field
+2023 Season,U17 Boys,2023-07-09,1:00 PM,1st Place,2nd Place,2,1,FINISHED,Leibel Field
+2023 Season,PSL U17 Boys,2023-07-09,2:00 PM,U17B Saskatoon Alliance Blue,Forge FC U17B,1,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Boys,2023-07-09,2:00 PM,U17B Saskatoon Alliance White,FCR BlueStars,1,5,FINISHED,Cherry Insurance Field
+2023 Season,U15 Girls,2023-07-09,3:00 PM,1st Place,Winner of Game 16,3,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-09,4:00 PM,U15B Saskatoon Alliance Blue,FCR BlueStars,1,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Girls,2023-07-09,4:00 PM,Saskatoon Alliance,QC United,2,3,FINISHED,Cherry Insurance Field
+2023 Season,U15 Boys,2023-07-09,5:00 PM,1st Place,Winner of Game 17,5,0,FINISHED,Leibel Field
+2023 Season,U15 Girls,2023-07-09,9:00 AM,2nd Place,3rd Place,1,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-13,6:00 PM,U15B Saskatoon Alliance White,U15B Saskatoon Alliance Blue,0,6,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Boys,2023-07-15,12:00 PM,FCR BlueStars,ASTRA U15 boys,0,2,FINISHED,Mount Pleasant North
+2023 Season,PSL U15 Boys,2023-07-15,12:00 PM,Forge FC U15B,U15B Saskatoon Alliance White,4,2,FINISHED,Parkland Field
+2023 Season,PSL U17 Boys,2023-07-15,12:00 PM,FCR BlueStars,U17B Saskatoon Alliance White,5,0,FINISHED,Mount Pleasant South
+2023 Season,PSL U15 Boys,2023-07-15,12:15 PM,QC United,U15B Saskatoon Alliance Blue,0,4,FINISHED,U of R Turf
+2023 Season,PSL U15 Girls,2023-07-15,2:00 PM,FCR BlueStars,ASTRA U15 Girls,7,1,FINISHED,Mount Pleasant North
+2023 Season,PSL U15 Girls,2023-07-15,2:00 PM,QC United,U15G Saskatoon Alliance White,2,1,FINISHED,U of R Turf
+2023 Season,PSL U17 Boys,2023-07-15,2:00 PM,Forge FC U17B,U17B Saskatoon Alliance Blue,0,3,FINISHED,Parkland Field
+2023 Season,PSL U15 Boys,2023-07-16,12:00 PM,FCR BlueStars,Forge FC U15B,1,2,FINISHED,Mount Pleasant North
+2023 Season,PSL U17 Boys,2023-07-16,12:00 PM,FCR BlueStars,U17B Saskatoon Alliance Blue,1,3,FINISHED,Mount Pleasant South
+2023 Season,PSL U17 Boys,2023-07-16,12:00 PM,Forge FC U17B,U17B Saskatoon Alliance White,8,1,FINISHED,Parkland Field
+2023 Season,PSL U15 Boys,2023-07-16,12:15 PM,QC United,ASTRA U15 boys,1,9,FINISHED,U of R Turf
+2023 Season,PSL U15 Girls,2023-07-16,2:00 PM,FCR BlueStars,U15G Saskatoon Alliance White,5,0,FINISHED,Mount Pleasant North
+2023 Season,PSL U15 Girls,2023-07-16,2:00 PM,QC United,U15G Saskatoon Alliance Blue,0,0,FINISHED,U of R Turf
+2023 Season,PSL U17 Girls,2023-07-16,4:00 PM,QC United,Saskatoon Alliance,1,0,FINISHED,U of R Turf
+2023 Season,PSL U15 Boys,2023-07-22,10:00 AM,3rd Place,6th Place,6,1,FINISHED,Mount Pleasant North
+2023 Season,PSL U17 Boys,2023-07-22,10:00 AM,1st Place,4th Place,10,1,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-22,12:00 PM,4th Place,5th Place,1,3,FINISHED,Mount Pleasant North
+2023 Season,PSL U17 Boys,2023-07-22,12:00 PM,2nd Place,3rd Place,7,1,FINISHED,Leibel Field
+2023 Season,PSL U15 Girls,2023-07-22,2:00 PM,4th Place,5th Place,2,3,FINISHED,Mount Pleasant North
+2023 Season,PSL U17 Girls,2023-07-22,2:00 PM,1st Place,4th Place,3,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Girls,2023-07-22,4:00 PM,2nd Place,3rd Place,3,2,FINISHED,Mount Pleasant North
+2023 Season,PSL U17 Girls,2023-07-22,4:00 PM,2nd Place,3rd Place,1,3,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-23,10:00 AM,1st Place,Winner of Game 32,4,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-23,12:00 PM,2nd Place,Winner of Game 31,4,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Girls,2023-07-23,2:00 PM,1st Place,Winner of Game 21,3,0,FINISHED,Leibel Field
+2023 Season,PSL U15 Boys,2023-07-30,11:30 AM,Winner of Game 33,Winner of Game 34,1,2,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U17 Girls,2023-07-30,2:00 PM,Winner of Game 19,Winner of Game 20,,,Scheduled,Kinsmen Turf Field
+2023 Season,PSL U17 Boys,2023-07-30,4:30 PM,Winner of Game 19,Winner of Game 20,4,0,FINISHED,Kinsmen Turf Field
+2023 Season,PSL U15 Girls,2023-07-30,9:00 AM,Winner of Game 23,Winner of Game 22,5,2,FINISHED,Kinsmen Turf Field
+2023 Season,U15 Boys,2024-02-22,12:00 PM,Hollandia Hoff,ASTRA U15 BOYS RED,1,2,FINISHED,Trail Appliance
+2023 Season,U17 Boys,2024-02-22,12:30 PM,Astra U17 UPP,Aurora Stealth,4,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys,2024-02-22,1:05 PM,QC United,FCR Stuttgart,3,0,FINISHED,Trail Appliance
+2023 Season,U17 Boys,2024-02-22,1:35 PM,SUSC Crewe,FCR SB,3,2,FINISHED,Kavia Auto Body
+2023 Season,U17 Girls,2024-02-22,2:10 PM,Astra U17 Girls,Celtics U17 Girls,2,1,FINISHED,Trail Appliance
+2023 Season,U17 Boys,2024-02-22,2:40 PM,Forge U17B,FCR Wanderers,0,3,FINISHED,Kavia Auto Body
+2023 Season,U19 Boys,2024-02-22,3:45 PM,Saskatoon Alliance,Astra U19,0,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys,2024-02-22,4:20 PM,FCR Parma,Hollandia Hoff,1,4,FINISHED,Trail Appliance
+2023 Season,U15 Boys,2024-02-22,5:25 PM,FCR Stuttgart,ASTRA U15 BOYS RED,3,2,FINISHED,Trail Appliance
+2023 Season,U15 Girls,2024-02-22,6:05 PM,Storm,QC United,1,4,FINISHED,Kavia Auto Body
+2023 Season,U17 Girls,2024-02-22,6:30 PM,Celtics U17 Girls,FCR BlueStars,0,5,FINISHED,Trail Appliance
+2023 Season,U15 Girls,2024-02-22,7:10 PM,Hollandia U15 Girls,Prince Albert Celtic,3,3,FINISHED,Kavia Auto Body
+2023 Season,U17 Girls,2024-02-22,7:35 PM,QC United,Astra U17 Girls,5,0,FINISHED,Trail Appliance
+2023 Season,U19 Boys,2024-02-22,8:15 PM,FCR BlueStars,Prince Albert Celtic,3,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys,2024-02-22,8:40 PM,FCR Parma,QC United,1,5,FINISHED,Trail Appliance
+2023 Season,U17 Boys,2024-02-23,10:05 AM,FCR Wanderers,SUSC Crewe,5,0,FINISHED,Kavia Auto Body
+2023 Season,U19 Boys,2024-02-23,10:05 AM,Saskatoon Alliance,FCR BlueStars,1,2,FINISHED,Trail Appliance
+2023 Season,U17 Boys,2024-02-23,11:10 AM,FCR SB,Forge U17B,1,3,FINISHED,Trail Appliance
+2023 Season,U17 Girls,2024-02-23,11:10 AM,Astra U17 Girls,FCR BlueStars,1,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-23,11:15 AM,Astra U15B Blue Team,Hollandia Joslin,0,4,FINISHED,Sherwood Chevrolet
+2023 Season,U15 Boys,2024-02-23,12:15 PM,ASTRA U15 BOYS RED,FCR Parma,5,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-23,12:30 PM,Weyburn Devils,Meridian United,3,2,FINISHED,Sherwood Chevrolet
+2023 Season,U15 Girls,2024-02-23,1:20 PM,Aurora Eclipse,FCR Inter Miami,0,5,FINISHED,Kavia Auto Body
+2023 Season,U17 Boys,2024-02-23,1:20 PM,FCR Deportivo Wanka,Astra U17 UPP,1,2,FINISHED,Trail Appliance
+2023 Season,U15 Boys (6-a-side),2024-02-23,1:45 PM,Humboldt U15 Hurricanes,Yorkton United FC,1,6,FINISHED,Sherwood Chevrolet
+2023 Season,U19 Boys,2024-02-23,2:25 PM,Astra U19,FCR BlueStars,1,1,FINISHED,Trail Appliance
+2023 Season,U19 Boys,2024-02-23,2:25 PM,Prince Albert Celtic,Saskatoon Alliance,4,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys,2024-02-23,3:30 PM,Hollandia Hoff,FCR Stuttgart,3,1,FINISHED,Trail Appliance
+2023 Season,U15 Boys (6-a-side),2024-02-23,4:30 PM,QC United,Astra U15B Blue Team,3,3,FINISHED,Sherwood Chevrolet
+2023 Season,U15 Boys,2024-02-23,4:35 PM,ASTRA U15 BOYS RED,QC United,0,1,FINISHED,Kavia Auto Body
+2023 Season,U17 Girls,2024-02-23,4:35 PM,Celtics U17 Girls,QC United,1,2,FINISHED,Trail Appliance
+2023 Season,U13 Boys,2024-02-23,5:40 PM,Aurora Orion,QC United (Milton),,,Scheduled,Trail Appliance
+2023 Season,U15 Girls,2024-02-23,5:40 PM,FCR Inter Miami,Storm,1,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-23,6:15 PM,Yorkton United FC,Weyburn Devils,7,2,FINISHED,Sherwood Chevrolet
+2023 Season,U13 Boys,2024-02-23,6:45 PM,ASTRA Blue,QC United (Jarod),,,Scheduled,Trail Appliance
+2023 Season,U15 Girls,2024-02-23,6:45 PM,Hollandia U15 Girls,FCR Dash,2,7,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-23,7:30 PM,Hollandia Joslin,Humboldt U15 Hurricanes,4,1,FINISHED,Sherwood Chevrolet
+2023 Season,U15 Boys,2024-02-23,7:50 PM,FCR Stuttgart,FCR Parma,5,1,FINISHED,Trail Appliance
+2023 Season,U15 Girls,2024-02-23,7:50 PM,QC United,Prince Albert Celtic,4,1,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-23,8:45 PM,Meridian United,QC United,2,1,FINISHED,Sherwood Chevrolet
+2023 Season,U15 Boys,2024-02-23,8:55 PM,QC United,Hollandia Hoff,1,4,FINISHED,Kavia Auto Body
+2023 Season,U15 Girls,2024-02-23,9:00 AM,FCR Dash,Aurora Eclipse,5,0,FINISHED,Trail Appliance
+2023 Season,U17 Boys,2024-02-23,9:00 AM,Aurora Stealth,FCR Deportivo Wanka,1,5,FINISHED,Kavia Auto Body
+2023 Season,U17 Girls,2024-02-24,10:10 AM,FCR BlueStars,QC United,0,1,FINISHED,Trail Appliance
+2023 Season,U15 Boys (6-a-side),2024-02-24,10:25 AM,2nd Place,3rd Place,5,2,FINISHED,Sherwood Chevrolet
+2023 Season,U13 Boys,2024-02-24,11:15 AM,Aurora Orion,QC United (Jarod),,,Scheduled,Trail Appliance
+2023 Season,U17 Boys,2024-02-24,11:15 AM,6th Place,7th Place,1,2,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-24,11:30 AM,1st Place,4th Place,4,0,FINISHED,Sherwood Chevrolet
+2023 Season,U13 Boys,2024-02-24,12:20 PM,QC United (Milton),Aurora Titans,,,Scheduled,Trail Appliance
+2023 Season,U15 Girls,2024-02-24,12:20 PM,5th Place,6th Place,1,6,FINISHED,Kavia Auto Body
+2023 Season,U9 Boys,2024-02-24,12:40 PM,ASTRA Red,Aurora Orbits,,,Scheduled,Sherwood Chevrolet A
+2023 Season,U9 Boys,2024-02-24,12:40 PM,Aurora Helix,Aurora Thunder,,,Scheduled,Sherwood Chevrolet B
+2023 Season,U9 Boys,2024-02-24,1:20 PM,Aurora Hurricanes,ASTRA Blue,,,Scheduled,Sherwood Chevrolet A
+2023 Season,U9 Boys,2024-02-24,1:20 PM,Aurora Phoenix,Aurora Rovers,,,Scheduled,Sherwood Chevrolet B
+2023 Season,U13 Boys,2024-02-24,1:25 PM,QC United (Jarod),ASTRA Red,,,Scheduled,Trail Appliance
+2023 Season,U15 Girls,2024-02-24,1:25 PM,1st Place,4th Place,2,0,FINISHED,Kavia Auto Body
+2023 Season,U11 Boys,2024-02-24,2:00 PM,QC United Green,ASTRA U11 Boys,,,Scheduled,Sherwood Chevrolet
+2023 Season,U13 Boys,2024-02-24,2:30 PM,QC United (Milton),ASTRA Blue,,,Scheduled,Trail Appliance
+2023 Season,U15 Girls,2024-02-24,2:30 PM,2nd Place,3rd Place,2,3,FINISHED,Kavia Auto Body
+2023 Season,U11 Boys,2024-02-24,2:50 PM,Aurora Astrals,QC United Black,,,Scheduled,Sherwood Chevrolet
+2023 Season,U13 Girls,2024-02-24,3:35 PM,ASTRA U13 Girls - Blue,ASTRA U13 Girls - Red,,,Scheduled,Trail Appliance
+2023 Season,U17 Boys,2024-02-24,3:35 PM,5th Place,6th Place,5,2,FINISHED,Kavia Auto Body
+2023 Season,U11 Girls,2024-02-24,3:40 PM,ASTRA U11 Girls,Prince Albert Celtic Green,,,Scheduled,Sherwood Chevrolet
+2023 Season,U15 Boys (6-a-side),2024-02-24,4:30 PM,5th Place,6th Place,0,4,FINISHED,Sherwood Chevrolet
+2023 Season,U15 Girls,2024-02-24,4:40 PM,7th Place,5th Place,0,5,FINISHED,Kavia Auto Body
+2023 Season,U17 Boys (6-a-side),2024-02-24,4:40 PM,Battleford United U17 Boys,Aurora Stealth,,,Scheduled,Trail Appliance East
+2023 Season,U17 Boys (6-a-side),2024-02-24,4:40 PM,Humboldt Hurricanes,Battleford United U19 Boys,,,Scheduled,Trail Appliance West
+2023 Season,U11 Girls,2024-02-24,5:20 PM,QC United (Ash),ASTRA U11 Girls - Blue,,,Scheduled,Sherwood Chevrolet
+2023 Season,U13 Girls,2024-02-24,5:45 PM,QC United,ASTRA U13 Girls - Blue,,,Scheduled,Trail Appliance
+2023 Season,U15 Boys,2024-02-24,5:45 PM,2nd Place,3rd Place,2,2,FINISHED,Kavia Auto Body
+2023 Season,U11 Boys,2024-02-24,6:10 PM,QC United Green,ASTRA U11 Boys - White,,,Scheduled,Sherwood Chevrolet
+2023 Season,U13 Boys,2024-02-24,6:50 PM,Aurora Titans,ASTRA Red,,,Scheduled,Trail Appliance
+2023 Season,U17 Boys,2024-02-24,6:50 PM,1st Place,4th Place,1,2,FINISHED,Kavia Auto Body
+2023 Season,U13 Girls,2024-02-24,7:55 PM,ASTRA U13 Girls - Red,QC United,,,Scheduled,Trail Appliance
+2023 Season,U17 Boys,2024-02-24,7:55 PM,2nd Place,3rd Place,0,2,FINISHED,Kavia Auto Body
+2023 Season,U11 Boys,2024-02-24,8:00 AM,Aurora Astrals,ASTRA U11 Boys,,,Scheduled,Trail Appliance East
+2023 Season,U11 Boys,2024-02-24,8:00 AM,QC United Black,ASTRA U11 Boys - White,,,Scheduled,Trail Appliance West
+2023 Season,U15 Girls,2024-02-24,8:00 AM,6th Place,7th Place,3,0,FINISHED,Kavia Auto Body
+2023 Season,U9 Boys,2024-02-24,8:00 AM,Aurora Orbits,Aurora Helix,,,Scheduled,Sherwood Chevrolet A
+2023 Season,U9 Boys,2024-02-24,8:00 AM,Aurora Thunder,ASTRA Red,,,Scheduled,Sherwood Chevrolet B
+2023 Season,U9 Boys,2024-02-24,8:40 AM,Aurora Phoenix,ASTRA Blue,,,Scheduled,Sherwood Chevrolet A
+2023 Season,U9 Boys,2024-02-24,8:40 AM,Aurora Rovers,Aurora Hurricanes,,,Scheduled,Sherwood Chevrolet B
+2023 Season,U15 Boys (6-a-side),2024-02-24,8:40 PM,7th Place,5th Place,2,3,FINISHED,Sherwood Chevrolet
+2023 Season,U17 Boys,2024-02-24,9:00 PM,7th Place,5th Place,1,1,FINISHED,Kavia Auto Body
+2023 Season,U19 Boys (6-a-side),2024-02-24,9:00 PM,Aurora Stealth,Humboldt Hurricanes,,,Scheduled,Trail Appliance West
+2023 Season,U19 Boys (6-a-side),2024-02-24,9:00 PM,Battleford United U19 Boys,Battleford United U17 Boys,,,Scheduled,Trail Appliance East
+2023 Season,U11 Girls,2024-02-24,9:05 AM,QC United (Ash),Prince Albert Celtic Green,,,Scheduled,Trail Appliance East
+2023 Season,U11 Girls,2024-02-24,9:05 AM,QC United (Josh),ASTRA U11 Girls - Blue,,,Scheduled,Trail Appliance West
+2023 Season,U19 Boys,2024-02-24,9:05 AM,Astra U19,Prince Albert Celtic,3,2,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-24,9:20 AM,6th Place,7th Place,5,1,FINISHED,Sherwood Chevrolet
+2023 Season,U11 Boys,2024-02-25,10:10 AM,QC United Black,ASTRA U11 Boys,,,Scheduled,Sherwood Chevrolet
+2023 Season,U13 Girls,2024-02-25,10:10 AM,ASTRA U13 Girls - Blue,QC United,,,Scheduled,Trail Appliance
+2023 Season,U15 Girls,2024-02-25,10:30 AM,Winner of Game 68,Winner of Game 71,2,5,FINISHED,Kavia Auto Body
+2023 Season,U11 Girls,2024-02-25,11:00 AM,ASTRA U11 Girls,QC United (Ash),,,Scheduled,Sherwood Chevrolet
+2023 Season,U13 Boys,2024-02-25,11:15 AM,Aurora Orion,ASTRA Red,,,Scheduled,Trail Appliance
+2023 Season,U15 Boys,2024-02-25,11:45 AM,1st Place,Winner of Game 82,2,1,FINISHED,Kavia Auto Body
+2023 Season,U13 Girls,2024-02-25,12:20 PM,QC United,ASTRA U13 Girls - Red,,,Scheduled,Trail Appliance
+2023 Season,U17 Boys,2024-02-25,1:00 PM,Winner of Game 84,Winner of Game 86,3,1,FINISHED,Kavia Auto Body
+2023 Season,U11 Boys,2024-02-25,1:25 PM,Aurora Astrals,ASTRA U11 Boys - White,,,Scheduled,Trail Appliance West
+2023 Season,U11 Girls,2024-02-25,1:25 PM,QC United (Josh),Prince Albert Celtic Green,,,Scheduled,Trail Appliance East
+2023 Season,U17 Girls,2024-02-25,2:15 PM,1st Place,Winner of Game 99,3,2,FINISHED,Kavia Auto Body
+2023 Season,U15 Boys (6-a-side),2024-02-25,2:30 PM,Winner of Game 62,Winner of Game 59,9,0,FINISHED,Trail Appliance East
+2023 Season,U19 Boys (6-a-side),2024-02-25,2:30 PM,Battleford United U19 Boys,Aurora Stealth,0,1,FINISHED,Trail Appliance West
+2023 Season,U19 Boys,2024-02-25,3:30 PM,1st Place,Winner of Game 92,3,3,FINISHED,Kavia Auto Body
+2023 Season,U11 Girls,2024-02-25,3:35 PM,Prince Albert Celtic Green,ASTRA U11 Girls - Blue,,,Scheduled,Trail Appliance East
+2023 Season,U17 Boys (6-a-side),2024-02-25,3:35 PM,Battleford United U17 Boys,Humboldt Hurricanes,1,1,FINISHED,Trail Appliance West
+2023 Season,U11 Girls,2024-02-25,4:20 PM,QC United (Josh),ASTRA U11 Girls,,,Scheduled,Trail Appliance East
+2023 Season,U17 Boys (6-a-side),2024-02-25,8:00 AM,Humboldt Hurricanes,Battleford United U17 Boys,3,0,FINISHED,Trail Appliance East
+2023 Season,U19 Boys (6-a-side),2024-02-25,8:00 AM,Aurora Stealth,Battleford United U19 Boys,4,2,FINISHED,Trail Appliance West
+2023 Season,U19 Boys,2024-02-25,8:00 AM,2nd Place,3rd Place,2,3,FINISHED,Kavia Auto Body
+2023 Season,U9 Boys,2024-02-25,8:00 AM,Aurora Orbits,ASTRA Blue,,,Scheduled,Sherwood Chevrolet B
+2023 Season,U9 Boys,2024-02-25,8:00 AM,Aurora Rovers,Aurora Thunder,,,Scheduled,Sherwood Chevrolet A
+2023 Season,U9 Boys,2024-02-25,8:40 AM,Aurora Helix,Aurora Phoenix,,,Scheduled,Sherwood Chevrolet A
+2023 Season,U9 Boys,2024-02-25,8:40 AM,Aurora Hurricanes,ASTRA Red,,,Scheduled,Sherwood Chevrolet B
+2023 Season,U13 Boys,2024-02-25,9:05 AM,Aurora Titans,ASTRA Blue,,,Scheduled,Trail Appliance
+2023 Season,U17 Girls,2024-02-25,9:15 AM,2nd Place,3rd Place,4,2,FINISHED,Kavia Auto Body
+2023 Season,U11 Boys,2024-02-25,9:20 AM,QC United Green,Aurora Astrals,,,Scheduled,Sherwood Chevrolet
+2023 Season,U14 Boys,2024-03-01,12:00 PM,Swift Current United,Excelsior F.C.,3,5,FINISHED,Avana Centre - North Court
+2023 Season,U16 Boys,2024-03-01,12:00 PM,Yorkton United FC,Swift Current United,5,5,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Girls,2024-03-01,1:05 PM,FCR Barcelona,QC United,3,3,FINISHED,Avana Centre - Center Court
+2023 Season,U16 Boys,2024-03-01,1:05 PM,TDsoccer Futsal Academy,Excelsior F.C.,2,5,FINISHED,Avana Centre - North Court
+2023 Season,U14 Girls,2024-03-01,2:10 PM,Swift Current United,TDsoccer Futsal Academy,3,2,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-01,3:15 PM,QC United (Jarod),Yorkton United FC,5,7,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-01,4:20 PM,Excelsior F.C.,QC United (2010s),2,2,FINISHED,Avana Centre - North Court
+2023 Season,U16 Boys,2024-03-01,4:20 PM,Swift Current United,QC United,2,7,FINISHED,Avana Centre - Center Court
+2023 Season,U16 Boys,2024-03-01,5:25 PM,Yorkton United FC,TDsoccer Futsal Academy,7,2,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Girls,2024-03-01,6:30 PM,Swift Current United,FCR Barcelona,3,4,FINISHED,Avana Centre - North Court
+2023 Season,U14 Girls,2024-03-01,6:30 PM,TDsoccer Futsal Academy,QC United,9,8,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-01,7:35 PM,Yorkton United FC,TDsoccer Futsal Academy,6,1,FINISHED,Avana Centre - Center Court
+2023 Season,U18 Girls,2024-03-01,7:35 PM,Yorkton United FC,QC United,3,2,FINISHED,Avana Centre - North Court
+2023 Season,U14 Boys,2024-03-01,8:40 PM,QC United (2010s),Swift Current United,8,3,FINISHED,Avana Centre - North Court
+2023 Season,U16 Boys,2024-03-01,8:40 PM,QC United,Excelsior F.C.,9,4,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-02,10:05 AM,TDsoccer Futsal Academy,QC United (Jarod),4,9,FINISHED,Avana Centre - Center Court
+2023 Season,U16 Girls,2024-03-02,10:05 AM,Yorkton United FC,QC United,2,2,FINISHED,Avana Centre - North Court
+2023 Season,U10 Boys,2024-03-02,10:30 AM,Saeta Futsal Saskatoon,Yorkton United FC,,,Scheduled,Avana Centre - East Court
+2023 Season,U12 Boys,2024-03-02,11:10 AM,U12 excelsior boys,YUFC Rangers,,,Scheduled,Avana Centre - East Court
+2023 Season,U14 Girls,2024-03-02,11:10 AM,FCR Barcelona,TDsoccer Futsal Academy,2,3,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Girls,2024-03-02,11:10 AM,QC United,Swift Current United,3,3,FINISHED,Avana Centre - North Court
+2023 Season,U12 Girls,2024-03-02,11:55 AM,Yorkton United FC,Saeta U11 Girls,,,Scheduled,Avana Centre - East Court
+2023 Season,Adult Female,2024-03-02,12:15 PM,Impact FC,Saskatoon GW1,2,6,FINISHED,Avana Centre - North Court
+2023 Season,Adult Male,2024-03-02,12:15 PM,FC Regina,Falcons,8,3,FINISHED,Avana Centre - Center Court
+2023 Season,U10 Boys,2024-03-02,12:40 PM,U10 excelsior boys,YUFC Rangers,,,Scheduled,Avana Centre - East Court
+2023 Season,U12 Boys,2024-03-02,1:20 PM,YUFC Rangers,FCR Galexforce,,,Scheduled,Avana Centre - East Court
+2023 Season,U16 Boys,2024-03-02,1:20 PM,QC United,Yorkton United FC,6,2,FINISHED,Avana Centre - North Court
+2023 Season,U16 Boys,2024-03-02,1:20 PM,Swift Current United,TDsoccer Futsal Academy,5,4,FINISHED,Avana Centre - Center Court
+2023 Season,U12 Girls,2024-03-02,2:05 PM,Saeta U11 Girls,QC United,,,Scheduled,Avana Centre - East Court
+2023 Season,U14 Boys,2024-03-02,2:25 PM,2nd in Pool A,3rd in Pool B,5,0,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-02,2:25 PM,2nd in Pool B,3rd in Pool A,4,6,FINISHED,Avana Centre - North Court
+2023 Season,U10 Boys,2024-03-02,2:50 PM,Saeta Futsal Saskatoon,U10 excelsior boys,,,Scheduled,Avana Centre - East Court
+2023 Season,U16 Girls,2024-03-02,3:30 PM,QC United,TDsoccer Futsal Academy,7,2,FINISHED,Avana Centre - Center Court
+2023 Season,U18 Girls,2024-03-02,3:30 PM,TDsoccer Futsal Academy,Yorkton United FC,3,4,FINISHED,Avana Centre - North Court
+2023 Season,U12 Boys,2024-03-02,3:40 PM,U12 excelsior boys,Yorkton United FC,,,Scheduled,Avana Centre - East Court
+2023 Season,U12 Girls,2024-03-02,4:25 PM,Yorkton United FC,QC United,,,Scheduled,Avana Centre - East Court
+2023 Season,Adult Female,2024-03-02,4:35 PM,Saskatoon GW1,FC Regina Women,7,2,FINISHED,Avana Centre - North Court
+2023 Season,Adult Male,2024-03-02,4:35 PM,Falcons,Olimpia SK FC,3,8,FINISHED,Avana Centre - Center Court
+2023 Season,U10 Boys,2024-03-02,5:10 PM,Yorkton United FC,YUFC Rangers,,,Scheduled,Avana Centre - East Court
+2023 Season,U14 Girls,2024-03-02,5:40 PM,2nd Place,3rd Place,1,5,FINISHED,Avana Centre - North Court
+2023 Season,U16 Boys,2024-03-02,5:40 PM,Excelsior F.C.,Swift Current United,5,6,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-02,6:45 PM,1st in Pool A,Winner of Game 35,8,3,FINISHED,Avana Centre - Center Court
+2023 Season,U14 Boys,2024-03-02,6:45 PM,1st in Pool B,Winner of Game 34,3,2,FINISHED,Avana Centre - North Court
+2023 Season,U16 Girls,2024-03-02,7:50 PM,TDsoccer Futsal Academy,Yorkton United FC,5,2,FINISHED,Avana Centre - Center Court
+2023 Season,U18 Girls,2024-03-02,7:50 PM,QC United,TDsoccer Futsal Academy,2,4,FINISHED,Avana Centre - North Court
+2023 Season,Adult Female,2024-03-02,8:55 PM,FC Regina Women,Impact FC,4,8,FINISHED,Avana Centre - North Court
+2023 Season,Adult Male,2024-03-02,8:55 PM,Olimpia SK FC,FC Regina,6,2,FINISHED,Avana Centre - Center Court
+2023 Season,U12 Boys,2024-03-02,9:00 AM,FCR Galexforce,Yorkton United FC,,,Scheduled,Avana Centre - East Court
+2023 Season,U16 Boys,2024-03-02,9:00 AM,Excelsior F.C.,Yorkton United FC,2,7,FINISHED,Avana Centre - Center Court
+2023 Season,U16 Boys,2024-03-02,9:00 AM,TDsoccer Futsal Academy,QC United,3,7,FINISHED,Avana Centre - North Court
+2023 Season,U12 Girls,2024-03-02,9:45 AM,QC United,Yorkton United FC,,,Scheduled,Avana Centre - East Court
+2023 Season,Adult Female,2024-03-03,10:05 AM,2nd Place,3rd Place,9,1,FINISHED,Avana Centre - Center Court
+2023 Season,U18 Girls,2024-03-03,10:05 AM,2nd Place,3rd Place,7,8,FINISHED,Avana Centre - North Court
+2023 Season,U10 Boys,2024-03-03,10:30 AM,Yorkton United FC,U10 excelsior boys,,,Scheduled,Avana Centre - East Court
+2023 Season,Adult Male,2024-03-03,11:10 AM,2nd Place,3rd Place,5,3,FINISHED,Avana Centre - Center Court
+2023 Season,U10 Boys,2024-03-03,11:10 AM,YUFC Rangers,Saeta Futsal Saskatoon,,,Scheduled,Avana Centre - East Court
+2023 Season,U12 Girls,2024-03-03,11:10 AM,QC United,Saeta U11 Girls,,,Scheduled,Avana Centre - North Court
+2023 Season,U14 Boys,2024-03-03,12:15 PM,Winner of Game 48,Winner of Game 49,3,3,FINISHED,Avana Centre - North Court
+2023 Season,U14 Girls,2024-03-03,12:15 PM,1st Place,Winner of Game 45,3,4,FINISHED,Avana Centre - Center Court
+2023 Season,U16 Boys,2024-03-03,1:20 PM,1st Place,Winner of Game 54,4,4,FINISHED,Avana Centre - North Court
+2023 Season,U16 Girls,2024-03-03,1:20 PM,1st Place,Winner of Game 55,2,1,FINISHED,Avana Centre - Center Court
+2023 Season,Adult Female,2024-03-03,2:25 PM,1st Place,Winner of Game 58,8,5,FINISHED,Avana Centre - Center Court
+2023 Season,U18 Girls,2024-03-03,2:25 PM,1st Place,Winner of Game 59,8,2,FINISHED,Avana Centre - North Court
+2023 Season,Adult Male,2024-03-03,3:30 PM,1st Place,Winner of Game 61,3,1,FINISHED,Avana Centre - Center Court
+2023 Season,U12 Boys,2024-03-03,9:00 AM,FCR Galexforce,U12 excelsior boys,,,Scheduled,Avana Centre - East Court
+2023 Season,U16 Boys,2024-03-03,9:00 AM,2nd Place,3rd Place,6,7,FINISHED,Avana Centre - Center Court
+2023 Season,U16 Girls,2024-03-03,9:00 AM,2nd Place,3rd Place,7,0,FINISHED,Avana Centre - North Court
+2023 Season,U12 Girls,2024-03-03,9:45 AM,Saeta U11 Girls,Yorkton United FC,,,Scheduled,Avana Centre - East Court

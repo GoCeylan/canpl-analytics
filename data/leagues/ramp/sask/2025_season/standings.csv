@@ -1,0 +1,76 @@
+season,group,position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+2025 Season,Masters Men,1,YXE FC,2,2,0,0,7,2,5,6
+2025 Season,Masters Men,2,FC Regina,2,0,0,2,2,7,-5,0
+2025 Season,Open - Men,1,LAFC,2,2,0,0,14,2,12,6
+2025 Season,Open - Men,2,ASTRA Soccer Academy,2,1,0,1,6,3,3,3
+2025 Season,Open - Men,3,SSC Thunder,2,0,0,2,2,17,-15,0
+2025 Season,PSL U13 Boys,1,FCR Bluestars U13B,11,10,0,1,75,11,64,30
+2025 Season,PSL U13 Boys,2,Forge FC U13B,11,6,1,4,36,39,-3,19
+2025 Season,PSL U13 Boys,3,QC United U13B,11,5,0,6,35,39,-4,15
+2025 Season,PSL U13 Boys,4,ASTRA U13B,11,0,1,10,19,76,-57,1
+2025 Season,PSL U13 Girls,1,QC United U13G,10,6,3,1,26,15,11,21
+2025 Season,PSL U13 Girls,2,Aurora Rangers U13G,10,5,1,4,23,22,1,16
+2025 Season,PSL U13 Girls,3,FCR Bluestars U13G,10,3,4,3,22,24,-2,13
+2025 Season,PSL U13 Girls,4,Forge FC U13G,10,3,2,5,20,24,-4,11
+2025 Season,PSL U13 Girls,5,ASTRA U13G,10,1,4,5,14,20,-6,7
+2025 Season,PSL U15 Boys,1,Saskatoon Alliance Black U15B,13,11,2,0,39,10,29,35
+2025 Season,PSL U15 Boys,2,QC United U15B,13,8,0,5,46,28,18,24
+2025 Season,PSL U15 Boys,3,Saskatoon Alliance Blue U15B,13,7,2,4,35,16,19,23
+2025 Season,PSL U15 Boys,4,Forge FC U15B,13,5,3,5,34,35,-1,18
+2025 Season,PSL U15 Boys,5,ASTRA U15B,12,3,2,7,25,30,-5,11
+2025 Season,PSL U15 Boys,6,PA Celtics U15B,12,2,2,8,14,37,-23,8
+2025 Season,PSL U15 Boys,7,FCR Bluestars U15B,12,2,1,9,15,52,-37,7
+2025 Season,PSL U15 Girls,1,Saskatoon Alliance Blue U15G,12,10,2,0,38,7,31,32
+2025 Season,PSL U15 Girls,2,FCR Bluestars U15G,12,8,2,2,39,12,27,26
+2025 Season,PSL U15 Girls,3,Saskatoon Alliance Black U15G,11,4,4,3,11,9,2,16
+2025 Season,PSL U15 Girls,4,ASTRA U15G,11,2,2,7,9,26,-17,8
+2025 Season,PSL U15 Girls,5,PA Celtics U15G,10,1,2,7,8,26,-18,5
+2025 Season,PSL U15 Girls,6,Forza Soccer Academy U15G,10,1,2,7,7,32,-25,5
+2025 Season,PSL U17 Boys,1,Saskatoon Alliance Black U17B,11,11,0,0,39,5,34,33
+2025 Season,PSL U17 Boys,2,FCR Bluestars U17B,11,8,1,2,33,14,19,25
+2025 Season,PSL U17 Boys,3,QC United U17B,11,4,3,4,15,19,-4,15
+2025 Season,PSL U17 Boys,4,Saskatoon Alliance Blue U17B,11,3,2,6,15,19,-4,11
+2025 Season,PSL U17 Boys,5,Forge FC U17B,10,1,3,6,18,33,-15,6
+2025 Season,PSL U17 Boys,6,ASTRA U17B,10,0,1,9,7,37,-30,1
+2025 Season,PSL U17 Girls,1,Saskatoon Alliance U17G,7,4,2,1,25,10,15,14
+2025 Season,PSL U17 Girls,2,FCR Bluestars U17G,7,4,2,1,26,13,13,14
+2025 Season,PSL U17 Girls,3,QC United U17G,6,0,0,6,4,32,-28,0
+2025 Season,U15 Boys,1,Humboldt Hurricanes U15B,8,5,1,2,24,12,12,16
+2025 Season,U15 Boys,2,Lakewood Leipzig U15B,5,5,0,0,16,1,15,15
+2025 Season,U15 Boys,3,Lanigan Lightning U15B,5,4,0,1,19,7,12,12
+2025 Season,U15 Boys,4,Aurora Celtics U15B,4,3,0,1,11,2,9,9
+2025 Season,U15 Boys,5,Eastside Roma U15B,4,3,0,1,6,3,3,9
+2025 Season,U15 Boys,6,BUFC Leger U15B,5,3,0,2,4,7,-3,9
+2025 Season,U15 Boys,7,Yorkton United U15B,3,1,1,1,3,3,0,4
+2025 Season,U15 Boys,8,QC United U15B,3,1,1,1,2,2,0,4
+2025 Season,U15 Boys,9,Aurora Mirage U15B,3,1,1,1,2,4,-2,4
+2025 Season,U15 Boys,10,SUSC Barcelona U15B,3,1,0,2,4,4,0,3
+2025 Season,U15 Boys,11,FCR Legion U15B,3,1,0,2,3,6,-3,3
+2025 Season,U15 Boys,12,Nipawin Football Club U15B,4,1,0,3,11,23,-12,3
+2025 Season,U15 Boys,13,Stoughton Soccer Club U15B,7,1,0,6,9,21,-12,3
+2025 Season,U15 Boys,14,BUFC Bull U15B,3,0,1,2,5,9,-4,1
+2025 Season,U15 Boys,15,Eatonia U15B,3,0,1,2,4,12,-8,1
+2025 Season,U15 Boys,16,Swift Current United U15B,3,0,0,3,0,7,-7,0
+2025 Season,U15 Girls,1,Swift Current United U15G,4,3,0,1,13,1,12,9
+2025 Season,U15 Girls,2,Eastside Man City U15G,3,2,0,1,6,3,3,6
+2025 Season,U15 Girls,3,Brighton U15G,3,0,0,3,0,15,-15,0
+2025 Season,U17 Boys,1,FCR Adamantium U17B,5,4,1,0,15,4,11,13
+2025 Season,U17 Boys,2,Excelsior FC U17B,5,3,0,2,8,3,5,9
+2025 Season,U17 Boys,3,Humboldt Hurricanes U17B,4,1,2,1,3,2,1,5
+2025 Season,U17 Boys,4,Eastside Rangers U17B,4,1,2,1,4,4,0,5
+2025 Season,U17 Boys,5,Battlefords United FC U17B,3,0,1,2,1,8,-7,1
+2025 Season,U17 Boys,6,Estevan U17B,3,0,0,3,2,12,-10,0
+2025 Season,U17 Girls,1,FCR Selects U17G,4,3,1,0,9,2,7,10
+2025 Season,U17 Girls,2,Mooseton U17G,4,1,2,1,5,5,0,5
+2025 Season,U17 Girls,3,Battlefords United FC U17G,3,1,0,2,2,7,-5,3
+2025 Season,U17 Girls,4,Weyburn Red Devils U17G,3,0,1,2,0,2,-2,1
+2025 Season,U19 Boys,1,East Central Soccer Academy U19B,5,4,0,1,17,10,7,12
+2025 Season,U19 Boys,2,Humboldt Hurricanes U19B,5,3,1,1,13,9,4,10
+2025 Season,U19 Boys,3,Forza Soccer Academy U19B,3,3,0,0,11,3,8,9
+2025 Season,U19 Boys,4,SUSC Crewe U19B,4,2,0,2,12,5,7,6
+2025 Season,U19 Boys,5,Stoughton Soccer Club U19B,4,1,1,2,9,9,0,4
+2025 Season,U19 Boys,6,Humboldt Hurricanes U17B,4,1,0,3,11,13,-2,3
+2025 Season,U19 Boys,7,Lanigan Lightning U19B,4,1,0,3,7,16,-9,3
+2025 Season,U19 Boys,8,Battlefords United FC U19B,3,0,0,3,1,16,-15,0
+2025 Season,U19 Girls,1,Lanigan Lightning U19G,2,2,0,0,11,1,10,6
+2025 Season,U19 Girls,2,East Central Soccer Academy U19G,2,0,0,2,1,11,-10,0

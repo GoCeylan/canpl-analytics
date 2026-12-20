@@ -1,0 +1,67 @@
+season,group,position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+2026/2027 outdoor,U14 Boys,1,Edmonton BTB BU14 (2013),6,5,0,1,25,7,18,15
+2026/2027 outdoor,U14 Boys,2,Calgary Rangers BU14 (2013),6,4,2,0,23,5,18,14
+2026/2027 outdoor,U14 Boys,3,St. Albert Impact BU14 (2013),6,4,0,2,11,9,2,12
+2026/2027 outdoor,U14 Boys,4,Calgary New Frontier BU14 (2013),5,3,1,1,12,9,3,10
+2026/2027 outdoor,U14 Boys,5,Calgary Foothills BU14 (2013),7,2,2,3,15,19,-4,8
+2026/2027 outdoor,U14 Boys,6,Edmonton Scottish BU14 (2013),6,2,1,3,8,11,-3,7
+2026/2027 outdoor,U14 Boys,7,Calgary Villains BU14 (2013),6,2,1,3,11,16,-5,7
+2026/2027 outdoor,U14 Boys,8,Calgary SWU BU14 (2013),6,1,3,2,15,19,-4,6
+2026/2027 outdoor,U14 Boys,9,Calgary Blizzard BU14 (2013),7,1,3,3,9,13,-4,6
+2026/2027 outdoor,U14 Boys,10,Calgary MUSC BU14 (2013),7,0,1,6,5,26,-21,1
+2026/2027 outdoor,U14 Girls,1,Calgary Foothills GU14 (2013),5,4,1,0,12,1,11,13
+2026/2027 outdoor,U14 Girls,2,Calgary Blizzard GU14 (2013),6,4,1,1,12,8,4,13
+2026/2027 outdoor,U14 Girls,3,Calgary New Frontier GU14 (2013),5,3,2,0,22,9,13,11
+2026/2027 outdoor,U14 Girls,4,Calgary Rangers GU14 (2013),6,3,0,3,12,16,-4,9
+2026/2027 outdoor,U14 Girls,5,Edmonton BTB GU14 (2013),6,2,1,3,10,17,-7,7
+2026/2027 outdoor,U14 Girls,6,St. Albert Impact GU14 (2013),5,2,0,3,11,8,3,6
+2026/2027 outdoor,U14 Girls,7,Calgary Villains GU14 (2013),6,1,1,4,9,17,-8,4
+2026/2027 outdoor,U14 Girls,8,Edmonton Scottish GU14 (2013),5,0,0,5,3,15,-12,0
+2026/2027 outdoor,U15 Boys,1,Calgary Rangers BU15 (2012),7,5,0,2,23,4,19,15
+2026/2027 outdoor,U15 Boys,2,St. Albert Impact BU15 (2012),5,4,1,0,16,4,12,13
+2026/2027 outdoor,U15 Boys,3,Calgary Foothills BU15 (2012),7,4,1,2,16,18,-2,13
+2026/2027 outdoor,U15 Boys,4,Edmonton BTB BU15 (2012),5,4,0,1,12,5,7,12
+2026/2027 outdoor,U15 Boys,5,Calgary New Frontier BU15 (2012),6,3,1,2,23,8,15,10
+2026/2027 outdoor,U15 Boys,6,Calgary Blizzard BU15 (2012),6,3,1,2,8,7,1,10
+2026/2027 outdoor,U15 Boys,7,Edmonton Scottish BU15 (2012),5,3,0,2,11,5,6,9
+2026/2027 outdoor,U15 Boys,8,Calgary Villains BU15 (2012),6,1,0,5,10,15,-5,3
+2026/2027 outdoor,U15 Boys,9,Calgary SWU BU15 (2012),6,1,0,5,5,20,-15,3
+2026/2027 outdoor,U15 Boys,10,Calgary MUSC BU15 (2012),7,0,0,7,3,41,-38,0
+2026/2027 outdoor,U15 Girls,1,Calgary New Frontier GU15 (2012),5,4,1,0,13,6,7,13
+2026/2027 outdoor,U15 Girls,2,Calgary Foothills GU15 (2012),5,3,2,0,31,8,23,11
+2026/2027 outdoor,U15 Girls,3,Edmonton Scottish GU15 (2012),5,3,2,0,12,5,7,11
+2026/2027 outdoor,U15 Girls,4,Edmonton BTB GU15 (2012),5,3,1,1,16,5,11,10
+2026/2027 outdoor,U15 Girls,5,Calgary Villains GU15 (2012),6,2,1,3,10,15,-5,7
+2026/2027 outdoor,U15 Girls,6,St. Albert Impact GU15 (2012),5,2,0,3,8,11,-3,6
+2026/2027 outdoor,U15 Girls,7,Calgary Rangers GU15 (2012),6,0,2,4,11,34,-23,2
+2026/2027 outdoor,U15 Girls,8,Calgary Blizzard GU15 (2012),7,0,1,6,5,22,-17,1
+2026/2027 outdoor,U16 Boys,1,Edmonton BTB BU16 (2011),6,5,1,0,19,12,7,16
+2026/2027 outdoor,U16 Boys,2,St. Albert Impact BU16 (2011),5,5,0,0,24,7,17,15
+2026/2027 outdoor,U16 Boys,3,Calgary SWU BU16 (2011),6,3,0,3,15,9,6,9
+2026/2027 outdoor,U16 Boys,4,Edmonton Scottish BU16 (2011),6,3,0,3,15,16,-1,9
+2026/2027 outdoor,U16 Boys,5,Calgary Foothills BU16 (2011),7,3,0,4,11,16,-5,9
+2026/2027 outdoor,U16 Boys,6,Calgary Rangers BU16 (2011),5,2,1,2,14,10,4,7
+2026/2027 outdoor,U16 Boys,7,Calgary Villains BU16 (2011),5,2,1,2,10,10,0,7
+2026/2027 outdoor,U16 Boys,8,Calgary MUSC BU16 (2011),7,0,2,5,11,28,-17,2
+2026/2027 outdoor,U16 Boys,9,Calgary Blizzard BU16 (2011),5,0,1,4,7,18,-11,1
+2026/2027 outdoor,U16 Girls,1,Calgary Foothills GU16 (2011),5,4,0,1,12,4,8,12
+2026/2027 outdoor,U16 Girls,2,Edmonton BTB GU16 (2011),4,4,0,0,8,4,4,12
+2026/2027 outdoor,U16 Girls,3,Calgary Blizzard GU16 (2011),5,2,0,3,7,8,-1,6
+2026/2027 outdoor,U16 Girls,4,Calgary Rangers GU16 (2011),4,1,0,3,6,9,-3,3
+2026/2027 outdoor,U16 Girls,5,Calgary Villains GU16 (2011),6,1,0,5,6,14,-8,3
+2026/2027 outdoor,U17 Boys,1,Calgary Foothills BU17 (2010),6,6,0,0,17,1,16,18
+2026/2027 outdoor,U17 Boys,2,St. Albert Impact BU17 (2010),4,4,0,0,10,6,4,12
+2026/2027 outdoor,U17 Boys,3,Edmonton BTB BU17 (2010),4,2,0,2,9,6,3,6
+2026/2027 outdoor,U17 Boys,4,Calgary SWU BU17 (2010),5,2,0,3,7,8,-1,6
+2026/2027 outdoor,U17 Boys,5,Calgary Rangers BU17 (2010),6,1,2,3,14,16,-2,5
+2026/2027 outdoor,U17 Boys,6,Calgary Villains BU17 (2010),5,1,1,3,4,6,-2,4
+2026/2027 outdoor,U17 Boys,7,Calgary New Frontier BU17 (2010),6,1,1,4,5,12,-7,4
+2026/2027 outdoor,U17 Boys,8,Calgary Blizzard BU17 (2010),4,1,0,3,2,13,-11,3
+2026/2027 outdoor,U17 Girls,1,Edmonton BTB GU17 (2010),5,4,1,0,25,3,22,13
+2026/2027 outdoor,U17 Girls,2,Edmonton Scottish GU17 (2010),6,4,1,1,18,7,11,13
+2026/2027 outdoor,U17 Girls,3,St. Albert Impact GU17 (2010),6,4,1,1,12,5,7,13
+2026/2027 outdoor,U17 Girls,4,Calgary Blizzard GU17 (2010),5,3,1,1,20,5,15,10
+2026/2027 outdoor,U17 Girls,5,Calgary Foothills GU17 (2010),7,2,2,3,12,9,3,8
+2026/2027 outdoor,U17 Girls,6,Calgary New Frontier GU17 (2010),6,2,0,4,4,32,-28,6
+2026/2027 outdoor,U17 Girls,7,Calgary Villains GU17 (2010),6,1,2,3,7,8,-1,5
+2026/2027 outdoor,U17 Girls,8,Calgary Rangers GU17 (2010),7,0,0,7,3,32,-29,0

@@ -1,0 +1,86 @@
+name: Update other Canadian leagues
+
+# Weekly, year-round: NSL, provincial premier leagues (BC/ON/AB), U SPORTS, RSEQ.
+# Separate from update-data.yml so nothing here can affect the CPL pipeline the
+# betting model depends on. Same concurrency group so the two never push at once.
+on:
+  schedule:
+    - cron: '0 10 * * 1'  # Mondays 10:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Past match days are cached forever, so each day is requested from a league once.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/leagues
+          key: leagues-${{ github.run_id }}
+          restore-keys: leagues-
+
+      - name: Northern Super League
+        continue-on-error: true
+        run: python -m scripts.leagues.nsl --past
+
+      - name: Provincial premier leagues (BC, ON, AB; every division incl. U-20, standings and results)
+        continue-on-error: true
+        run: python -m scripts.leagues.psl --site all --seasons "$(date -u +%Y)" --matches ""
+
+      - name: U SPORTS (OUA, Canada West, AUS) and CCAA conferences (PACWEST, ACAC, OCAA, ACAA)
+        continue-on-error: true
+        run: |
+          Y=$(date -u +%Y); M=$(date -u +%-m)
+          if [ "$M" -ge 8 ]; then S="$Y-$(printf %02d $(( (Y+1) % 100 )))"; else S="$((Y-1))-$(printf %02d $(( Y % 100 )))"; fi
+          python -m scripts.leagues.usports --seasons "$S"
+          python -m scripts.leagues.usports --conf college --seasons "$S"
+
+      - name: RSEQ (Quebec university and college)
+        continue-on-error: true
+        run: python -m scripts.leagues.rseq
+
+      - name: RAMP leagues (Alberta youth APDL, Manitoba MMSL, Saskatchewan) via official CSV export
+        continue-on-error: true
+        env:
+          CHROME: /usr/bin/google-chrome
+        run: python -m scripts.leagues.ramp --last 2
+
+      - name: Build API index and coverage ledger
+        run: |
+          python -m scripts.leagues.build_index
+          python -m scripts.leagues.coverage
+
+      - name: Commit and push if data changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -z "$(git status --porcelain data/leagues/)" ]]; then
+            echo "No league data changes."
+            exit 0
+          fi
+          git add data/leagues/
+          git commit -m "data: weekly Canadian leagues refresh ($(date -u +%Y-%m-%d))"
+          git pull --rebase
+          git push
