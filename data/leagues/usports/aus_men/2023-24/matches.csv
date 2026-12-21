@@ -1,0 +1,78 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2023-24,2023-08-18,UPEI,StFX,1,5,Final,non-conference
+2023-24,2023-08-20,Mount Allison,UNB,0,0,Final,non-conference
+2023-24,2023-08-21,Dalhousie,Acadia,5,0,Final,non-conference
+2023-24,2023-08-23,Me.-Fort Kent,UNB,1,1,Final,non-conference
+2023-24,2023-08-23,Carleton,StFX,4,3,Final,non-conference
+2023-24,2023-08-24,Acadia,Memorial,1,6,Final,non-conference
+2023-24,2023-08-25,King's College (ACAA),Memorial,0,5,Final,non-conference
+2023-24,2023-08-25,Moncton,UPEI,1,1,Final,non-conference
+2023-24,2023-08-25,St. Lawrence University,StFX,1,3,Final,non-conference
+2023-24,2023-08-25,Saint Mary's,Dalhousie,2,3,Final,non-conference
+2023-24,2023-08-26,Saint Mary's,Memorial,1,4,Final,non-conference
+2023-24,2023-08-26,Moncton,Mount Allison,4,0,Final,non-conference
+2023-24,2023-08-27,Acadia,King's College (ACAA),3,0,Final,non-conference
+2023-24,2023-08-27,UPEI,Holland College,4,0,Final,non-conference
+2023-24,2023-08-28,UNB,Moncton,2,3,Final,non-conference
+2023-24,2023-08-28,Dalhousie,MSVU,3,0,Final,non-conference
+2023-24,2023-09-01,Memorial,Dalhousie,1,0,Final,conference
+2023-24,2023-09-01,UPEI,Mount Allison,2,0,Final,conference
+2023-24,2023-09-01,Acadia,Saint Mary's,1,4,Final,conference
+2023-24,2023-09-02,StFX,Moncton,1,0,Final,conference
+2023-24,2023-09-02,Cape Breton,UNB,3,1,Final,conference
+2023-24,2023-09-03,Memorial,Dalhousie,3,2,Final,conference
+2023-24,2023-09-03,UPEI,Acadia,2,2,Final,conference
+2023-24,2023-09-03,StFX,UNB,1,2,Final,conference
+2023-24,2023-09-03,Cape Breton,Moncton,3,0,Final,conference
+2023-24,2023-09-05,St. Thomas,UNB,4,2,Final,exhibition
+2023-24,2023-09-08,UPEI,Moncton,2,2,Final,conference
+2023-24,2023-09-08,UNB,Memorial,2,1,Final,conference
+2023-24,2023-09-09,Cape Breton,StFX,3,1,Final,conference
+2023-24,2023-09-09,Acadia,Mount Allison,4,1,Final,conference
+2023-24,2023-09-10,Moncton,Memorial,2,0,Final,conference
+2023-24,2023-09-10,StFX,Saint Mary's,2,1,Final,conference
+2023-24,2023-09-10,Dalhousie,Mount Allison,0,0,Final,conference
+2023-24,2023-09-15,Mount Allison,StFX,0,5,Final,conference
+2023-24,2023-09-15,Dalhousie,Cape Breton,1,3,Final,conference
+2023-24,2023-09-15,Moncton,UPEI,2,0,Final,conference
+2023-24,2023-09-16,UNB,Acadia,0,0,Final,conference
+2023-24,2023-09-16,Memorial,Saint Mary's,1,2,Final,conference
+2023-24,2023-09-17,Memorial,Saint Mary's,3,0,Final,conference
+2023-24,2023-09-17,Moncton,Acadia,0,0,Final,conference
+2023-24,2023-09-20,UNB,UPEI,2,1,Final,conference
+2023-24,2023-09-21,Dalhousie,Saint Mary's,0,2,Final,conference
+2023-24,2023-09-22,Mount Allison,Moncton,2,2,Final,conference
+2023-24,2023-09-22,UPEI,Memorial,0,0,Final,conference
+2023-24,2023-09-23,Acadia,Cape Breton,1,3,Final,conference
+2023-24,2023-09-23,UNB,Moncton,2,1,Final,conference
+2023-24,2023-09-23,Dalhousie,StFX,1,1,Final,conference
+2023-24,2023-09-24,Mount Allison,Memorial,0,3,Final,conference
+2023-24,2023-09-24,UPEI,UNB,1,2,Final,conference
+2023-24,2023-09-24,Saint Mary's,Cape Breton,1,1,Final,conference
+2023-24,2023-09-24,Acadia,StFX,2,3,Final,conference
+2023-24,2023-09-29,Acadia,Dalhousie,3,1,Final,conference
+2023-24,2023-09-29,StFX,Mount Allison,6,1,Final,conference
+2023-24,2023-09-29,Saint Mary's,UNB,1,1,Final,conference
+2023-24,2023-09-29,Cape Breton,UPEI,5,1,Final,conference
+2023-24,2023-09-30,Cape Breton,Mount Allison,2,1,Final,conference
+2023-24,2023-09-30,StFX,UPEI,4,0,Final,conference
+2023-24,2023-09-30,Saint Mary's,Moncton,1,2,Final,conference
+2023-24,2023-09-30,Dalhousie,UNB,2,1,Final,conference
+2023-24,2023-10-04,Saint Mary's,Dalhousie,1,2,Final,conference
+2023-24,2023-10-13,Acadia,Saint Mary's,0,0,Final,conference
+2023-24,2023-10-13,Cape Breton,Memorial,2,1,Final,conference
+2023-24,2023-10-13,Mount Allison,UNB,0,2,Final,conference
+2023-24,2023-10-14,Moncton,Dalhousie,0,1,Final,conference
+2023-24,2023-10-15,Mount Allison,Cape Breton,0,3,Final,conference
+2023-24,2023-10-15,StFX,Memorial,3,1,Final,conference
+2023-24,2023-10-15,Dalhousie,Acadia,2,2,Final,conference
+2023-24,2023-10-15,Saint Mary's,UPEI,3,0,Final,conference
+2023-24,2023-10-18,Mount Allison,UPEI,2,1,Final,conference
+2023-24,2023-10-20,Memorial,Acadia,1,0,Final,conference
+2023-24,2023-10-20,UNB,Cape Breton,3,3,Final,conference
+2023-24,2023-10-20,Moncton,StFX,0,3,Final,conference
+2023-24,2023-10-21,Saint Mary's,Mount Allison,3,0,Final,conference
+2023-24,2023-10-21,Moncton,Cape Breton,1,1,Final,conference
+2023-24,2023-10-21,UNB,StFX,0,3,Final,conference
+2023-24,2023-10-21,UPEI,Dalhousie,0,1,Final,conference
+2023-24,2023-10-21,Memorial,Acadia,2,1,Final,conference

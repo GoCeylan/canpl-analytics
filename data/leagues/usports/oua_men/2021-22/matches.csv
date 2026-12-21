@@ -1,0 +1,91 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2021-22,2021-09-22,Windsor,Guelph,1,1,Final,conference
+2021-22,2021-09-23,Ontario Tech,York,2,1,Final,conference
+2021-22,2021-09-24,RMC,Trent,0,3,Final,conference
+2021-22,2021-09-24,Waterloo,Laurier,1,0,Final,conference
+2021-22,2021-09-24,Carleton,Queen's,3,0,Final,conference
+2021-22,2021-09-24,Nipissing,Laurentian,3,0,Final,conference
+2021-22,2021-09-24,Western,Brock,1,1,Final,conference
+2021-22,2021-09-25,Toronto,Ryerson,0,1,Final,conference
+2021-22,2021-09-25,McMaster,Algoma,7,0,Final,conference
+2021-22,2021-09-26,McMaster,Algoma,7,2,Final,conference
+2021-22,2021-09-26,Brock,Western,0,1,Final,conference
+2021-22,2021-09-26,Trent,RMC,1,0,Final,conference
+2021-22,2021-09-26,Laurier,Waterloo,0,5,Final,conference
+2021-22,2021-09-26,Queen's,Carleton,3,4,Final,conference
+2021-22,2021-09-26,Guelph,Windsor,1,0,Final,conference
+2021-22,2021-09-29,Guelph,Western,2,0,Final,conference
+2021-22,2021-09-30,York,Ontario Tech,2,0,Final,conference
+2021-22,2021-10-01,RMC,Carleton,1,5,Final,conference
+2021-22,2021-10-01,Brock,Windsor,2,0,Final,conference
+2021-22,2021-10-01,McMaster,Laurentian,6,0,Final,conference
+2021-22,2021-10-01,Queen's,Trent,5,0,Final,conference
+2021-22,2021-10-02,Algoma,Nipissing,1,4,Final,conference
+2021-22,2021-10-02,Ryerson,Toronto,0,1,Final,conference
+2021-22,2021-10-03,Algoma,Nipissing,0,7,Final,conference
+2021-22,2021-10-03,Trent,Queen's,0,1,Final,conference
+2021-22,2021-10-03,Western,Guelph,0,1,Final,conference
+2021-22,2021-10-03,Carleton,RMC,8,0,Final,conference
+2021-22,2021-10-03,Windsor,Brock,1,0,Final,conference
+2021-22,2021-10-03,Laurentian,McMaster,1,0,Final,conference
+2021-22,2021-10-06,McMaster,Toronto,2,2,Final,conference
+2021-22,2021-10-06,Brock,Laurier,3,2,Final,conference
+2021-22,2021-10-06,Waterloo,Guelph,2,2,Final,conference
+2021-22,2021-10-07,RMC,York,0,5,Final,conference
+2021-22,2021-10-07,Ontario Tech,Queen's,0,0,Final,conference
+2021-22,2021-10-08,Laurentian,Algoma,5,0,Final,conference
+2021-22,2021-10-08,Nipissing,Ryerson,1,2,Final,conference
+2021-22,2021-10-08,Guelph,Waterloo,2,0,Final,conference
+2021-22,2021-10-09,Queen's,Ontario Tech,1,1,Final,conference
+2021-22,2021-10-09,York,RMC,10,2,Final,conference
+2021-22,2021-10-09,Laurier,Brock,4,3,Final,conference
+2021-22,2021-10-10,Ryerson,Nipissing,3,2,Final,conference
+2021-22,2021-10-10,Toronto,McMaster,0,2,Final,conference
+2021-22,2021-10-13,Western,Laurier,1,1,Final,conference
+2021-22,2021-10-15,Windsor,Waterloo,0,5,Final,conference
+2021-22,2021-10-15,Laurentian,Toronto,0,1,Final,conference
+2021-22,2021-10-15,York,Trent,4,0,Final,conference
+2021-22,2021-10-15,Ontario Tech,Carleton,1,7,Final,conference
+2021-22,2021-10-16,Algoma,Ryerson,1,5,Final,conference
+2021-22,2021-10-17,Carleton,Ontario Tech,0,0,Final,conference
+2021-22,2021-10-17,Algoma,Ryerson,0,6,Final,conference
+2021-22,2021-10-17,Laurier,Western,0,1,Final,conference
+2021-22,2021-10-17,Trent,York,0,4,Final,conference
+2021-22,2021-10-17,Toronto,Laurentian,4,0,Final,conference
+2021-22,2021-10-17,Waterloo,Windsor,4,0,Final,conference
+2021-22,2021-10-19,Laurentian,Nipissing,3,3,Final,conference
+2021-22,2021-10-20,Waterloo,Western,1,1,Final,conference
+2021-22,2021-10-22,RMC,Queen's,0,3,Final,conference
+2021-22,2021-10-22,Carleton,York,0,2,Final,conference
+2021-22,2021-10-22,Windsor,Laurier,0,0,Final,conference
+2021-22,2021-10-22,Nipissing,McMaster,1,2,Final,conference
+2021-22,2021-10-22,Laurentian,Ryerson,0,2,Final,conference
+2021-22,2021-10-22,Guelph,Brock,1,0,Final,conference
+2021-22,2021-10-22,Trent,Ontario Tech,0,4,Final,conference
+2021-22,2021-10-23,Toronto,Algoma,9,1,Final,conference
+2021-22,2021-10-23,Western,Waterloo,2,1,Final,conference
+2021-22,2021-10-24,Toronto,Algoma,6,0,Final,conference
+2021-22,2021-10-24,McMaster,Nipissing,4,0,Final,conference
+2021-22,2021-10-24,Brock,Guelph,0,2,Final,conference
+2021-22,2021-10-24,Ontario Tech,Trent,3,0,Final,conference
+2021-22,2021-10-24,York,Carleton,1,1,Final,conference
+2021-22,2021-10-24,Ryerson,Laurentian,4,0,Final,conference
+2021-22,2021-10-24,Queen's,RMC,6,1,Final,conference
+2021-22,2021-10-24,Laurier,Windsor,1,3,Final,conference
+2021-22,2021-10-27,Western,Windsor,2,0,Final,conference
+2021-22,2021-10-27,Guelph,Laurier,4,0,Final,conference
+2021-22,2021-10-28,Ryerson,McMaster,2,2,Final,conference
+2021-22,2021-10-29,Ontario Tech,RMC,6,0,Final,conference
+2021-22,2021-10-29,Trent,Carleton,0,9,Final,conference
+2021-22,2021-10-29,Nipissing,Toronto,1,3,Final,conference
+2021-22,2021-10-29,York,Queen's,2,1,Final,conference
+2021-22,2021-10-29,Brock,Waterloo,1,2,Final,conference
+2021-22,2021-10-30,Algoma,Laurentian,0,3,Final,conference
+2021-22,2021-10-31,RMC,Ontario Tech,0,7,Final,conference
+2021-22,2021-10-31,Toronto,Nipissing,2,3,Final,conference
+2021-22,2021-10-31,Laurier,Guelph,0,1,Final,conference
+2021-22,2021-10-31,Waterloo,Brock,1,0,Final,conference
+2021-22,2021-10-31,McMaster,Ryerson,1,3,Final,conference
+2021-22,2021-10-31,Queen's,York,0,1,Final,conference
+2021-22,2021-10-31,Carleton,Trent,3,0,Final,conference
+2021-22,2021-10-31,Windsor,Western,1,5,Final,conference

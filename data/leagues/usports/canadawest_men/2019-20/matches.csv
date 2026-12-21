@@ -1,0 +1,114 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2019-20,2019-08-09,Thompson Rivers,UBC Okanagan,2,1,Final,non-conference
+2019-20,2019-08-11,Langara,UBC Okanagan,1,1,Final,non-conference
+2019-20,2019-08-15,UBC,UNBC,5,0,Final - OT ~ Region,non-conference
+2019-20,2019-08-16,Whatcom College,UBC,,,12:00 PM PDT ~ Region,non-conference
+2019-20,2019-08-16,Whatcom College,UBC Okanagan,0,3,Final,non-conference
+2019-20,2019-08-17,King's University,MacEwan,0,1,Final,non-conference
+2019-20,2019-08-18,Skagit Valley,UBC Okanagan,0,7,Final,non-conference
+2019-20,2019-08-21,Victoria,Trinity Western,1,0,Final,non-conference
+2019-20,2019-08-23,Lethbridge,Alberta,1,2,Final,conference
+2019-20,2019-08-23,UBC Okanagan,UNBC,2,1,Final,conference
+2019-20,2019-08-23,Saskatchewan,MacEwan,3,2,Final,conference
+2019-20,2019-08-23,Victoria,Trinity Western,3,0,Final,conference
+2019-20,2019-08-23,UFV,UBC,0,2,Final,conference
+2019-20,2019-08-24,Mount Royal,Calgary,5,0,Final,conference
+2019-20,2019-08-24,UBC Okanagan,UNBC,1,2,Final,conference
+2019-20,2019-08-25,Saskatchewan,Alberta,0,0,Final,conference
+2019-20,2019-08-25,Lethbridge,MacEwan,2,2,Final,conference
+2019-20,2019-08-25,UBC,Trinity Western,3,2,Final,conference
+2019-20,2019-08-25,Victoria,UFV,2,0,Final,conference
+2019-20,2019-08-30,UNBC,UFV,1,1,Final,conference
+2019-20,2019-08-31,Thompson Rivers,UBC,1,1,Final,conference
+2019-20,2019-08-31,UBC Okanagan,Victoria,3,2,Final,conference
+2019-20,2019-08-31,Mount Royal,Saskatchewan,2,0,Final,conference
+2019-20,2019-08-31,Calgary,Lethbridge,2,0,Final,conference
+2019-20,2019-09-01,UNBC,UFV,1,3,Final,conference
+2019-20,2019-09-01,Thompson Rivers,Victoria,5,0,Final,conference
+2019-20,2019-09-01,Mount Royal,Lethbridge,3,1,Final,conference
+2019-20,2019-09-01,UBC Okanagan,UBC,2,0,Final,conference
+2019-20,2019-09-01,Calgary,Saskatchewan,2,1,Final,conference
+2019-20,2019-09-06,UFV,UBC Okanagan,1,1,Final,conference
+2019-20,2019-09-06,Victoria,UNBC,1,0,Final,conference
+2019-20,2019-09-06,Trinity Western,Thompson Rivers,1,0,Final,conference
+2019-20,2019-09-07,Alberta,Mount Royal,0,2,Final,conference
+2019-20,2019-09-07,Lethbridge,Saskatchewan,1,1,Final,conference
+2019-20,2019-09-07,MacEwan,Calgary,2,1,Final,conference
+2019-20,2019-09-07,UFV,Thompson Rivers,1,1,Final,conference
+2019-20,2019-09-07,Trinity Western,UBC Okanagan,0,1,Final,conference
+2019-20,2019-09-07,Victoria,UNBC,0,2,Final,conference
+2019-20,2019-09-08,Alberta,Calgary,1,3,Final,conference
+2019-20,2019-09-08,MacEwan,Mount Royal,1,2,Final,conference
+2019-20,2019-09-13,Victoria,Alberta,2,0,Final,conference
+2019-20,2019-09-13,UNBC,Mount Royal,3,2,Final,conference
+2019-20,2019-09-13,Trinity Western,Lethbridge,5,0,Final,conference
+2019-20,2019-09-13,UBC Okanagan,MacEwan,1,0,Final,conference
+2019-20,2019-09-13,Thompson Rivers,Saskatchewan,2,2,Final,conference
+2019-20,2019-09-13,UFV,Calgary,2,3,Final,conference
+2019-20,2019-09-14,UBC,Lethbridge,2,0,Final,conference
+2019-20,2019-09-14,Trinity Western,Calgary,1,0,Final,conference
+2019-20,2019-09-14,Thompson Rivers,MacEwan,1,1,Final,conference
+2019-20,2019-09-14,UBC Okanagan,Alberta,1,0,Final,conference
+2019-20,2019-09-15,UFV,Mount Royal,1,0,Final,conference
+2019-20,2019-09-15,Victoria,Saskatchewan,2,2,Final,conference
+2019-20,2019-09-21,Mount Royal,Thompson Rivers,2,1,Final,conference
+2019-20,2019-09-21,Saskatchewan,Trinity Western,0,2,Final,conference
+2019-20,2019-09-21,Calgary,UBC Okanagan,1,0,Final,conference
+2019-20,2019-09-21,Lethbridge,UFV,0,2,Final,conference
+2019-20,2019-09-21,Alberta,UNBC,3,2,Final,conference
+2019-20,2019-09-21,MacEwan,UBC,1,2,Final,conference
+2019-20,2019-09-22,Mount Royal,Trinity Western,5,0,Final,conference
+2019-20,2019-09-22,Saskatchewan,UBC Okanagan,2,1,Final,conference
+2019-20,2019-09-22,Alberta,UBC,1,5,Final,conference
+2019-20,2019-09-22,Lethbridge,Thompson Rivers,1,3,Final,conference
+2019-20,2019-09-22,Calgary,Victoria,2,4,Final,conference
+2019-20,2019-09-22,MacEwan,UNBC,0,1,Final,conference
+2019-20,2019-09-27,UNBC,UBC,1,2,Final,conference
+2019-20,2019-09-28,Calgary,Alberta,0,5,Final,conference
+2019-20,2019-09-28,Saskatchewan,Lethbridge,2,0,Final,conference
+2019-20,2019-09-28,Thompson Rivers,Trinity Western,0,3,Final,conference
+2019-20,2019-09-28,Mount Royal,MacEwan,3,1,Final,conference
+2019-20,2019-09-28,UBC Okanagan,UFV,0,0,Final,conference
+2019-20,2019-09-29,UNBC,UBC,0,0,Final,conference
+2019-20,2019-09-29,Calgary,MacEwan,,,Postponed,conference
+2019-20,2019-09-29,Thompson Rivers,UFV,3,2,Final,conference
+2019-20,2019-09-29,UBC Okanagan,Trinity Western,1,2,Final,conference
+2019-20,2019-10-03,Saskatchewan,Calgary,1,0,Final,conference
+2019-20,2019-10-03,Lethbridge,Mount Royal,0,2,Final,conference
+2019-20,2019-10-04,UBC,Thompson Rivers,5,0,Final,conference
+2019-20,2019-10-04,Victoria,UBC Okanagan,3,0,Final,conference
+2019-20,2019-10-04,Trinity Western,UNBC,1,1,Final,conference
+2019-20,2019-10-05,MacEwan,Alberta,0,0,Final,conference
+2019-20,2019-10-05,Victoria,Thompson Rivers,3,2,Final,conference
+2019-20,2019-10-05,Trinity Western,UNBC,2,0,Final,conference
+2019-20,2019-10-06,Saskatchewan,Mount Royal,1,0,Final,conference
+2019-20,2019-10-06,UBC,UBC Okanagan,2,2,Final,conference
+2019-20,2019-10-06,Alberta,MacEwan,3,0,Final,conference
+2019-20,2019-10-06,Lethbridge,Calgary,1,3,Final,conference
+2019-20,2019-10-10,Victoria,UBC,0,3,Final,conference
+2019-20,2019-10-10,UBC Okanagan,Thompson Rivers,0,0,Final,conference
+2019-20,2019-10-11,Trinity Western,UFV,2,3,Final,conference
+2019-20,2019-10-12,UBC,Victoria,4,0,Final,conference
+2019-20,2019-10-12,Thompson Rivers,UBC Okanagan,2,1,Final,conference
+2019-20,2019-10-12,Mount Royal,Alberta,1,1,Final,conference
+2019-20,2019-10-13,Calgary,MacEwan,2,2,Final,conference
+2019-20,2019-10-13,UFV,Trinity Western,3,2,Final,conference
+2019-20,2019-10-18,Trinity Western,UBC,4,1,Final,conference
+2019-20,2019-10-18,UFV,Victoria,0,1,Final,conference
+2019-20,2019-10-19,MacEwan,Lethbridge,1,1,Final,conference
+2019-20,2019-10-19,Alberta,Saskatchewan,1,2,Final,conference
+2019-20,2019-10-19,UNBC,Thompson Rivers,0,4,Final,conference
+2019-20,2019-10-19,Calgary,Mount Royal,1,0,Final,conference
+2019-20,2019-10-19,Trinity Western,Victoria,3,0,Final,conference
+2019-20,2019-10-20,MacEwan,Saskatchewan,0,2,Final,conference
+2019-20,2019-10-20,Alberta,Lethbridge,2,0,Final,conference
+2019-20,2019-10-20,UNBC,Thompson Rivers,0,2,Final,conference
+2019-20,2019-10-20,UBC,UFV,3,0,Final,conference
+2019-20,2019-10-26,Saskatchewan,Victoria,2,0,Final,non-conference
+2019-20,2019-10-26,Mount Royal,Thompson Rivers,2,1,Final,non-conference
+2019-20,2019-10-26,Trinity Western,Calgary,0,1,Final,non-conference
+2019-20,2019-11-07,UQTR,UBC,1,0,Final,non-conference
+2019-20,2019-11-07,Cape Breton,Calgary,4,1,Final,non-conference
+2019-20,2019-11-08,UBC,StFX,2,0,Final,non-conference
+2019-20,2019-11-08,York,Calgary,3,2,Final,non-conference
+2019-20,2019-11-09,UBC,York,0,1,Final,non-conference

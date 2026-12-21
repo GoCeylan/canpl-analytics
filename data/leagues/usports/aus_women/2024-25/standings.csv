@@ -1,11 +1,11 @@
-season,group,position,team,played,wins,draws,losses,points
-2024-25,,1,xy- Cape Breton,12,10,0,0,0
-2024-25,,2,xy- UNB,12,9,0,0,2
-2024-25,,3,x- Acadia,12,6,0,0,3
-2024-25,,4,x- Memorial,12,6,0,0,4
-2024-25,,5,x- * Dalhousie,12,5,0,0,4
-2024-25,,6,x- StFX,12,5,0,0,4
-2024-25,,7,Saint Mary's,12,4,0,0,6
-2024-25,,8,Moncton,12,2,0,0,8
-2024-25,,9,UPEI,12,1,0,0,8
-2024-25,,10,Mount Allison,12,0,0,0,9
+season,group,position,team,played,wins,draws,losses,points,goals_for,goals_against
+2024-25,,1,xy- Cape Breton,12,10,2,0,32,38,10
+2024-25,,2,xy- UNB,12,9,1,2,28,22,9
+2024-25,,3,x- Acadia,12,6,3,3,21,26,14
+2024-25,,4,x- Memorial,12,6,2,4,20,25,9
+2024-25,,5,x- * Dalhousie,12,5,3,4,18,16,14
+2024-25,,6,x- StFX,12,5,3,4,18,13,13
+2024-25,,7,Saint Mary's,12,4,2,6,14,17,30
+2024-25,,8,Moncton,12,2,2,8,8,11,30
+2024-25,,9,UPEI,12,1,3,8,6,8,25
+2024-25,,10,Mount Allison,12,0,3,9,3,7,29

@@ -65,6 +65,11 @@ def _merge(tables: list[list[list[str]]]) -> tuple[list[str], list[list]]:
     return header, [[p.get(h) for h in header] for p in players.values()]
 
 
+def _team(name: str) -> str:
+    """'TKU (-x) , tournament seed -x' -> 'TKU'."""
+    return re.split(r"\s*\(|\s*,\s*tournament seed", name)[0].strip()
+
+
 def standings(base: str, sport: str, season: str) -> list[list]:
     page = fetch(f"{base}/sports/{sport}/{season}/standings")
     rows = []
@@ -72,11 +77,29 @@ def standings(base: str, sport: str, season: str) -> list[list]:
         heads = re.findall(r"<h3[^>]*>(.*?)</h3>", page[max(0, m.start() - 4000):m.start()], flags=re.S)
         division = text(heads[-1]) if heads else ""
         t = [r for r in table_rows(m.group(0)) if r]
-        if not t or t[0][:2] != ["Team", "GP"]:
+        hi = next((i for i, r in enumerate(t) if r[:2] == ["Team", "GP"]), None)
+        if hi is None:
             continue
-        for pos, r in enumerate(t[1:], 1):
-            w, l, d = (r[2].split("-") + ["0", "0"])[:3]
-            rows.append([division, pos, r[0], num(r[1]), num(w), num(d), num(l), num(r[3])])
+        head = t[hi]
+        rec = next((i for i, h in enumerate(head) if h in ("W-L-T", "Record")), 2)
+        pts = next((i for i, h in enumerate(head) if h.upper() in ("PTS", "POINTS")), None)
+        gf = next((i for i, h in enumerate(head) if h in ("For", "GF")), None)
+        ga = next((i for i, h in enumerate(head) if h in ("Aga.", "Against", "GA")), None)
+        cols = {h: i for i, h in enumerate(head)}
+        split = all(k in cols for k in ("W", "L")) and not any(h in cols for h in ("W-L-T", "Record"))
+        for pos, r in enumerate(t[hi + 1:], 1):
+            if split:
+                if len(r) < len(head) or not r[cols["W"]].isdigit():
+                    continue
+                w, l, d = r[cols["W"]], r[cols["L"]], r[cols["D"]] if "D" in cols else (r[cols["T"]] if "T" in cols else "0")
+            elif len(r) <= rec or not re.fullmatch(r"\d+(-\d+){1,2}", r[rec]):
+                continue
+            else:
+                w, l, d = (r[rec].split("-") + ["0", "0"])[:3]
+            rows.append([division, pos, _team(r[0]), num(r[1]), num(w), num(d), num(l),
+                         num(r[pts]) if pts is not None and pts < len(r) else 3 * int(w) + int(d),
+                         num(r[gf]) if gf is not None and gf < len(r) else None,
+                         num(r[ga]) if ga is not None and ga < len(r) else None])
     return rows
 
 
@@ -88,6 +111,15 @@ def matches(base: str, sport: str, season: str) -> list[list]:
         teams = [text(t) for t in re.findall(r'<span class="team-name">(.*?)</span>', card, flags=re.S)]
         scores = re.findall(r'<div class="flex-shrink-1">\s*(?:<span[^>]*></span>)?\s*(\d+)\s*</div>', card)
         date = re.search(r"(\d{2}/\d{2}/\d{4})", card)
+        if not date:
+            long_ = re.search(r'schedule, ([A-Z][a-z]+) (\d{1,2})"', card)
+            short = long_ or re.search(r"<span>\s*[A-Z][a-z]+day, ([A-Z][a-z]{2}) (\d{1,2})\s*</span>", card)
+            if short:
+                first = int(season[:4])
+                d = datetime.strptime(f"{short.group(1)[:3]} {short.group(2)} {first}", "%b %d %Y")
+                if d.month < 7:
+                    d = d.replace(year=first + 1)
+                date = re.match(r"(.*)", d.strftime("%m/%d/%Y"))
         status = re.search(r'<div class="status">.*?<span>\s*([^<]+?)\s*</span>', card, flags=re.S)
         if len(teams) < 2 or not date:
             continue
@@ -132,7 +164,8 @@ def run(conf: str, seasons: list[str]) -> None:
             st = standings(base, sport, season)
             if st:
                 write_csv(out / "standings.csv",
-                          ["season", "group", "position", "team", "played", "wins", "draws", "losses", "points"],
+                          ["season", "group", "position", "team", "played", "wins", "draws", "losses", "points",
+                           "goals_for", "goals_against"],
                           [[season, *r] for r in st])
             ms = matches(base, sport, season) or matches_table(fetch(f"{base}/sports/{sport}/{season}/schedule"), season)
             if ms:
@@ -154,7 +187,11 @@ def main() -> None:
     ap.add_argument("--seasons", nargs="+", default=["2026-27"])
     a = ap.parse_args()
     for conf in [c for c in CONFS if c not in COLLEGE] if a.conf == "all" else COLLEGE if a.conf == "college" else [a.conf]:
-        run(conf, a.seasons)
+        for season in a.seasons:
+            try:
+                run(conf, [season])
+            except Exception as e:  # a season the conference never published (404) must not stop the rest
+                print(f"{conf} {season}: skipped ({str(e)[:80]})")
 
 
 if __name__ == "__main__":

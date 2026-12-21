@@ -1,0 +1,97 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-08-07,TKU,LAKE,2,2,Final,non-conference
+2024-25,2024-08-10,TKU,University of Saskatchewan,1,1,Final,non-conference
+2024-25,2024-08-11,TKU,University of Saskatchewan,0,4,Final,non-conference
+2024-25,2024-08-15,MHC,LAKE,2,0,Final,non-conference
+2024-25,2024-08-16,MHC,LAKE,3,2,Final,non-conference
+2024-25,2024-08-17,LPK,LAKE,1,1,Final,non-conference
+2024-25,2024-08-17,RDP,TKU,1,2,Final,non-conference
+2024-25,2024-08-18,MHC,KC,0,2,Final,non-conference
+2024-25,2024-08-18,RDP,University of Calgary,0,1,Final,non-conference
+2024-25,2024-08-23,TKU,LPK,0,4,Final,non-conference
+2024-25,2024-08-23,Assiniboine College,MHC,1,6,Final,non-conference
+2024-25,2024-08-23,Brandon,RDP,0,3,Final,non-conference
+2024-25,2024-08-24,AMB,CUE,0,4,Final,non-conference
+2024-25,2024-08-24,Portage,LPK,0,2,Final,non-conference
+2024-25,2024-08-24,SAIT,TKU,0,0,Final,non-conference
+2024-25,2024-08-24,NWP,OC,1,1,Final,non-conference
+2024-25,2024-08-24,Canadian Mennonite University,RDP,2,5,Final,non-conference
+2024-25,2024-08-24,Brandon,MHC,1,2,Final,non-conference
+2024-25,2024-08-25,Assiniboine College,RDP,0,7,Final,non-conference
+2024-25,2024-08-25,St. Boniface,MHC,0,1,Final,non-conference
+2024-25,2024-08-25,NAIT,LPK,1,1,Final,non-conference
+2024-25,2024-08-25,CUE,NWP,3,1,Final,non-conference
+2024-25,2024-08-25,KC,LAKE,2,2,Final,non-conference
+2024-25,2024-09-03,LPK,Kodiaks Alumni,2,4,Final,non-conference
+2024-25,2024-09-06,TKU,NAIT,1,3,Final,conference
+2024-25,2024-09-07,AMB,LPK,0,5,Final,conference
+2024-25,2024-09-07,SAIT,RDP,5,1,Final,conference
+2024-25,2024-09-07,NWP,LAKE,0,0,Final,conference
+2024-25,2024-09-08,LPK,SAIT,2,1,Final,conference
+2024-25,2024-09-08,CUE,KC,0,1,Final,conference
+2024-25,2024-09-08,Portage,NAIT,0,3,Final,conference
+2024-25,2024-09-08,NWP,LAKE,0,2,Final,conference
+2024-25,2024-09-08,RDP,OC,1,1,Final,conference
+2024-25,2024-09-12,Portage,LAKE,0,2,Final,conference
+2024-25,2024-09-14,SAIT,AMB,3,1,Final,conference
+2024-25,2024-09-14,NAIT,CUE,5,0,Final,conference
+2024-25,2024-09-14,LAKE,TKU,2,0,Final,conference
+2024-25,2024-09-14,MHC,RDP,2,3,Final,conference
+2024-25,2024-09-14,KC,NWP,5,1,Final,conference
+2024-25,2024-09-14,LPK,OC,2,1,Final,conference
+2024-25,2024-09-15,MHC,OC,1,1,Final,conference
+2024-25,2024-09-15,LPK,RDP,2,2,Final,conference
+2024-25,2024-09-15,KC,NWP,3,0,Final,conference
+2024-25,2024-09-15,CUE,TKU,2,0,Final,conference
+2024-25,2024-09-21,LAKE,KC,1,3,Final,conference
+2024-25,2024-09-21,OC,RDP,2,7,Final,conference
+2024-25,2024-09-21,SAIT,LPK,3,2,Final,conference
+2024-25,2024-09-21,TKU,Portage,4,0,Final,conference
+2024-25,2024-09-21,NWP,CUE,0,3,Final,conference
+2024-25,2024-09-22,NWP,CUE,1,1,Final,conference
+2024-25,2024-09-22,NAIT,TKU,0,1,Final,conference
+2024-25,2024-09-22,OC,SAIT,2,2,Final,conference
+2024-25,2024-09-22,LAKE,KC,1,2,Final,conference
+2024-25,2024-09-22,AMB,MHC,3,3,Final,conference
+2024-25,2024-09-28,TKU,LAKE,1,1,Final,conference
+2024-25,2024-09-28,MHC,SAIT,2,1,Final,conference
+2024-25,2024-09-28,AMB,RDP,1,5,Final,conference
+2024-25,2024-09-28,Portage,NWP,1,0,Final,conference
+2024-25,2024-09-28,KC,NAIT,1,2,Final,conference
+2024-25,2024-09-29,OC,AMB,2,3,Final,conference
+2024-25,2024-09-29,LAKE,CUE,3,0,Final,conference
+2024-25,2024-09-29,Portage,NWP,1,3,Final,conference
+2024-25,2024-09-29,KC,NAIT,2,2,Final,conference
+2024-25,2024-09-29,LPK,MHC,2,4,Final,conference
+2024-25,2024-10-02,CUE,Portage,0,1,Final,conference
+2024-25,2024-10-04,NWP,TKU,0,2,Final,conference
+2024-25,2024-10-05,SAIT,OC,3,2,Final,conference
+2024-25,2024-10-05,Portage,CUE,1,3,Final,conference
+2024-25,2024-10-05,NWP,TKU,0,1,Final,conference
+2024-25,2024-10-05,NAIT,LAKE,2,2,Final,conference
+2024-25,2024-10-05,MHC,AMB,4,1,Final,conference
+2024-25,2024-10-06,KC,Portage,3,0,Final,conference
+2024-25,2024-10-06,CUE,NAIT,1,3,Final,conference
+2024-25,2024-10-06,RDP,SAIT,1,0,Final,conference
+2024-25,2024-10-06,LPK,AMB,5,1,Final,conference
+2024-25,2024-10-11,AMB,SAIT,0,4,Final,conference
+2024-25,2024-10-11,Portage,TKU,1,2,Final,conference
+2024-25,2024-10-12,NAIT,Portage,3,0,Final,conference
+2024-25,2024-10-12,OC,MHC,4,1,Final,conference
+2024-25,2024-10-12,RDP,LPK,0,2,Final,conference
+2024-25,2024-10-12,TKU,KC,0,4,Final,conference
+2024-25,2024-10-13,LAKE,NAIT,0,3,Final,conference
+2024-25,2024-10-13,CUE,KC,0,6,Final,conference
+2024-25,2024-10-13,RDP,MHC,3,0,Final,conference
+2024-25,2024-10-13,OC,LPK,1,1,Final,conference
+2024-25,2024-10-18,TKU,KC,1,1,Final,conference
+2024-25,2024-10-19,SAIT,MHC,5,0,Final,conference
+2024-25,2024-10-19,RDP,AMB,4,2,Final,conference
+2024-25,2024-10-19,LAKE,Portage,5,1,Final,conference
+2024-25,2024-10-19,TKU,CUE,2,0,Final,conference
+2024-25,2024-10-19,NAIT,NWP,5,0,Final,conference
+2024-25,2024-10-20,MHC,LPK,5,0,Final,conference
+2024-25,2024-10-20,NAIT,NWP,5,1,Final,conference
+2024-25,2024-10-20,Portage,KC,1,2,Final,conference
+2024-25,2024-10-20,AMB,OC,1,2,Final,conference
+2024-25,2024-10-20,CUE,LAKE,1,5,Final,conference

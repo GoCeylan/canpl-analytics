@@ -1,11 +1,11 @@
-season,group,position,team,played,wins,draws,losses,points
-2026-27,,1,xy- StFX,12,11,0,0,0
-2026-27,,2,xy- Cape Breton,12,8,0,0,3
-2026-27,,3,x- UPEI,12,7,0,0,5
-2026-27,,4,x- Dalhousie,12,6,0,0,3
-2026-27,,5,x- UNB,12,5,0,0,5
-2026-27,,6,x- Moncton,12,5,0,0,7
-2026-27,,7,Acadia,12,4,0,0,6
-2026-27,,8,Memorial,12,3,0,0,7
-2026-27,,9,Saint Mary's,12,3,0,0,7
-2026-27,,10,Mount Allison,12,1,0,0,10
+season,group,position,team,played,wins,draws,losses,points,goals_for,goals_against
+2026-27,,1,xy- StFX,12,11,1,0,34,30,5
+2026-27,,2,xy- Cape Breton,12,8,1,3,25,33,11
+2026-27,,3,x- UPEI,12,7,0,5,21,20,20
+2026-27,,4,x- Dalhousie,12,6,3,3,21,24,14
+2026-27,,5,x- UNB,12,5,2,5,17,21,25
+2026-27,,6,x- Moncton,12,5,0,7,15,18,22
+2026-27,,7,Acadia,12,4,2,6,14,19,21
+2026-27,,8,Memorial,12,3,2,7,11,14,23
+2026-27,,9,Saint Mary's,12,3,2,7,11,17,26
+2026-27,,10,Mount Allison,12,1,1,10,4,12,41

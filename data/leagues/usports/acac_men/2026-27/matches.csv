@@ -1,0 +1,100 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2026-27,2026-08-08,CUE,BTB Boys 2008,0,1,Final,non-conference
+2026-27,2026-08-08,RDP,TKU,0,4,Final,non-conference
+2026-27,2026-08-11,TKU,Douglas College,0,3,Final,non-conference
+2026-27,2026-08-12,RDP,OC,1,0,Final,non-conference
+2026-27,2026-08-12,NAIT,Douglas,2,3,Final,non-conference
+2026-27,2026-08-14,TKU,Canadian Mennonite University,0,2,Final,non-conference
+2026-27,2026-08-14,NAIT,St. Boniface,2,0,Final,non-conference
+2026-27,2026-08-15,TKU,St. Boniface,3,0,Final,non-conference
+2026-27,2026-08-15,NAIT,Canadian Mennonite University,2,2,Final,non-conference
+2026-27,2026-08-15,RDP,KC,2,0,Final,non-conference
+2026-27,2026-08-16,LAKE,Canadian Mennonite University,2,1,Final,non-conference
+2026-27,2026-08-16,AMB,KC,1,2,Final,non-conference
+2026-27,2026-08-16,Portage,St. Boniface,2,2,Final,non-conference
+2026-27,2026-08-18,Portage,LPK,2,4,Final,non-conference
+2026-27,2026-08-19,LPK,KC,2,2,Final,non-conference
+2026-27,2026-08-20,TKU,LPK,0,0,Final,non-conference
+2026-27,2026-08-21,RDP,NWP,0,0,Final,non-conference
+2026-27,2026-08-21,Portage,LAKE,5,0,Final,non-conference
+2026-27,2026-08-22,KC,OC,3,1,Final,non-conference
+2026-27,2026-08-22,TKU,University of Northern British Columbia,1,0,Final,non-conference
+2026-27,2026-08-22,AMB,NWP,0,0,Final,non-conference
+2026-27,2026-08-22,University of Lethbridge Pronghorns,LPK,4,1,Final,non-conference
+2026-27,2026-08-22,CUE,MHC,3,0,Final,non-conference
+2026-27,2026-08-23,CUE,MHC,3,1,Final,non-conference
+2026-27,2026-08-23,SAIT,TKU,0,0,Final,non-conference
+2026-27,2026-08-24,OC,Providence University College,3,3,Final,non-conference
+2026-27,2026-08-26,SAIT,Providence University College,6,0,Final,non-conference
+2026-27,2026-08-29,SAIT,RDP,2,1,Final,conference
+2026-27,2026-08-29,LAKE,TKU,2,5,Final,conference
+2026-27,2026-08-29,NAIT,Portage,3,0,Final,conference
+2026-27,2026-08-29,LPK,AMB,4,0,Final,conference
+2026-27,2026-08-29,CUE,KC,2,0,Final,conference
+2026-27,2026-08-30,LAKE,NAIT,0,5,Final,conference
+2026-27,2026-08-30,AMB,OC,3,1,Final,conference
+2026-27,2026-08-30,TKU,KC,2,1,Final,conference
+2026-27,2026-08-30,Portage,CUE,1,5,Final,conference
+2026-27,2026-08-30,LPK,MHC,2,1,Final,conference
+2026-27,2026-09-05,AMB,RDP,0,3,Final,conference
+2026-27,2026-09-11,Portage,LAKE,1,0,Final,conference
+2026-27,2026-09-12,RDP,OC,7,1,Final,conference
+2026-27,2026-09-12,TKU,CUE,2,1,Final,conference
+2026-27,2026-09-12,NAIT,NWP,5,1,Final,conference
+2026-27,2026-09-12,MHC,SAIT,0,3,Final,conference
+2026-27,2026-09-13,SAIT,LPK,3,0,Final,conference
+2026-27,2026-09-13,NAIT,NWP,4,0,Final,conference
+2026-27,2026-09-13,AMB,MHC,3,0,Final,conference
+2026-27,2026-09-13,KC,Portage,2,1,Final,conference
+2026-27,2026-09-19,AMB,SAIT,1,0,Final,conference
+2026-27,2026-09-19,LAKE,KC,0,2,Final,conference
+2026-27,2026-09-19,TKU,Portage,2,1,Final,conference
+2026-27,2026-09-19,LPK,RDP,0,1,Final,conference
+2026-27,2026-09-19,MHC,OC,6,0,Final,conference
+2026-27,2026-09-19,NWP,CUE,1,3,Final,conference
+2026-27,2026-09-20,NWP,CUE,0,2,Final,conference
+2026-27,2026-09-20,NAIT,TKU,0,1,Final,conference
+2026-27,2026-09-20,MHC,RDP,1,1,Final,conference
+2026-27,2026-09-20,LAKE,KC,0,3,Final,conference
+2026-27,2026-09-20,LPK,OC,4,0,Final,conference
+2026-27,2026-09-26,MHC,LPK,0,4,Final,conference
+2026-27,2026-09-26,SAIT,OC,5,0,Final,conference
+2026-27,2026-09-26,TKU,LAKE,3,0,Final,conference
+2026-27,2026-09-26,KC,NAIT,0,1,Final,conference
+2026-27,2026-09-26,Portage,NWP,3,1,Final,conference
+2026-27,2026-09-27,RDP,SAIT,0,4,Final,conference
+2026-27,2026-09-27,KC,NAIT,0,5,Final,conference
+2026-27,2026-09-27,Portage,NWP,5,1,Final,conference
+2026-27,2026-09-27,OC,AMB,2,3,Final,conference
+2026-27,2026-09-27,LAKE,CUE,0,1,Final,conference
+2026-27,2026-10-02,Portage,KC,2,3,Final,conference
+2026-27,2026-10-03,OC,RDP,1,8,Final,conference
+2026-27,2026-10-03,CUE,NAIT,2,0,Final,conference
+2026-27,2026-10-03,NWP,TKU,0,8,Final,conference
+2026-27,2026-10-04,LPK,SAIT,2,1,Final,conference
+2026-27,2026-10-04,NWP,TKU,0,6,Final,conference
+2026-27,2026-10-04,NAIT,LAKE,3,4,Final,conference
+2026-27,2026-10-04,CUE,Portage,1,0,Final,conference
+2026-27,2026-10-04,MHC,AMB,5,0,Final,conference
+2026-27,2026-10-10,RDP,AMB,0,1,Final,conference
+2026-27,2026-10-10,OC,SAIT,0,4,Final,conference
+2026-27,2026-10-10,Portage,NAIT,0,3,Final,conference
+2026-27,2026-10-10,NWP,LAKE,3,5,Final,conference
+2026-27,2026-10-10,TKU,KC,1,1,Final,conference
+2026-27,2026-10-11,TKU,NAIT,0,1,Final,conference
+2026-27,2026-10-11,CUE,KC,1,0,Final,conference
+2026-27,2026-10-11,NWP,LAKE,0,1,Final,conference
+2026-27,2026-10-11,SAIT,MHC,0,4,Final,conference
+2026-27,2026-10-11,AMB,LPK,0,1,Final,conference
+2026-27,2026-10-17,NAIT,CUE,2,2,Final,conference
+2026-27,2026-10-17,LAKE,Portage,1,2,Final,conference
+2026-27,2026-10-17,OC,LPK,0,2,Final,conference
+2026-27,2026-10-18,RDP,MHC,0,1,Final,conference
+2026-27,2026-10-18,CUE,TKU,0,0,Final,conference
+2026-27,2026-10-24,RDP,LPK,1,0,Final,conference
+2026-27,2026-10-24,CUE,LAKE,1,0,Final,conference
+2026-27,2026-10-24,SAIT,AMB,1,0,Final,conference
+2026-27,2026-10-24,Portage,TKU,0,4,Final,conference
+2026-27,2026-10-24,KC,NWP,,,Cancelled,conference
+2026-27,2026-10-24,OC,MHC,0,4,Final,conference
+2026-27,2026-10-25,KC,NWP,,,Cancelled,conference

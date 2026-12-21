@@ -1,0 +1,43 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2025-26,2025-09-06,Dal Rams,UKC,0,1,Final,conference
+2025-26,2025-09-06,Holland,MSVU,1,2,Final,conference
+2025-26,2025-09-06,Crandall,STU,1,5,Final,conference
+2025-26,2025-09-07,MSVU,Dal Rams,5,0,Final,conference
+2025-26,2025-09-07,Holland,UKC,1,0,Final,conference
+2025-26,2025-09-07,Crandall,UNBSJ,1,2,Final,conference
+2025-26,2025-09-13,STU,Holland,0,3,Final,conference
+2025-26,2025-09-13,UNBSJ,Dal Rams,2,1,Final,conference
+2025-26,2025-09-13,Crandall,MSVU,0,7,Final,conference
+2025-26,2025-09-14,STU,Dal Rams,3,0,Final,conference
+2025-26,2025-09-14,UNBSJ,Holland,0,1,Final,conference
+2025-26,2025-09-14,Crandall,UKC,0,2,Final,conference
+2025-26,2025-09-20,MSVU,STU,1,1,Final,conference
+2025-26,2025-09-20,UKC,UNBSJ,2,1,Final,conference
+2025-26,2025-09-20,Dal Rams,Holland,2,3,Final,conference
+2025-26,2025-09-21,MSVU,UNBSJ,2,0,Final,conference
+2025-26,2025-09-21,UKC,STU,0,1,Final,conference
+2025-26,2025-09-21,Holland,Crandall,4,0,Final,conference
+2025-26,2025-09-26,Dal Rams,MSVU,0,3,Final,conference
+2025-26,2025-09-27,UKC,Holland,0,1,Final,conference
+2025-26,2025-09-27,UNBSJ,Crandall,4,0,Final,conference
+2025-26,2025-09-28,STU,Crandall,1,0,Final,conference
+2025-26,2025-09-28,UKC,Dal Rams,2,0,Final,conference
+2025-26,2025-09-28,MSVU,Holland,1,1,Final,conference
+2025-26,2025-10-03,UKC,MSVU,1,2,Final,conference
+2025-26,2025-10-04,Holland,UNBSJ,3,1,Final,conference
+2025-26,2025-10-04,Dal Rams,STU,1,4,Final,conference
+2025-26,2025-10-04,UKC,Crandall,3,0,Final,conference
+2025-26,2025-10-05,Holland,STU,4,0,Final,conference
+2025-26,2025-10-05,Dal Rams,UNBSJ,1,2,Final,conference
+2025-26,2025-10-05,MSVU,Crandall,6,0,Final,conference
+2025-26,2025-10-08,STU,UNBSJ,1,1,Final,conference
+2025-26,2025-10-09,MSVU,UKC,1,0,Final,conference
+2025-26,2025-10-09,Dal Rams,Crandall,3,1,Final,conference
+2025-26,2025-10-09,UNBSJ,STU,3,2,Final,conference
+2025-26,2025-10-10,Dal Rams,Crandall,2,1,Final,conference
+2025-26,2025-10-18,STU,UKC,2,3,Final,conference
+2025-26,2025-10-18,UNBSJ,MSVU,2,0,Final,conference
+2025-26,2025-10-18,Crandall,Holland,0,6,Final,conference
+2025-26,2025-10-19,UNBSJ,UKC,0,1,Final,conference
+2025-26,2025-10-19,STU,MSVU,1,3,Final,conference
+2025-26,2025-10-19,Holland,Dal Rams,5,0,Final,conference

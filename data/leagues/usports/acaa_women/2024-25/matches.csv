@@ -1,0 +1,44 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-08-29,UNBSJ,STU,3,1,Final,non-conference
+2024-25,2024-09-07,UNBSJ,MSVU,1,1,Final,conference
+2024-25,2024-09-07,Crandall,Holland,0,4,Final,conference
+2024-25,2024-09-07,STU,UKC,1,1,Final,conference
+2024-25,2024-09-08,Holland,Dal Rams,6,0,Final,conference
+2024-25,2024-09-08,STU,MSVU,1,1,Final,conference
+2024-25,2024-09-08,UNBSJ,UKC,0,1,Final,conference
+2024-25,2024-09-11,Crandall,Dal Rams,2,1,Final,conference
+2024-25,2024-09-11,MSVU,UKC,2,0,Final,conference
+2024-25,2024-09-14,Dal Rams,STU,5,4,Final,conference
+2024-25,2024-09-14,Holland,UNBSJ,1,1,Final,conference
+2024-25,2024-09-14,UKC,Crandall,7,1,Final,conference
+2024-25,2024-09-15,Holland,STU,2,3,Final,conference
+2024-25,2024-09-15,Dal Rams,UNBSJ,1,2,Final,conference
+2024-25,2024-09-15,MSVU,Crandall,10,0,Final,conference
+2024-25,2024-09-18,UNBSJ,STU,1,0,Final,conference
+2024-25,2024-09-21,UKC,Holland,0,0,Final,conference
+2024-25,2024-09-21,UNBSJ,Crandall,1,0,Final,conference
+2024-25,2024-09-21,Dal Rams,MSVU,1,8,Final,conference
+2024-25,2024-09-22,UKC,Dal Rams,3,0,Final,conference
+2024-25,2024-09-22,MSVU,Holland,2,2,Final,conference
+2024-25,2024-09-22,STU,Crandall,3,0,Final,conference
+2024-25,2024-09-28,UKC,UNBSJ,0,0,Final,conference
+2024-25,2024-09-28,Dal Rams,Holland,1,5,Final,conference
+2024-25,2024-09-28,MSVU,STU,3,2,Final,conference
+2024-25,2024-09-29,UKC,STU,1,1,Final,conference
+2024-25,2024-09-29,Holland,Crandall,3,1,Final,conference
+2024-25,2024-09-29,MSVU,UNBSJ,1,0,Final,conference
+2024-25,2024-10-05,STU,Holland,0,4,Final,conference
+2024-25,2024-10-05,Crandall,MSVU,0,5,Final,conference
+2024-25,2024-10-05,UNBSJ,Dal Rams,8,0,Final,conference
+2024-25,2024-10-06,STU,Dal Rams,7,0,Final,conference
+2024-25,2024-10-06,UNBSJ,Holland,1,1,Final,conference
+2024-25,2024-10-06,Crandall,UKC,0,0,Final,conference
+2024-25,2024-10-10,Dal Rams,Crandall,3,1,Final,conference
+2024-25,2024-10-10,UKC,MSVU,0,0,Final,conference
+2024-25,2024-10-10,STU,UNBSJ,1,1,Final,conference
+2024-25,2024-10-19,Holland,MSVU,0,2,Final,conference
+2024-25,2024-10-19,Dal Rams,UKC,0,4,Final,conference
+2024-25,2024-10-19,Crandall,STU,3,4,Final,conference
+2024-25,2024-10-20,Holland,UKC,0,1,Final,conference
+2024-25,2024-10-20,Crandall,UNBSJ,4,1,Final,conference
+2024-25,2024-10-20,MSVU,Dal Rams,5,0,Final,conference

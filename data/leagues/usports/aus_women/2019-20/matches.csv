@@ -1,0 +1,84 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2019-20,2019-08-18,Dalhousie,McGill,0,2,Final,non-conference
+2019-20,2019-08-19,Acadia,McGill,1,3,Final,non-conference
+2019-20,2019-08-20,Concordia,Moncton,4,2,Final,non-conference
+2019-20,2019-08-21,Univ. of Maine-Fort Kent,Moncton,0,2,Final,non-conference
+2019-20,2019-08-21,Acadia,Bishop's,0,0,Final,non-conference
+2019-20,2019-08-21,Carleton,UNB,2,2,Final,non-conference
+2019-20,2019-08-22,Ottawa,UNB,5,1,Final,non-conference
+2019-20,2019-08-23,Dalhousie,Saint Mary's,6,0,Final,non-conference
+2019-20,2019-08-23,Memorial,Bishop's,4,2,Final,non-conference
+2019-20,2019-08-24,StFX,Bishop's,0,1,Final,non-conference
+2019-20,2019-08-24,Acadia,Memorial,0,0,Final,non-conference
+2019-20,2019-08-24,Dalhousie,UPEI,3,0,Final,non-conference
+2019-20,2019-08-25,StFX,Memorial,1,0,Final,non-conference
+2019-20,2019-08-25,Moncton,Mount Allison,1,2,Final,non-conference
+2019-20,2019-08-25,Saint Mary's,UPEI,1,0,Final,non-conference
+2019-20,2019-08-27,Acadia,Dalhousie,0,2,Final,non-conference
+2019-20,2019-08-28,Saint Mary's,MSVU (ACAA),3,1,Final,non-conference
+2019-20,2019-08-29,Univ. of Maine-Fort Kent,UNB,0,10,Final,non-conference
+2019-20,2019-08-29,Holland College (ACAA),Moncton,,,5:00 PM ADT,non-conference
+2019-20,2019-08-30,Saint Mary's,Mount Allison,1,1,Final,non-conference
+2019-20,2019-08-30,UPEI,Moncton,2,0,Final,non-conference
+2019-20,2019-08-31,StFX,Dalhousie,1,1,Final,non-conference
+2019-20,2019-08-31,UPEI,Mount Allison,0,2,Final,non-conference
+2019-20,2019-09-06,StFX,UPEI,2,0,Final,conference
+2019-20,2019-09-06,Acadia,Mount Allison,4,0,Final,conference
+2019-20,2019-09-06,Moncton,Dalhousie,0,4,Final,conference
+2019-20,2019-09-06,Cape Breton,UNB,2,0,Final,conference
+2019-20,2019-09-07,Memorial,Saint Mary's,6,0,Final,conference
+2019-20,2019-09-08,Memorial,Saint Mary's,5,1,Final,conference
+2019-20,2019-09-08,Mount Allison,Moncton,0,2,Final,conference
+2019-20,2019-09-08,StFX,UNB,1,0,Final,conference
+2019-20,2019-09-08,Cape Breton,UPEI,4,0,Final,conference
+2019-20,2019-09-13,UPEI,Acadia,0,2,Final,conference
+2019-20,2019-09-14,UNB,Memorial,1,0,Final,conference
+2019-20,2019-09-14,Dalhousie,Cape Breton,0,2,Final,conference
+2019-20,2019-09-14,Saint Mary's,Mount Allison,2,1,Final,conference
+2019-20,2019-09-15,Acadia,Saint Mary's,5,0,Final,conference
+2019-20,2019-09-15,Moncton,Memorial,0,0,Final,conference
+2019-20,2019-09-15,Dalhousie,StFX,1,2,Final,conference
+2019-20,2019-09-15,Mount Allison,Cape Breton,0,5,Final,conference
+2019-20,2019-09-15,UNB,UPEI,4,1,Final,conference
+2019-20,2019-09-20,Saint Mary's,Cape Breton,0,3,Final,conference
+2019-20,2019-09-20,Acadia,Dalhousie,1,0,Final,conference
+2019-20,2019-09-21,UPEI,Memorial,1,3,Final,conference
+2019-20,2019-09-21,Mount Allison,StFX,0,0,Final,conference
+2019-20,2019-09-22,Mount Allison,Memorial,0,2,Final,conference
+2019-20,2019-09-22,UPEI,Moncton,1,2,Final,conference
+2019-20,2019-09-22,Acadia,Cape Breton,2,1,Final,conference
+2019-20,2019-09-22,UNB,StFX,3,3,Final,conference
+2019-20,2019-09-22,Saint Mary's,Dalhousie,0,5,Final,conference
+2019-20,2019-09-27,Dalhousie,UNB,2,1,Final,conference
+2019-20,2019-09-27,StFX,Saint Mary's,5,0,Final,conference
+2019-20,2019-09-27,Mount Allison,UPEI,0,2,Final,conference
+2019-20,2019-09-28,Memorial,Acadia,0,2,Final,conference
+2019-20,2019-09-28,Cape Breton,Moncton,6,1,Final,conference
+2019-20,2019-09-28,Saint Mary's,UNB,0,3,Final,conference
+2019-20,2019-09-29,Memorial,Acadia,0,0,Final,conference
+2019-20,2019-09-29,StFX,Moncton,0,0,Final,conference
+2019-20,2019-09-29,UPEI,Dalhousie,0,1,Final,conference
+2019-20,2019-10-03,Dalhousie,Saint Mary's,5,0,Final,conference
+2019-20,2019-10-05,Moncton,UPEI,1,3,Final,conference
+2019-20,2019-10-05,UNB,Acadia,1,2,Final,conference
+2019-20,2019-10-05,Cape Breton,Mount Allison,5,0,Final,conference
+2019-20,2019-10-06,StFX,Mount Allison,5,0,Final,conference
+2019-20,2019-10-06,UPEI,UNB,1,2,Final,conference
+2019-20,2019-10-09,Dalhousie,Acadia,1,1,Final,conference
+2019-20,2019-10-10,Moncton,StFX,0,2,Final,conference
+2019-20,2019-10-18,Cape Breton,StFX,2,3,Final,conference
+2019-20,2019-10-18,Acadia,Saint Mary's,4,1,Final,conference
+2019-20,2019-10-18,Mount Allison,UNB,0,6,Final,conference
+2019-20,2019-10-19,Moncton,Acadia,1,4,Final,conference
+2019-20,2019-10-19,Cape Breton,Memorial,2,1,Final,conference
+2019-20,2019-10-19,Saint Mary's,UPEI,1,2,Final,conference
+2019-20,2019-10-20,UNB,Moncton,3,2,Final,conference
+2019-20,2019-10-20,Dalhousie,Mount Allison,3,0,Final,conference
+2019-20,2019-10-20,StFX,Memorial,2,2,Final,conference
+2019-20,2019-10-25,Memorial,Dalhousie,1,1,Final,conference
+2019-20,2019-10-25,UNB,Cape Breton,1,1,Final,conference
+2019-20,2019-10-25,Saint Mary's,Moncton,2,1,Final,conference
+2019-20,2019-10-25,Acadia,StFX,0,0,Final,conference
+2019-20,2019-10-26,Memorial,Dalhousie,0,0,Final,conference
+2019-20,2019-10-26,UPEI,Mount Allison,0,1,Final,conference
+2019-20,2019-10-26,Moncton,Cape Breton,1,4,Final,conference

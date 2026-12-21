@@ -1,0 +1,126 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2023-24,2023-08-04,MacEwan,Manitoba,4,0,Final ~ Region,non-conference
+2023-24,2023-08-04,Regina,Winnipeg,3,1,Final,non-conference
+2023-24,2023-08-05,Regina,Winnipeg,0,0,Final,non-conference
+2023-24,2023-08-05,MacEwan,Manitoba,1,2,Final ~ Region,non-conference
+2023-24,2023-08-06,Alberta,Manitoba,4,2,Final,non-conference
+2023-24,2023-08-09,MacEwan,UNBC,6,1,Final ~ Region,non-conference
+2023-24,2023-08-10,MacEwan,UNBC,3,1,Final ~ Region,non-conference
+2023-24,2023-08-10,Lethbridge,Regina,1,3,Final,non-conference
+2023-24,2023-08-11,Lethbridge,Regina,0,4,Final,non-conference
+2023-24,2023-08-12,MacEwan,Concordia Edmonton,3,1,Final ~ Region,non-conference
+2023-24,2023-08-18,Mount Royal,Regina,3,1,Final,non-conference
+2023-24,2023-08-19,Calgary,Regina,2,2,Final,non-conference
+2023-24,2023-08-21,MacEwan,NAIT,5,0,Final ~ Region,non-conference
+2023-24,2023-08-25,MacEwan,Regina,3,2,Final,conference
+2023-24,2023-08-25,Thompson Rivers,Mount Royal,3,1,Final,conference
+2023-24,2023-08-25,UBC Okanagan,Victoria,2,1,Final,conference
+2023-24,2023-08-25,UNBC,Trinity Western,0,4,Final,conference
+2023-24,2023-08-25,UBC,UFV,1,0,Final,conference
+2023-24,2023-08-26,MacEwan,Saskatchewan,2,1,Final,conference
+2023-24,2023-08-26,Alberta,Regina,1,1,Final,conference
+2023-24,2023-08-26,Calgary,Manitoba,4,0,Final - Weather Delay,conference
+2023-24,2023-08-26,Lethbridge,Winnipeg,3,2,Final,conference
+2023-24,2023-08-26,Thompson Rivers,Victoria,1,6,Final,conference
+2023-24,2023-08-26,UBC Okanagan,Mount Royal,1,1,Final,conference
+2023-24,2023-08-27,Lethbridge,Manitoba,1,2,Final,conference
+2023-24,2023-08-27,Alberta,Saskatchewan,1,3,Final,conference
+2023-24,2023-08-27,Calgary,Winnipeg,3,0,Final,conference
+2023-24,2023-08-27,UBC,Trinity Western,1,0,Final,conference
+2023-24,2023-08-27,UNBC,UFV,1,3,Final,conference
+2023-24,2023-09-02,Manitoba,Alberta,1,2,Final,conference
+2023-24,2023-09-02,Winnipeg,MacEwan,0,2,Final,conference
+2023-24,2023-09-02,Victoria,Mount Royal,4,1,Final,conference
+2023-24,2023-09-02,UBC Okanagan,Thompson Rivers,1,0,Final,conference
+2023-24,2023-09-02,Lethbridge,Calgary,1,3,Final,conference
+2023-24,2023-09-02,Trinity Western,UFV,1,1,Final,conference
+2023-24,2023-09-03,Winnipeg,Alberta,1,1,Final,conference
+2023-24,2023-09-03,Manitoba,MacEwan,1,2,Final,conference
+2023-24,2023-09-08,Mount Royal,UFV,0,2,Final,conference
+2023-24,2023-09-08,Victoria,Trinity Western,1,4,Final,conference
+2023-24,2023-09-08,UBC Okanagan,UBC,2,3,Final,conference
+2023-24,2023-09-08,Thompson Rivers,UNBC,3,0,Final,conference
+2023-24,2023-09-09,Regina,Winnipeg,1,1,Final,conference
+2023-24,2023-09-09,MacEwan,Lethbridge,4,0,Final,conference
+2023-24,2023-09-09,Alberta,Calgary,0,1,Final,conference
+2023-24,2023-09-09,Saskatchewan,Manitoba,1,0,Final,conference
+2023-24,2023-09-09,Thompson Rivers,UBC,0,3,Final,conference
+2023-24,2023-09-09,UBC Okanagan,UNBC,8,1,Final,conference
+2023-24,2023-09-10,Regina,Manitoba,3,1,Final,conference
+2023-24,2023-09-10,MacEwan,Calgary,1,0,Final,conference
+2023-24,2023-09-10,Alberta,Lethbridge,5,1,Final,conference
+2023-24,2023-09-10,Mount Royal,Trinity Western,1,1,Final,conference
+2023-24,2023-09-10,Victoria,UFV,0,1,Final,conference
+2023-24,2023-09-10,Saskatchewan,Winnipeg,5,0,Final - Weather Delay,conference
+2023-24,2023-09-15,Manitoba,UNBC,3,0,Final,conference
+2023-24,2023-09-15,Winnipeg,UBC,0,10,Final,conference
+2023-24,2023-09-16,Saskatchewan,Thompson Rivers,2,1,Final,conference
+2023-24,2023-09-16,Regina,UBC Okanagan,1,1,Final,conference
+2023-24,2023-09-16,Alberta,Victoria,1,1,Final,conference
+2023-24,2023-09-16,Calgary,Trinity Western,3,3,Final,conference
+2023-24,2023-09-16,Lethbridge,UFV,0,2,Final,conference
+2023-24,2023-09-16,Manitoba,UBC,0,2,Final,conference
+2023-24,2023-09-16,Winnipeg,UNBC,0,0,Final,conference
+2023-24,2023-09-17,Saskatchewan,UBC Okanagan,2,3,Final,conference
+2023-24,2023-09-17,Regina,Thompson Rivers,1,1,Final,conference
+2023-24,2023-09-17,Calgary,UFV,0,0,Final,conference
+2023-24,2023-09-17,Alberta,Mount Royal,1,2,Final,conference
+2023-24,2023-09-17,Lethbridge,Trinity Western,0,2,Final,conference
+2023-24,2023-09-17,MacEwan,Victoria,1,1,Final,conference
+2023-24,2023-09-22,Mount Royal,Winnipeg,1,1,Final,conference
+2023-24,2023-09-22,UBC,MacEwan,2,0,Final,conference
+2023-24,2023-09-22,Victoria,Manitoba,2,0,Final,conference
+2023-24,2023-09-22,Trinity Western,Regina,4,0,Final,conference
+2023-24,2023-09-22,UFV,Saskatchewan,0,3,Final,conference
+2023-24,2023-09-22,UNBC,Alberta,0,3,Final,conference
+2023-24,2023-09-22,Thompson Rivers,Lethbridge,4,2,Final,conference
+2023-24,2023-09-22,UBC Okanagan,Calgary,0,3,Final,conference
+2023-24,2023-09-23,Trinity Western,Saskatchewan,3,0,Final,conference
+2023-24,2023-09-23,UBC Okanagan,Lethbridge,5,1,Final,conference
+2023-24,2023-09-23,Thompson Rivers,Calgary,2,1,Final,conference
+2023-24,2023-09-24,UFV,Regina,3,2,Final,conference
+2023-24,2023-09-24,Mount Royal,Manitoba,3,1,Final,conference
+2023-24,2023-09-24,UBC,Alberta,5,0,Final,conference
+2023-24,2023-09-24,Victoria,Winnipeg,5,0,Final,conference
+2023-24,2023-09-24,UNBC,MacEwan,0,1,Final,conference
+2023-24,2023-09-29,Mount Royal,UBC,0,1,Final,conference
+2023-24,2023-09-29,Victoria,UNBC,1,0,Final,conference
+2023-24,2023-09-29,Trinity Western,UBC Okanagan,3,0,Final,conference
+2023-24,2023-09-29,UFV,Thompson Rivers,1,1,Final,conference
+2023-24,2023-09-30,Regina,Calgary,0,2,Final,conference
+2023-24,2023-09-30,Alberta,MacEwan,2,0,Final,conference
+2023-24,2023-09-30,Saskatchewan,Lethbridge,1,0,Final,conference
+2023-24,2023-09-30,Trinity Western,Thompson Rivers,4,0,Final,conference
+2023-24,2023-10-01,Regina,Lethbridge,2,1,Final,conference
+2023-24,2023-10-01,Mount Royal,UNBC,2,0,Final,conference
+2023-24,2023-10-01,Saskatchewan,Calgary,0,0,Final,conference
+2023-24,2023-10-01,Victoria,UBC,2,0,Final,conference
+2023-24,2023-10-01,UFV,UBC Okanagan,1,2,Final,conference
+2023-24,2023-10-01,MacEwan,Alberta,2,1,Final,conference
+2023-24,2023-10-06,UBC,UNBC,6,0,Final,conference
+2023-24,2023-10-06,Thompson Rivers,UBC Okanagan,0,1,Final,conference
+2023-24,2023-10-06,Regina,Saskatchewan,0,1,Final,conference
+2023-24,2023-10-07,Manitoba,Winnipeg,1,0,Final,conference
+2023-24,2023-10-07,Calgary,Lethbridge,4,1,Final,conference
+2023-24,2023-10-07,Mount Royal,Victoria,2,0,Final,conference
+2023-24,2023-10-07,UBC,UNBC,6,0,Final,conference
+2023-24,2023-10-07,Saskatchewan,Regina,3,1,Final,conference
+2023-24,2023-10-08,MacEwan,Mount Royal,3,1,Final,conference
+2023-24,2023-10-08,Winnipeg,Manitoba,0,3,Final,conference
+2023-24,2023-10-08,UFV,Trinity Western,0,3,Final,conference
+2023-24,2023-10-13,UBC,Thompson Rivers,3,0,Final,conference
+2023-24,2023-10-13,UNBC,UBC Okanagan,1,3,Final,conference
+2023-24,2023-10-13,Trinity Western,Mount Royal,5,0,Final,conference
+2023-24,2023-10-13,UFV,Victoria,0,3,Final,conference
+2023-24,2023-10-14,Winnipeg,Saskatchewan,0,4,Final,conference
+2023-24,2023-10-14,Manitoba,Regina,4,4,Final,conference
+2023-24,2023-10-14,Calgary,MacEwan,1,1,Final,conference
+2023-24,2023-10-14,Lethbridge,Alberta,2,1,Final,conference
+2023-24,2023-10-14,Trinity Western,Victoria,0,1,Final,conference
+2023-24,2023-10-15,Manitoba,Saskatchewan,1,2,Final,conference
+2023-24,2023-10-15,Winnipeg,Regina,0,3,Final,conference
+2023-24,2023-10-15,Lethbridge,MacEwan,1,2,Final,conference
+2023-24,2023-10-15,Calgary,Alberta,3,0,Final,conference
+2023-24,2023-10-15,UNBC,Thompson Rivers,0,5,Final,conference
+2023-24,2023-10-15,UBC,UBC Okanagan,2,1,Final,conference
+2023-24,2023-10-15,UFV,Mount Royal,3,0,Final,conference

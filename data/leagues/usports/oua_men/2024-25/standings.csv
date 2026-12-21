@@ -1,19 +1,19 @@
-season,group,position,team,played,wins,draws,losses,points
-2024-25,East,1,Toronto,12,9,1,2,28
-2024-25,East,2,Toronto Metropolitan,12,8,3,1,27
-2024-25,East,3,Carleton,12,8,2,2,26
-2024-25,East,4,Nipissing,12,6,2,4,20
-2024-25,East,5,Ontario Tech,12,6,2,4,20
-2024-25,East,6,Laurentian,12,4,3,5,15
-2024-25,East,7,Queen's,12,3,3,6,12
-2024-25,East,8,Trent,12,2,0,10,6
-2024-25,East,9,RMC,12,0,0,12,0
-2024-25,West,1,York,12,8,3,1,27
-2024-25,West,2,McMaster,12,8,2,2,26
-2024-25,West,3,Western,12,6,4,2,22
-2024-25,West,4,Laurier,12,6,1,5,19
-2024-25,West,5,Guelph,12,5,4,3,19
-2024-25,West,6,Brock,12,5,2,5,17
-2024-25,West,7,Waterloo,12,3,2,7,11
-2024-25,West,8,Algoma,12,2,3,7,9
-2024-25,West,9,Windsor,12,0,1,11,1
+season,group,position,team,played,wins,draws,losses,points,goals_for,goals_against
+2024-25,East,1,Toronto,12,9,1,2,28,,
+2024-25,East,2,Toronto Metropolitan,12,8,3,1,27,,
+2024-25,East,3,Carleton,12,8,2,2,26,,
+2024-25,East,4,Nipissing,12,6,2,4,20,,
+2024-25,East,5,Ontario Tech,12,6,2,4,20,,
+2024-25,East,6,Laurentian,12,4,3,5,15,,
+2024-25,East,7,Queen's,12,3,3,6,12,,
+2024-25,East,8,Trent,12,2,0,10,6,,
+2024-25,East,9,RMC,12,0,0,12,0,,
+2024-25,West,1,York,12,8,3,1,27,,
+2024-25,West,2,McMaster,12,8,2,2,26,,
+2024-25,West,3,Western,12,6,4,2,22,,
+2024-25,West,4,Laurier,12,6,1,5,19,,
+2024-25,West,5,Guelph,12,5,4,3,19,,
+2024-25,West,6,Brock,12,5,2,5,17,,
+2024-25,West,7,Waterloo,12,3,2,7,11,,
+2024-25,West,8,Algoma,12,2,3,7,9,,
+2024-25,West,9,Windsor,12,0,1,11,1,,

@@ -1,0 +1,79 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2022-23,2022-08-24,Laval,Acadia,2,0,Final,non-conference
+2022-23,2022-08-25,McGill,Acadia,2,1,Final,non-conference
+2022-23,2022-08-26,StFX,Dalhousie,2,1,Final,non-conference
+2022-23,2022-08-26,Sherbrooke,UNB,2,1,Final,non-conference
+2022-23,2022-08-27,UPEI,Mount Allison,3,2,Final,non-conference
+2022-23,2022-08-27,Bishop's,UNB,3,1,Final,non-conference
+2022-23,2022-08-28,Moncton,Dieppe U17,1,1,Final,non-conference
+2022-23,2022-08-29,UPEI,StFX,1,4,Final,non-conference
+2022-23,2022-08-29,Acadia,Dalhousie,3,3,Final,non-conference
+2022-23,2022-09-02,Saint Mary's,Memorial,0,1,Final,non-conference
+2022-23,2022-09-02,Dalhousie,Mount Allison,2,0,Final,non-conference
+2022-23,2022-09-02,UNB,UNBSJ,9,0,Final,non-conference
+2022-23,2022-09-03,UPEI,Moncton,2,1,Final,non-conference
+2022-23,2022-09-03,Dalhousie,Memorial,0,0,Final,non-conference
+2022-23,2022-09-03,Saint Mary's,Mount Allison,1,0,Final,non-conference
+2022-23,2022-09-03,StFX,Cape Breton,1,1,Final,non-conference
+2022-23,2022-09-05,UPEI,Holland College,4,1,Final,non-conference
+2022-23,2022-09-07,Maine,UNB,2,0,Final,non-conference
+2022-23,2022-09-09,StFX,Acadia,2,5,Final,conference
+2022-23,2022-09-09,Saint Mary's,Mount Allison,1,0,Final,conference
+2022-23,2022-09-10,Cape Breton,UPEI,6,0,Final,conference
+2022-23,2022-09-10,Moncton,Memorial,0,4,Final,conference
+2022-23,2022-09-10,Dalhousie,Mount Allison,0,0,Final,conference
+2022-23,2022-09-11,Acadia,Memorial,1,0,Final,conference
+2022-23,2022-09-11,StFX,UPEI,3,1,Final,conference
+2022-23,2022-09-11,Cape Breton,Saint Mary's,4,0,Final,conference
+2022-23,2022-09-11,Moncton,UNB,0,3,Final,conference
+2022-23,2022-09-17,Memorial,Cape Breton,0,4,Final,conference
+2022-23,2022-09-17,Mount Allison,StFX,0,5,Final,conference
+2022-23,2022-09-17,Moncton,Acadia,0,2,Final,conference
+2022-23,2022-09-17,UPEI,Saint Mary's,0,0,Final,conference
+2022-23,2022-09-17,UNB,Dalhousie,0,1,Final,conference
+2022-23,2022-09-18,Memorial,Cape Breton,0,1,Final,conference
+2022-23,2022-09-18,UNB,Dalhousie,0,1,Final,conference
+2022-23,2022-09-18,UPEI,StFX,0,5,Final,conference
+2022-23,2022-09-18,Mount Allison,Saint Mary's,2,3,Final,conference
+2022-23,2022-09-23,Dalhousie,Memorial,0,0,Final,conference
+2022-23,2022-09-30,Mount Allison,Dalhousie,0,1,Final,conference
+2022-23,2022-09-30,Acadia,Cape Breton,0,1,Final,conference
+2022-23,2022-10-01,Memorial,StFX,0,3,Final,conference
+2022-23,2022-10-01,UNB,Saint Mary's,2,2,Final,conference
+2022-23,2022-10-02,Memorial,StFX,2,1,Final,conference
+2022-23,2022-10-02,UPEI,UNB,0,0,Final,conference
+2022-23,2022-10-02,Moncton,Saint Mary's,1,3,Final,conference
+2022-23,2022-10-02,Dalhousie,Acadia,2,1,Final,conference
+2022-23,2022-10-06,Acadia,UPEI,7,1,Final,conference
+2022-23,2022-10-06,Cape Breton,StFX,1,3,Final,conference
+2022-23,2022-10-06,UNB,Mount Allison,5,1,Final,conference
+2022-23,2022-10-07,Dalhousie,Moncton,6,0,Final,conference
+2022-23,2022-10-08,Mount Allison,Cape Breton,0,1,Final,conference
+2022-23,2022-10-08,UNB,Acadia,2,2,Final,conference
+2022-23,2022-10-08,Saint Mary's,Moncton,4,0,Final,conference
+2022-23,2022-10-14,Dalhousie,Saint Mary's,1,0,Final,conference
+2022-23,2022-10-14,Acadia,Mount Allison,3,0,Final,conference
+2022-23,2022-10-14,UPEI,Moncton,5,1,Final,conference
+2022-23,2022-10-14,StFX,Cape Breton,1,2,Final,conference
+2022-23,2022-10-15,UNB,Memorial,2,2,Final,conference
+2022-23,2022-10-16,Mount Allison,Memorial,2,0,Final,conference
+2022-23,2022-10-16,UPEI,Cape Breton,2,4,Final,conference
+2022-23,2022-10-16,Moncton,Dalhousie,0,5,Final,conference
+2022-23,2022-10-16,Saint Mary's,Acadia,0,5,Final,conference
+2022-23,2022-10-19,Saint Mary's,StFX,0,6,Final,conference
+2022-23,2022-10-21,Memorial,UPEI,1,0,Final,conference
+2022-23,2022-10-21,Saint Mary's,UNB,2,0,Final,conference
+2022-23,2022-10-21,Acadia,Moncton,7,1,Final,conference
+2022-23,2022-10-21,StFX,Dalhousie,0,0,Final,conference
+2022-23,2022-10-22,Memorial,UPEI,4,0,Final,conference
+2022-23,2022-10-22,Acadia,UNB,2,1,Final,conference
+2022-23,2022-10-22,Cape Breton,Dalhousie,1,2,Final,conference
+2022-23,2022-10-22,Moncton,Mount Allison,0,2,Final,conference
+2022-23,2022-10-26,UPEI,Mount Allison,0,0,Final,conference
+2022-23,2022-10-27,StFX,Moncton,7,0,Final,conference
+2022-23,2022-10-27,Cape Breton,UNB,3,2,Final,conference
+2022-23,2022-10-28,StFX,UNB,4,0,Final,conference
+2022-23,2022-10-28,Cape Breton,Moncton,4,1,Final,conference
+2022-23,2022-10-28,Mount Allison,Acadia,0,2,Final,conference
+2022-23,2022-10-29,Saint Mary's,Memorial,1,1,Final,conference
+2022-23,2022-10-29,Dalhousie,UPEI,1,1,Final,conference

@@ -1,0 +1,113 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2021-22,2021-08-20,MacEwan,Trinity Western,2,0,Final,non-conference
+2021-22,2021-08-21,Saskatchewan,Alberta,1,1,Final,non-conference
+2021-22,2021-08-21,UFV,UBC Okanagan,2,3,Final,non-conference
+2021-22,2021-08-22,Saskatchewan,Alberta,3,3,Final,non-conference
+2021-22,2021-08-24,Trinity Western,Seattle Pacific,1,4,Final ~ Region,non-conference
+2021-22,2021-08-27,MacEwan,Saskatchewan,3,2,Final,non-conference
+2021-22,2021-08-27,Calgary,UBC Okanagan,1,0,Final,non-conference
+2021-22,2021-08-27,Trinity Western,Western Washington,0,0,Final ~ Region,non-conference
+2021-22,2021-08-28,Manitoba,Winnipeg,0,0,Final,non-conference
+2021-22,2021-08-28,Alberta,UBC Okanagan,0,1,Final,non-conference
+2021-22,2021-08-29,MacEwan,UNBC,6,0,Final,non-conference
+2021-22,2021-08-29,MacEwan,UNBC,5,1,Final,non-conference
+2021-22,2021-09-01,MacEwan,UNBC,4,0,Final,non-conference
+2021-22,2021-09-03,UBC,UBC Okanagan,3,1,Final,non-conference
+2021-22,2021-09-04,MacEwan,Alberta,2,0,Final,conference
+2021-22,2021-09-04,Mount Royal,Calgary,0,3,Final,conference
+2021-22,2021-09-04,Regina,Brandon,7,0,Final,non-conference
+2021-22,2021-09-05,Regina,Brandon,2,0,Final,non-conference
+2021-22,2021-09-10,Manitoba,Regina,3,1,Final,conference
+2021-22,2021-09-10,Thompson Rivers,UBC,0,2,Final,conference
+2021-22,2021-09-10,Victoria,UNBC,3,1,Final,conference
+2021-22,2021-09-10,Trinity Western,UBC Okanagan,3,2,Final,conference
+2021-22,2021-09-11,Winnipeg,Saskatchewan,0,0,Final,conference
+2021-22,2021-09-11,Alberta,Calgary,1,2,Final,conference
+2021-22,2021-09-11,Mount Royal,Lethbridge,3,1,Final,conference
+2021-22,2021-09-11,Manitoba,Regina,0,1,Final,conference
+2021-22,2021-09-11,Trinity Western,UBC Okanagan,2,0,Final,conference
+2021-22,2021-09-11,Victoria,UNBC,5,0,Final,conference
+2021-22,2021-09-11,Thompson Rivers,UBC,0,3,Final,conference
+2021-22,2021-09-12,Winnipeg,Saskatchewan,0,4,Final,conference
+2021-22,2021-09-12,Alberta,Lethbridge,2,0,Final,conference
+2021-22,2021-09-12,MacEwan,Calgary,0,3,Final,conference
+2021-22,2021-09-17,UNBC,Trinity Western,0,6,Final,conference
+2021-22,2021-09-17,UFV,Victoria,0,0,Final,conference
+2021-22,2021-09-17,Saskatchewan,Manitoba,3,2,Final,conference
+2021-22,2021-09-18,Regina,Winnipeg,1,1,Final,conference
+2021-22,2021-09-18,Lethbridge,MacEwan,1,4,Final,conference
+2021-22,2021-09-18,Mount Royal,Alberta,0,2,Final,conference
+2021-22,2021-09-18,UBC Okanagan,Thompson Rivers,1,1,Final,conference
+2021-22,2021-09-18,UNBC,Trinity Western,0,5,Final,conference
+2021-22,2021-09-18,Saskatchewan,Manitoba,4,1,Final,conference
+2021-22,2021-09-19,Regina,Winnipeg,2,0,Final,conference
+2021-22,2021-09-19,Calgary,Lethbridge,4,0,Final,conference
+2021-22,2021-09-19,Mount Royal,MacEwan,0,2,Final,conference
+2021-22,2021-09-19,UBC Okanagan,Thompson Rivers,0,0,Final,conference
+2021-22,2021-09-19,UFV,Victoria,0,0,Final,conference
+2021-22,2021-09-23,Manitoba,Winnipeg,5,1,Final,conference
+2021-22,2021-09-24,Calgary,Mount Royal,1,2,Final,conference
+2021-22,2021-09-24,Victoria,Thompson Rivers,1,0,Final,conference
+2021-22,2021-09-24,Trinity Western,UFV,5,0,Final,conference
+2021-22,2021-09-24,UBC,UNBC,1,0,Final,conference
+2021-22,2021-09-24,Saskatchewan,Regina,0,2,Final,conference
+2021-22,2021-09-25,Winnipeg,Manitoba,0,1,Final,conference
+2021-22,2021-09-25,MacEwan,Alberta,1,0,Final,conference
+2021-22,2021-09-25,UBC,UNBC,3,0,Final,conference
+2021-22,2021-09-25,Calgary,Mount Royal,1,1,Final,conference
+2021-22,2021-09-25,Victoria,Thompson Rivers,2,0,Final,conference
+2021-22,2021-09-25,Trinity Western,UFV,1,0,Final,conference
+2021-22,2021-09-26,Regina,Saskatchewan,1,2,Final,conference
+2021-22,2021-09-26,MacEwan,Alberta,4,1,Final,conference
+2021-22,2021-10-01,Saskatchewan,Winnipeg,5,0,Final,conference
+2021-22,2021-10-01,UFV,UBC,0,2,Final,conference
+2021-22,2021-10-01,UNBC,UBC Okanagan,1,1,Final,conference
+2021-22,2021-10-01,Thompson Rivers,Trinity Western,1,4,Final,conference
+2021-22,2021-10-02,Regina,Manitoba,2,1,Final,conference
+2021-22,2021-10-02,Alberta,Mount Royal,4,0,Final,conference
+2021-22,2021-10-02,Lethbridge,Calgary,1,3,Final,conference
+2021-22,2021-10-02,Saskatchewan,Winnipeg,6,0,Final,conference
+2021-22,2021-10-02,Thompson Rivers,Trinity Western,1,3,Final,conference
+2021-22,2021-10-02,UNBC,UBC Okanagan,3,2,Final,conference
+2021-22,2021-10-03,Calgary,Lethbridge,5,0,Final,conference
+2021-22,2021-10-03,Regina,Manitoba,0,2,Final,conference
+2021-22,2021-10-03,Alberta,Mount Royal,2,3,Final,conference
+2021-22,2021-10-03,UFV,UBC,1,2,Final,conference
+2021-22,2021-10-08,Thompson Rivers,UFV,0,3,Final,conference
+2021-22,2021-10-08,Trinity Western,Victoria,3,0,Final,conference
+2021-22,2021-10-08,UBC,UBC Okanagan,3,0,Final,conference
+2021-22,2021-10-09,Lethbridge,Alberta,2,1,Final,conference
+2021-22,2021-10-09,Mount Royal,MacEwan,0,2,Final,conference
+2021-22,2021-10-09,Trinity Western,Victoria,1,0,Final,conference
+2021-22,2021-10-09,UBC,UBC Okanagan,4,0,Final,conference
+2021-22,2021-10-09,Thompson Rivers,UFV,1,3,Final,conference
+2021-22,2021-10-10,Lethbridge,Alberta,2,4,Final,conference
+2021-22,2021-10-10,Mount Royal,MacEwan,1,2,Final,conference
+2021-22,2021-10-15,UBC Okanagan,Victoria,1,0,Final,conference
+2021-22,2021-10-15,Manitoba,Saskatchewan,0,0,Final,conference
+2021-22,2021-10-15,UBC,Trinity Western,0,1,Final,conference
+2021-22,2021-10-15,UFV,UNBC,2,1,Final,conference
+2021-22,2021-10-16,Winnipeg,Regina,1,2,Final,conference
+2021-22,2021-10-16,Alberta,Calgary,2,3,Final,conference
+2021-22,2021-10-16,MacEwan,Lethbridge,8,0,Final,conference
+2021-22,2021-10-16,UBC Okanagan,Victoria,4,0,Final,conference
+2021-22,2021-10-16,Manitoba,Saskatchewan,1,1,Final,conference
+2021-22,2021-10-16,UBC,Trinity Western,0,0,Final,conference
+2021-22,2021-10-17,Winnipeg,Regina,0,4,Final,conference
+2021-22,2021-10-17,Alberta,Calgary,0,2,Final,conference
+2021-22,2021-10-17,MacEwan,Lethbridge,4,0,Final,conference
+2021-22,2021-10-17,UFV,UNBC,1,0,Final,conference
+2021-22,2021-10-21,Winnipeg,Manitoba,0,1,Final,conference
+2021-22,2021-10-22,UBC Okanagan,UFV,0,1,Final,conference
+2021-22,2021-10-22,Victoria,UBC,1,3,Final,conference
+2021-22,2021-10-22,Regina,Saskatchewan,1,2,Final,conference
+2021-22,2021-10-23,Calgary,MacEwan,4,0,Final,conference
+2021-22,2021-10-23,Lethbridge,Mount Royal,2,2,Final,conference
+2021-22,2021-10-23,Manitoba,Winnipeg,3,1,Final,conference
+2021-22,2021-10-23,UNBC,Thompson Rivers,0,0,Final,conference
+2021-22,2021-10-23,Victoria,UBC,1,1,Final,conference
+2021-22,2021-10-23,UBC Okanagan,UFV,0,1,Final,conference
+2021-22,2021-10-24,Calgary,MacEwan,0,3,Final,conference
+2021-22,2021-10-24,Saskatchewan,Regina,1,2,Final,conference
+2021-22,2021-10-24,Lethbridge,Mount Royal,2,1,Final,conference
+2021-22,2021-10-24,UNBC,Thompson Rivers,0,1,Final,conference

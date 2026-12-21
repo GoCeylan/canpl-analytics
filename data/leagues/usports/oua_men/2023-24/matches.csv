@@ -1,0 +1,124 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2023-24,2023-08-20,Concordia,Carleton,2,1,Final,non-conference
+2023-24,2023-08-20,Toronto,Western,2,2,Final,exhibition
+2023-24,2023-08-22,Algoma,George Brown College,1,0,Final,non-conference
+2023-24,2023-08-22,York,Toronto Metropolitan,0,1,Final,exhibition
+2023-24,2023-08-23,Queen's,Concordia,1,1,Final,non-conference
+2023-24,2023-08-23,McMaster,McGill,1,1,Final,non-conference
+2023-24,2023-08-23,Carleton,StFX,4,3,Final,non-conference
+2023-24,2023-08-24,Algoma,Humber College,,,4:00 PM EDT,non-conference
+2023-24,2023-08-24,Toronto,McMaster,1,1,Final,exhibition
+2023-24,2023-08-26,Laurier,Laurentian,2,1,Final,non-conference
+2023-24,2023-08-27,Laurier,Laurentian,3,0,Final,non-conference
+2023-24,2023-08-27,McGill,Queen's,3,0,Final,non-conference
+2023-24,2023-08-27,McMaster,Mohawk,4,2,Final,exhibition
+2023-24,2023-08-27,Waterloo,Burlington Soccer Club (League 1),4,4,Final,exhibition
+2023-24,2023-08-27,Waterloo,Conestoga College,4,0,Final,exhibition
+2023-24,2023-08-31,Queen's,Toronto,3,3,Final,conference
+2023-24,2023-09-01,Laurier,York,1,1,Final,conference
+2023-24,2023-09-01,Waterloo,McMaster,4,3,Final,conference
+2023-24,2023-09-02,Nipissing,Trent,1,0,Final,conference
+2023-24,2023-09-02,Laurentian,Toronto Metropolitan,3,0,Final,conference
+2023-24,2023-09-02,Algoma,Windsor,1,1,Final,conference
+2023-24,2023-09-02,RMC,Ontario Tech,1,3,Final,conference
+2023-24,2023-09-03,Nipissing,Toronto Metropolitan,3,0,Final,conference
+2023-24,2023-09-03,Algoma,Windsor,0,0,Final,conference
+2023-24,2023-09-03,McMaster,Waterloo,2,1,Final,conference
+2023-24,2023-09-03,York,Laurier,2,1,Final,conference
+2023-24,2023-09-03,Carleton,Toronto,2,1,Final,conference
+2023-24,2023-09-03,Queen's,Ontario Tech,2,2,Final,conference
+2023-24,2023-09-04,Western,Guelph,2,1,Final,conference
+2023-24,2023-09-07,York,Waterloo,3,1,Final,conference
+2023-24,2023-09-08,Queen's,Carleton,1,2,Final,conference
+2023-24,2023-09-08,Brock,McMaster,1,0,Final,conference
+2023-24,2023-09-09,Toronto Metropolitan,Nipissing,8,0,Final,conference
+2023-24,2023-09-09,Laurier,Algoma,2,0,Final,conference
+2023-24,2023-09-09,Windsor,York,1,1,Final,conference
+2023-24,2023-09-09,Ontario Tech,Laurentian,8,0,Final,conference
+2023-24,2023-09-09,Trent,RMC,2,0,Final,conference
+2023-24,2023-09-10,Toronto,Nipissing,1,0,Final,conference
+2023-24,2023-09-10,McMaster,Brock,1,0,Final,conference
+2023-24,2023-09-10,Trent,Laurentian,2,1,Final,conference
+2023-24,2023-09-10,Ontario Tech,RMC,8,0,Final,conference
+2023-24,2023-09-10,Laurier,Algoma,3,1,Final,conference
+2023-24,2023-09-10,Guelph,Western,0,0,Final,conference
+2023-24,2023-09-10,Carleton,Queen's,4,1,Final,conference
+2023-24,2023-09-15,Ontario Tech,Queen's,1,0,Final,conference
+2023-24,2023-09-15,Windsor,Western,0,3,Final,conference
+2023-24,2023-09-15,Waterloo,Guelph,1,5,Final,conference
+2023-24,2023-09-16,Carleton,Nipissing,4,0,Final,conference
+2023-24,2023-09-16,RMC,Laurentian,1,3,Final,conference
+2023-24,2023-09-16,Brock,Laurier,0,1,Final,conference
+2023-24,2023-09-16,Algoma,York,0,2,Final,conference
+2023-24,2023-09-16,Toronto Metropolitan,Toronto,1,0,Final,conference
+2023-24,2023-09-17,Carleton,Laurentian,5,1,Final,conference
+2023-24,2023-09-17,RMC,Nipissing,0,3,Final,conference
+2023-24,2023-09-17,Algoma,McMaster,2,3,Final,conference
+2023-24,2023-09-17,Laurier,Brock,0,1,Final,conference
+2023-24,2023-09-17,Trent,Queen's,3,5,Final,conference
+2023-24,2023-09-17,Guelph,Waterloo,5,1,Final,conference
+2023-24,2023-09-17,Western,Windsor,0,0,Final,conference
+2023-24,2023-09-22,York,Western,1,0,Final,conference
+2023-24,2023-09-22,Laurier,McMaster,0,1,Final,conference
+2023-24,2023-09-23,Laurentian,Carleton,1,5,Final,conference
+2023-24,2023-09-23,Nipissing,Ontario Tech,0,1,Final,conference
+2023-24,2023-09-23,Queen's,Toronto Metropolitan,3,0,Final,conference
+2023-24,2023-09-23,Algoma,Waterloo,1,1,Final,conference
+2023-24,2023-09-23,Brock,Guelph,2,1,Final,conference
+2023-24,2023-09-24,Laurentian,Ontario Tech,2,6,Final,conference
+2023-24,2023-09-24,Nipissing,Carleton,0,2,Final,conference
+2023-24,2023-09-24,RMC,Toronto Metropolitan,0,3,Final,conference
+2023-24,2023-09-24,Toronto,Trent,3,1,Final,conference
+2023-24,2023-09-24,Windsor,Brock,0,5,Final,conference
+2023-24,2023-09-24,Western,York,2,0,Final,conference
+2023-24,2023-09-24,McMaster,Laurier,1,0,Final,conference
+2023-24,2023-09-28,Ontario Tech,Toronto,2,2,Final,conference
+2023-24,2023-09-29,Carleton,RMC,7,0,Final,conference
+2023-24,2023-09-29,McMaster,York,0,1,Final,conference
+2023-24,2023-09-29,Western,Waterloo,1,1,Final,conference
+2023-24,2023-09-29,Guelph,Windsor,2,1,Final,conference
+2023-24,2023-09-30,Laurentian,Nipissing,1,1,Final,conference
+2023-24,2023-09-30,Brock,Algoma,2,0,Final,conference
+2023-24,2023-09-30,Trent,Toronto Metropolitan,0,2,Final,conference
+2023-24,2023-10-01,Ontario Tech,Trent,3,0,Final,conference
+2023-24,2023-10-01,RMC,Carleton,0,3,Final,conference
+2023-24,2023-10-01,Toronto,Queen's,1,4,Final,conference
+2023-24,2023-10-01,Windsor,Guelph,1,3,Final,conference
+2023-24,2023-10-01,Brock,Algoma,4,0,Final,conference
+2023-24,2023-10-01,Waterloo,Western,2,2,Final,conference
+2023-24,2023-10-01,York,McMaster,1,0,Final,conference
+2023-24,2023-10-05,Queen's,RMC,6,0,Final,conference
+2023-24,2023-10-05,Toronto,Ontario Tech,1,1,Final,conference
+2023-24,2023-10-06,Waterloo,Brock,2,4,Final,conference
+2023-24,2023-10-07,Toronto,Laurentian,2,1,Final,conference
+2023-24,2023-10-07,Trent,Nipissing,0,0,Final,conference
+2023-24,2023-10-07,Laurier,Western,1,4,Final,conference
+2023-24,2023-10-07,McMaster,Guelph,1,0,Final,conference
+2023-24,2023-10-07,Toronto Metropolitan,Ontario Tech,2,0,Final,conference
+2023-24,2023-10-08,Toronto Metropolitan,Laurentian,7,1,Final,conference
+2023-24,2023-10-11,Western,Brock,0,0,Final,conference
+2023-24,2023-10-13,York,Guelph,0,1,Final,conference
+2023-24,2023-10-13,Windsor,Waterloo,4,2,Final,conference
+2023-24,2023-10-14,Nipissing,Toronto,1,3,Final,conference
+2023-24,2023-10-14,Algoma,Western,0,0,Final,conference
+2023-24,2023-10-14,Queen's,Trent,3,2,Final - Weather Delay,conference
+2023-24,2023-10-15,Laurentian,Toronto,1,3,Final,conference
+2023-24,2023-10-15,Guelph,Laurier,0,2,Final,conference
+2023-24,2023-10-15,RMC,Trent,0,4,Final,conference
+2023-24,2023-10-15,Carleton,Toronto Metropolitan,2,2,Final,conference
+2023-24,2023-10-15,Waterloo,Windsor,5,1,Final,conference
+2023-24,2023-10-20,Waterloo,Laurier,1,0,Final,conference
+2023-24,2023-10-20,Guelph,Algoma,2,1,Final,conference
+2023-24,2023-10-20,Brock,York,2,2,Final,conference
+2023-24,2023-10-20,McMaster,Windsor,2,2,Final,conference
+2023-24,2023-10-21,Laurentian,Queen's,1,2,Final,conference
+2023-24,2023-10-21,Toronto Metropolitan,RMC,4,2,Final,conference
+2023-24,2023-10-21,Guelph,Algoma,3,0,Final,conference
+2023-24,2023-10-21,Trent,Carleton,1,2,Final,conference
+2023-24,2023-10-22,Nipissing,Queen's,0,3,Final,conference
+2023-24,2023-10-22,Toronto Metropolitan,Trent,5,1,Final,conference
+2023-24,2023-10-22,Western,McMaster,0,2,Final,conference
+2023-24,2023-10-22,York,Brock,2,1,Final,conference
+2023-24,2023-10-22,Ontario Tech,Carleton,1,0,Final,conference
+2023-24,2023-10-22,Windsor,Laurier,0,0,Final,conference
+2023-24,2023-10-22,Toronto,RMC,6,0,Final,conference

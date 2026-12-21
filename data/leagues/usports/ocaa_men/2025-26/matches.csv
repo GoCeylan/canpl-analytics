@@ -1,0 +1,91 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2025-26,2025-09-05,Seneca,George Brown,1,0,Final,conference
+2025-26,2025-09-05,St. Clair,Humber,2,4,Final,conference
+2025-26,2025-09-05,Cambrian,Lakehead University Orillia,7,1,Final,conference
+2025-26,2025-09-05,Fleming,St. Lawrence,0,9,Final,conference
+2025-26,2025-09-05,Niagara,Redeemer,2,2,Final,conference
+2025-26,2025-09-05,Durham,Algonquin,0,3,Final,conference
+2025-26,2025-09-06,Sheridan,Mohawk,1,0,Final,conference
+2025-26,2025-09-06,Fleming,Algonquin,0,15,Final,conference
+2025-26,2025-09-06,Fanshawe,Conestoga,0,3,Final,conference
+2025-26,2025-09-06,Lambton,Humber,0,10,Final,conference
+2025-26,2025-09-07,St. Lawrence,Seneca,1,3,Final,conference
+2025-26,2025-09-07,Lakehead University Orillia,Centennial,1,4,Final,conference
+2025-26,2025-09-10,Humber,Fanshawe,3,0,Final,conference
+2025-26,2025-09-10,Algonquin,St. Lawrence,5,0,Final,conference
+2025-26,2025-09-10,Durham,George Brown,2,1,Final,conference
+2025-26,2025-09-10,Centennial,Fleming,12,0,Final,conference
+2025-26,2025-09-12,Mohawk,Redeemer,1,1,Final,conference
+2025-26,2025-09-13,Cambrian,Centennial,1,1,Final,conference
+2025-26,2025-09-13,Conestoga,Humber,0,1,Final,conference
+2025-26,2025-09-13,Lambton,Niagara,0,4,Final,conference
+2025-26,2025-09-13,St. Lawrence,Durham,2,3,Final,conference
+2025-26,2025-09-13,Lakehead University Orillia,Seneca,0,10,Final,conference
+2025-26,2025-09-13,St. Clair,Sheridan,2,3,Final,conference
+2025-26,2025-09-14,Fanshawe,Mohawk,1,1,Final,conference
+2025-26,2025-09-14,Cambrian,Seneca,0,3,Final,conference
+2025-26,2025-09-14,Lambton,Sheridan,0,2,Final,conference
+2025-26,2025-09-14,St. Clair,Niagara,1,0,Final,conference
+2025-26,2025-09-14,George Brown,Algonquin,1,5,Final,conference
+2025-26,2025-09-17,Humber,Niagara,3,0,Final,conference
+2025-26,2025-09-17,Centennial,George Brown,3,0,Final,conference
+2025-26,2025-09-17,Seneca,Durham,2,2,Final,conference
+2025-26,2025-09-17,Conestoga,Fanshawe,2,1,Final,conference
+2025-26,2025-09-19,Redeemer,Lambton,1,1,Final,conference
+2025-26,2025-09-19,Mohawk,St. Clair,1,1,Final,conference
+2025-26,2025-09-19,Algonquin,Cambrian,6,1,Final,conference
+2025-26,2025-09-19,Durham,Centennial,1,3,Final,conference
+2025-26,2025-09-19,St. Lawrence,Lakehead University Orillia,0,1,Final,conference
+2025-26,2025-09-20,Fanshawe,Humber,0,1,Final,conference
+2025-26,2025-09-20,Sheridan,Conestoga,1,2,Final,conference
+2025-26,2025-09-20,Mohawk,Lambton,2,0,Final,conference
+2025-26,2025-09-20,Redeemer,St. Clair,1,2,Final,conference
+2025-26,2025-09-20,St. Lawrence,Cambrian,3,2,Final,conference
+2025-26,2025-09-20,Algonquin,Lakehead University Orillia,12,0,Final,conference
+2025-26,2025-09-20,George Brown,Fleming,9,0,Final,conference
+2025-26,2025-09-23,Fanshawe,Lambton,3,0,Final,conference
+2025-26,2025-09-24,Humber,Mohawk,1,0,Final,conference
+2025-26,2025-09-24,Redeemer,Conestoga,0,2,Final,conference
+2025-26,2025-09-24,Niagara,Sheridan,1,1,Final,conference
+2025-26,2025-09-24,Durham,Fleming,9,1,Final,conference
+2025-26,2025-09-26,Seneca,St. Lawrence,2,0,Final,conference
+2025-26,2025-09-26,George Brown,Lakehead University Orillia,6,0,Final,conference
+2025-26,2025-09-27,Sheridan,St. Clair,0,3,Final,conference
+2025-26,2025-09-27,Niagara,Fanshawe,6,2,Final,conference
+2025-26,2025-09-27,Lambton,Redeemer,0,0,Final,conference
+2025-26,2025-09-27,Mohawk,Conestoga,0,4,Final,conference
+2025-26,2025-09-27,Durham,St. Lawrence,5,1,Final,conference
+2025-26,2025-09-27,Algonquin,Fleming,1,0,Final,conference
+2025-26,2025-09-27,Centennial,Cambrian,2,2,Final,conference
+2025-26,2025-09-28,George Brown,Cambrian,5,1,Final,conference
+2025-26,2025-09-30,Lambton,St. Clair,0,4,Final,conference
+2025-26,2025-10-01,Humber,Redeemer,5,1,Final,conference
+2025-26,2025-10-01,Seneca,Centennial,3,1,Final,conference
+2025-26,2025-10-01,Mohawk,Sheridan,2,2,Final,conference
+2025-26,2025-10-01,Conestoga,Niagara,4,0,Final,conference
+2025-26,2025-10-03,Cambrian,Durham,1,4,Final,conference
+2025-26,2025-10-03,Lakehead University Orillia,Fleming,2,0,Final,conference
+2025-26,2025-10-04,Seneca,Algonquin,4,2,Final,conference
+2025-26,2025-10-04,Sheridan,Fanshawe,4,2,Final,conference
+2025-26,2025-10-04,Cambrian,Fleming,7,1,Final,conference
+2025-26,2025-10-04,Redeemer,Niagara,2,2,Final,conference
+2025-26,2025-10-04,St. Clair,Mohawk,2,1,Final,conference
+2025-26,2025-10-04,Lakehead University Orillia,Durham,0,4,Final,conference
+2025-26,2025-10-04,Conestoga,Lambton,6,0,Final,conference
+2025-26,2025-10-05,Centennial,Algonquin,1,4,Final,conference
+2025-26,2025-10-05,George Brown,St. Lawrence,3,2,Final,conference
+2025-26,2025-10-07,Redeemer,Sheridan,2,5,Final,conference
+2025-26,2025-10-08,Humber,Conestoga,1,0,Final,conference
+2025-26,2025-10-08,Fleming,George Brown,0,9,Final,conference
+2025-26,2025-10-08,Niagara,Mohawk,1,1,Final,conference
+2025-26,2025-10-08,Centennial,Lakehead University Orillia,3,0,Final,conference
+2025-26,2025-10-08,Durham,Seneca,1,1,Final,conference
+2025-26,2025-10-09,St. Clair,Fanshawe,1,1,Final,conference
+2025-26,2025-10-11,St. Lawrence,Centennial,1,4,Final,conference
+2025-26,2025-10-11,Sheridan,Humber,1,3,Final,conference
+2025-26,2025-10-11,Fanshawe,Redeemer,1,2,Final,conference
+2025-26,2025-10-11,Conestoga,St. Clair,2,0,Final,conference
+2025-26,2025-10-11,Fleming,Seneca,0,7,Final,conference
+2025-26,2025-10-11,Niagara,Lambton,6,0,Final,conference
+2025-26,2025-10-11,Lakehead University Orillia,Cambrian,2,5,Final,conference
+2025-26,2025-10-11,Algonquin,George Brown,2,1,Final,conference

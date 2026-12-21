@@ -1,0 +1,135 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2019-20,2019-08-31,Trent,Carleton,0,1,Final,conference
+2019-20,2019-08-31,Nipissing,Laurentian,2,1,Final,conference
+2019-20,2019-08-31,McMaster,Windsor,1,1,Final,conference
+2019-20,2019-08-31,Algoma,Western,0,7,Final,conference
+2019-20,2019-08-31,Waterloo,Brock,2,2,Final,conference
+2019-20,2019-08-31,York,Guelph,0,0,Final,conference
+2019-20,2019-08-31,Queen's,Ryerson,1,4,Final,conference
+2019-20,2019-08-31,RMC,Toronto,1,5,Final,conference
+2019-20,2019-09-01,Brock,Windsor,2,1,Final,conference
+2019-20,2019-09-01,Ontario Tech,Carleton,1,2,Final,conference
+2019-20,2019-09-01,Laurier,McMaster,0,2,Final,conference
+2019-20,2019-09-01,Algoma,Western,1,5,Final,conference
+2019-20,2019-09-01,Queen's,Toronto,2,3,Final,conference
+2019-20,2019-09-01,Guelph,Waterloo,4,1,Final,conference
+2019-20,2019-09-01,RMC,Ryerson,1,5,Final,conference
+2019-20,2019-09-01,Laurentian,Trent,2,1,Final,conference
+2019-20,2019-09-04,Laurier,Guelph,1,3,Final,conference
+2019-20,2019-09-05,York,McMaster,1,0,Final,conference
+2019-20,2019-09-06,RMC,Trent,0,0,Final,conference
+2019-20,2019-09-06,Western,Laurier,2,3,Final,conference
+2019-20,2019-09-06,Guelph,Brock,1,1,Final,conference
+2019-20,2019-09-07,Laurentian,Carleton,0,1,Final,conference
+2019-20,2019-09-07,Nipissing,Ontario Tech,1,1,Final,conference
+2019-20,2019-09-07,Ryerson,Queen's,1,0,Final,conference
+2019-20,2019-09-07,Windsor,Algoma,4,0,Final,conference
+2019-20,2019-09-08,Nipissing,Carleton,0,3,Final,conference
+2019-20,2019-09-08,Laurentian,Ontario Tech,1,1,Final,conference
+2019-20,2019-09-08,McMaster,Western,4,1,Final,conference
+2019-20,2019-09-08,Windsor,Algoma,6,0,Final,conference
+2019-20,2019-09-08,Ryerson,RMC,2,0,Final,conference
+2019-20,2019-09-08,Waterloo,York,0,4,Final,conference
+2019-20,2019-09-08,Toronto,Queen's,1,0,Final,conference
+2019-20,2019-09-13,York,Western,4,0,Final,conference
+2019-20,2019-09-13,Windsor,Guelph,0,3,Final,conference
+2019-20,2019-09-13,Ryerson,Trent,4,0,Final,conference
+2019-20,2019-09-13,Toronto,Ontario Tech,1,1,Final,conference
+2019-20,2019-09-14,Carleton,Nipissing,3,0,Final,conference
+2019-20,2019-09-14,RMC,Queen's,0,0,Final,conference
+2019-20,2019-09-14,Algoma,Waterloo,0,4,Final,conference
+2019-20,2019-09-14,Brock,McMaster,4,2,Final,conference
+2019-20,2019-09-15,Carleton,Laurentian,4,1,Final,conference
+2019-20,2019-09-15,Toronto,Nipissing,3,2,Final,conference
+2019-20,2019-09-15,Algoma,Waterloo,0,0,Final,conference
+2019-20,2019-09-15,Laurier,Windsor,1,1,Final,conference
+2019-20,2019-09-15,Queen's,Trent,1,0,Final,conference
+2019-20,2019-09-15,Western,Guelph,1,0,Final,conference
+2019-20,2019-09-15,Ryerson,Ontario Tech,3,3,Final,conference
+2019-20,2019-09-15,York,Brock,3,0,Final,conference
+2019-20,2019-09-20,Ontario Tech,Ryerson,1,0,Final,conference
+2019-20,2019-09-20,Toronto,Laurentian,1,0,Final,conference
+2019-20,2019-09-20,Laurier,York,3,9,Final,conference
+2019-20,2019-09-21,Nipissing,Trent,3,1,Final,conference
+2019-20,2019-09-21,Windsor,Waterloo,3,2,Final,conference
+2019-20,2019-09-21,Guelph,Algoma,6,0,Final,conference
+2019-20,2019-09-21,Western,Brock,0,1,Final,conference
+2019-20,2019-09-21,Queen's,Carleton,0,1,Final,conference
+2019-20,2019-09-22,McMaster,Laurier,1,1,Final,conference
+2019-20,2019-09-22,Waterloo,Western,0,3,Final,conference
+2019-20,2019-09-22,Toronto,Ryerson,0,0,Final,conference
+2019-20,2019-09-22,Ontario Tech,Trent,5,2,Final,conference
+2019-20,2019-09-22,Windsor,Brock,3,2,Final,conference
+2019-20,2019-09-22,Carleton,RMC,7,0,Final,conference
+2019-20,2019-09-27,Western,McMaster,1,1,Final,conference
+2019-20,2019-09-27,Waterloo,Windsor,0,0,Final,conference
+2019-20,2019-09-27,Guelph,Laurier,6,0,Final,conference
+2019-20,2019-09-28,Queen's,Nipissing,2,1,Final,conference
+2019-20,2019-09-28,RMC,Laurentian,0,5,Final,conference
+2019-20,2019-09-28,Algoma,Brock,1,1,Final,conference
+2019-20,2019-09-28,Ryerson,Toronto,2,1,Final,conference
+2019-20,2019-09-29,Queen's,Laurentian,1,0,Final - OT,conference
+2019-20,2019-09-29,RMC,Nipissing,1,2,Final,conference
+2019-20,2019-09-29,Laurier,Waterloo,0,1,Final,conference
+2019-20,2019-09-29,Algoma,Brock,0,7,Final,conference
+2019-20,2019-09-29,Windsor,Western,0,0,Final,conference
+2019-20,2019-09-29,Guelph,York,2,2,Final,conference
+2019-20,2019-09-29,Trent,Toronto,1,3,Final,conference
+2019-20,2019-09-29,Carleton,Ontario Tech,3,0,Final,conference
+2019-20,2019-10-02,McMaster,York,0,0,Final,conference
+2019-20,2019-10-03,Carleton,Queen's,2,0,Final,conference
+2019-20,2019-10-04,Waterloo,Laurier,2,2,Final,conference
+2019-20,2019-10-04,Guelph,Western,1,0,Final,conference
+2019-20,2019-10-05,Nipissing,Ryerson,1,2,Final,conference
+2019-20,2019-10-05,Laurentian,Toronto,1,3,Final,conference
+2019-20,2019-10-05,McMaster,Algoma,8,0,Final,conference
+2019-20,2019-10-05,Trent,Queen's,0,0,Final,conference
+2019-20,2019-10-05,RMC,Ontario Tech,0,3,Final,conference
+2019-20,2019-10-05,Brock,York,0,5,Final,conference
+2019-20,2019-10-06,McMaster,Algoma,1,2,Final,conference
+2019-20,2019-10-06,Nipissing,Toronto,0,2,Final,conference
+2019-20,2019-10-06,Laurentian,Ryerson,0,3,Final,conference
+2019-20,2019-10-06,Laurier,Western,0,2,Final,conference
+2019-20,2019-10-06,Trent,RMC,1,0,Final,conference
+2019-20,2019-10-06,Ontario Tech,Queen's,4,0,Final,conference
+2019-20,2019-10-06,Guelph,Windsor,2,0,Final,conference
+2019-20,2019-10-06,York,Waterloo,1,0,Final,conference
+2019-20,2019-10-09,McMaster,Waterloo,3,2,Final,conference
+2019-20,2019-10-11,York,Laurier,3,0,Final,conference
+2019-20,2019-10-11,Brock,Guelph,4,3,Final,conference
+2019-20,2019-10-11,Windsor,McMaster,0,0,Final,conference
+2019-20,2019-10-12,Trent,Laurentian,2,4,Final,conference
+2019-20,2019-10-12,Ontario Tech,Nipissing,5,1,Final,conference
+2019-20,2019-10-12,Toronto,RMC,6,0,Final,conference
+2019-20,2019-10-12,Ryerson,Carleton,3,1,Final,conference
+2019-20,2019-10-13,Ontario Tech,Laurentian,6,0,Final,conference
+2019-20,2019-10-13,Trent,Nipissing,0,1,Final,conference
+2019-20,2019-10-13,Algoma,York,0,10,Final,conference
+2019-20,2019-10-13,Brock,Laurier,1,2,Final,conference
+2019-20,2019-10-13,Queen's,RMC,3,0,Final - 2OT,conference
+2019-20,2019-10-13,Toronto,Carleton,1,3,Final,conference
+2019-20,2019-10-16,Western,Windsor,1,0,Final,conference
+2019-20,2019-10-18,Laurier,Algoma,5,0,Final,conference
+2019-20,2019-10-18,Guelph,McMaster,1,1,Final,conference
+2019-20,2019-10-18,Western,York,0,1,Final,conference
+2019-20,2019-10-19,Nipissing,RMC,1,0,Final,conference
+2019-20,2019-10-19,Trent,Ontario Tech,1,2,Final,conference
+2019-20,2019-10-19,Brock,Waterloo,4,1,Final,conference
+2019-20,2019-10-19,Carleton,Ryerson,1,0,Final,conference
+2019-20,2019-10-19,Laurentian,Queen's,2,3,Final,conference
+2019-20,2019-10-19,Laurier,Algoma,2,0,Final,conference
+2019-20,2019-10-20,Laurentian,RMC,2,0,Final,conference
+2019-20,2019-10-20,Carleton,Trent,6,0,Final,conference
+2019-20,2019-10-20,Ryerson,Nipissing,5,0,Final,conference
+2019-20,2019-10-20,McMaster,Brock,5,1,Final,conference
+2019-20,2019-10-20,York,Windsor,1,0,Final,conference
+2019-20,2019-10-20,Waterloo,Guelph,1,3,Final,conference
+2019-20,2019-10-20,Ontario Tech,Toronto,2,2,Final,conference
+2019-20,2019-11-02,Guelph,Toronto,1,0,Final,non-conference
+2019-20,2019-11-02,York,Carleton,0,3,Final,non-conference
+2019-20,2019-11-07,Carleton,StFX,2,0,Final,non-conference
+2019-20,2019-11-07,Montreal,York,2,0,Final,non-conference
+2019-20,2019-11-08,York,Calgary,3,2,Final,non-conference
+2019-20,2019-11-08,Carleton,UQTR,0,1,Final - 2OT,non-conference
+2019-20,2019-11-09,UBC,York,0,1,Final,non-conference
+2019-20,2019-11-10,Carleton,Cape Breton,1,2,Final,exhibition

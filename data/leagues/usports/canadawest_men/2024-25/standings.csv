@@ -1,14 +1,14 @@
-season,group,position,team,played,wins,draws,losses,points
-2024-25,Pacific,1,UBC,15,11,3,1,0.8
-2024-25,Pacific,2,Victoria,15,9,4,2,0.689
-2024-25,Pacific,3,UFV,16,8,3,5,0.563
-2024-25,Pacific,4,Trinity Western,15,6,3,6,0.467
-2024-25,Pacific,5,UBC Okanagan,15,4,3,8,0.333
-2024-25,Pacific,6,Thompson Rivers,16,2,2,12,0.167
-2024-25,Pacific,7,UNBC,16,2,2,12,0.167
-2024-25,Prairie,1,Alberta,14,10,3,1,0.786
-2024-25,Prairie,2,Calgary,14,7,5,2,0.619
-2024-25,Prairie,3,Mount Royal,14,7,5,2,0.619
-2024-25,Prairie,4,Lethbridge,14,3,7,4,0.381
-2024-25,Prairie,5,MacEwan,14,3,1,10,0.238
-2024-25,Prairie,6,Saskatchewan,14,3,1,10,0.238
+season,group,position,team,played,wins,draws,losses,points,goals_for,goals_against
+2024-25,Pacific,1,UBC,15,11,3,1,36,,
+2024-25,Pacific,2,Victoria,15,9,4,2,31,,
+2024-25,Pacific,3,UFV,16,8,3,5,27,,
+2024-25,Pacific,4,Trinity Western,15,6,3,6,21,,
+2024-25,Pacific,5,UBC Okanagan,15,4,3,8,15,,
+2024-25,Pacific,6,Thompson Rivers,16,2,2,12,8,,
+2024-25,Pacific,7,UNBC,16,2,2,12,8,,
+2024-25,Prairie,1,Alberta,14,10,3,1,33,,
+2024-25,Prairie,2,Calgary,14,7,5,2,26,,
+2024-25,Prairie,3,Mount Royal,14,7,5,2,26,,
+2024-25,Prairie,4,Lethbridge,14,3,7,4,16,,
+2024-25,Prairie,5,MacEwan,14,3,1,10,10,,
+2024-25,Prairie,6,Saskatchewan,14,3,1,10,10,,

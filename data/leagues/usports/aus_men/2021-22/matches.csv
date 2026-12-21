@@ -1,0 +1,76 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2021-22,2021-09-01,Dalhousie,Cape Breton,0,1,Final,non-conference
+2021-22,2021-09-01,King's College,StFX,0,9,Final,non-conference
+2021-22,2021-09-01,UNBSJ,UNB,0,0,Final,non-conference
+2021-22,2021-09-02,StFX,UPEI,4,0,Final,non-conference
+2021-22,2021-09-02,Saint Mary's,Cape Breton,0,3,Final,non-conference
+2021-22,2021-09-02,Acadia,Dalhousie,2,0,Final,non-conference
+2021-22,2021-09-03,UPEI,UNB,1,3,Final,non-conference
+2021-22,2021-09-04,UPEI,UNB,0,0,Final,non-conference
+2021-22,2021-09-04,Moncton,Mount Allison,0,1,Final,non-conference
+2021-22,2021-09-04,Cape Breton,StFX,0,1,Final,non-conference
+2021-22,2021-09-05,Dalhousie,Saint Mary's,2,0,Final,non-conference
+2021-22,2021-09-05,UPEI,Holland College (ACAA),1,2,Final,non-conference
+2021-22,2021-09-06,Dalhousie,Moncton,3,1,Final,non-conference
+2021-22,2021-09-06,Saint Mary's,Acadia,0,2,Final,non-conference
+2021-22,2021-09-07,St. Thomas,UNB,0,1,Final,non-conference
+2021-22,2021-09-10,UPEI,StFX,1,2,Final,conference
+2021-22,2021-09-11,Dalhousie,UNB,0,1,Final,conference
+2021-22,2021-09-11,Cape Breton,Saint Mary's,2,1,Final,conference
+2021-22,2021-09-11,Memorial,Mount Allison,3,0,Final,conference
+2021-22,2021-09-12,Moncton,UPEI,0,1,Final,conference
+2021-22,2021-09-12,Acadia,UNB,0,2,Final,conference
+2021-22,2021-09-12,StFX,Saint Mary's,2,1,Final,conference
+2021-22,2021-09-12,Memorial,Mount Allison,6,1,Final,conference
+2021-22,2021-09-16,Saint Mary's,Dalhousie,3,2,Final,conference
+2021-22,2021-09-17,Mount Allison,Acadia,1,2,Final,conference
+2021-22,2021-09-18,Moncton,StFX,0,2,Final,conference
+2021-22,2021-09-18,Dalhousie,Memorial,3,1,Final,conference
+2021-22,2021-09-18,UNB,Cape Breton,4,2,Final,conference
+2021-22,2021-09-18,UPEI,Acadia,1,0,Final,conference
+2021-22,2021-09-19,Saint Mary's,Memorial,3,1,Final,conference
+2021-22,2021-09-19,UNB,StFX,0,1,Final,conference
+2021-22,2021-09-19,Moncton,Cape Breton,0,3,Final,conference
+2021-22,2021-09-24,Acadia,Moncton,4,6,Final,conference
+2021-22,2021-09-24,Mount Allison,UNB,0,5,Final,conference
+2021-22,2021-09-25,UPEI,Saint Mary's,1,1,Final,conference
+2021-22,2021-09-25,Cape Breton,Memorial,0,0,Final,conference
+2021-22,2021-09-25,Dalhousie,Moncton,2,2,Final,conference
+2021-22,2021-09-26,Cape Breton,Acadia,5,0,Final,conference
+2021-22,2021-09-26,Mount Allison,Saint Mary's,0,4,Final,conference
+2021-22,2021-09-26,UNB,UPEI,2,1,Final,conference
+2021-22,2021-09-26,StFX,Memorial,3,1,Final,conference
+2021-22,2021-10-01,Moncton,Mount Allison,4,0,Final,conference
+2021-22,2021-10-01,Saint Mary's,Acadia,4,1,Final,conference
+2021-22,2021-10-01,Dalhousie,UPEI,4,0,Final,conference
+2021-22,2021-10-01,StFX,Cape Breton,0,3,Final,conference
+2021-22,2021-10-02,Memorial,UNB,3,1,Final,conference
+2021-22,2021-10-03,Memorial,UNB,3,2,Final,conference
+2021-22,2021-10-03,UPEI,Cape Breton,1,1,Final,conference
+2021-22,2021-10-03,Acadia,StFX,0,1,Final,conference
+2021-22,2021-10-03,Mount Allison,Dalhousie,1,2,Final,conference
+2021-22,2021-10-06,Mount Allison,Moncton,1,4,Final,conference
+2021-22,2021-10-07,Acadia,Dalhousie,0,1,Final,conference
+2021-22,2021-10-07,Saint Mary's,StFX,1,0,Final,conference
+2021-22,2021-10-15,UNB,Saint Mary's,1,1,Final,conference
+2021-22,2021-10-16,StFX,Acadia,1,0,Final,conference
+2021-22,2021-10-16,Moncton,Saint Mary's,1,3,Final,conference
+2021-22,2021-10-16,Mount Allison,UPEI,0,3,Final,conference
+2021-22,2021-10-17,Cape Breton,Acadia,1,1,Final,conference
+2021-22,2021-10-17,Moncton,UNB,2,0,Final,conference
+2021-22,2021-10-17,UPEI,Dalhousie,0,0,Final,conference
+2021-22,2021-10-22,StFX,Dalhousie,0,0,Final,conference
+2021-22,2021-10-22,UPEI,Memorial,2,1,Final,conference
+2021-22,2021-10-23,UNB,Moncton,1,0,Final,conference
+2021-22,2021-10-23,Cape Breton,Mount Allison,10,0,Final,conference
+2021-22,2021-10-24,Acadia,Memorial,0,4,Final,conference
+2021-22,2021-10-24,StFX,Mount Allison,3,0,Final,conference
+2021-22,2021-10-24,Saint Mary's,UPEI,1,1,Final,conference
+2021-22,2021-10-24,Cape Breton,Dalhousie,3,0,Final,conference
+2021-22,2021-10-29,Memorial,Moncton,3,3,Final,conference
+2021-22,2021-10-29,Saint Mary's,Cape Breton,1,3,Final,conference
+2021-22,2021-10-29,Dalhousie,StFX,2,4,Final,conference
+2021-22,2021-10-29,Acadia,UPEI,0,2,Final,conference
+2021-22,2021-10-29,UNB,Mount Allison,4,1,Final,conference
+2021-22,2021-10-30,Memorial,Moncton,2,2,Final,conference
+2021-22,2021-10-30,Dalhousie,Cape Breton,0,2,Final,conference

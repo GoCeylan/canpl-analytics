@@ -1,0 +1,91 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-09-06,Niagara,Humber,2,1,Final,conference
+2024-25,2024-09-06,Loyalist,George Brown,0,4,Final,conference
+2024-25,2024-09-06,Conestoga,Sheridan,2,0,Final,conference
+2024-25,2024-09-07,Fleming,Cambrian,0,4,Final,conference
+2024-25,2024-09-07,St. Clair,Redeemer,2,3,Final,conference
+2024-25,2024-09-07,Durham,Seneca,1,5,Final,conference
+2024-25,2024-09-07,Centennial,St. Lawrence,8,0,Final,conference
+2024-25,2024-09-07,Lambton,Mohawk,0,3,Final,conference
+2024-25,2024-09-08,Fanshawe,Niagara,0,4,Final,conference
+2024-25,2024-09-08,George Brown,Algonquin,1,5,Final,conference
+2024-25,2024-09-08,St. Clair,Mohawk,4,1,Final,conference
+2024-25,2024-09-08,Durham,Cambrian,1,2,Final,conference
+2024-25,2024-09-08,Centennial,Loyalist,5,0,Final,conference
+2024-25,2024-09-11,Fleming,Centennial,0,14,Final,conference
+2024-25,2024-09-11,Conestoga,Redeemer,0,1,Final,conference
+2024-25,2024-09-11,Seneca,Loyalist,9,0,Final,conference
+2024-25,2024-09-11,Humber,Sheridan,0,1,Final,conference
+2024-25,2024-09-12,Fanshawe,Lambton,3,0,Final,conference
+2024-25,2024-09-13,Cambrian,George Brown,2,1,Final,conference
+2024-25,2024-09-14,Sheridan,Fanshawe,1,0,Final,conference
+2024-25,2024-09-14,Algonquin,Fleming,5,0,Final,conference
+2024-25,2024-09-14,Niagara,Lambton,8,0,Final,conference
+2024-25,2024-09-14,Mohawk,Conestoga,1,2,Final,conference
+2024-25,2024-09-14,St. Lawrence,Durham,0,6,Final,conference
+2024-25,2024-09-14,Redeemer,St. Clair,1,2,Final,conference
+2024-25,2024-09-15,Cambrian,Centennial,0,2,Final,conference
+2024-25,2024-09-15,Algonquin,Durham,4,2,Final,conference
+2024-25,2024-09-15,Niagara,St. Clair,1,4,Final,conference
+2024-25,2024-09-15,Loyalist,Seneca,0,6,Final,conference
+2024-25,2024-09-18,St. Lawrence,Fleming,4,2,Final,conference
+2024-25,2024-09-18,Mohawk,Niagara,1,1,Final,conference
+2024-25,2024-09-18,Loyalist,Algonquin,0,4,Final,conference
+2024-25,2024-09-18,Humber,Conestoga,1,2,Final,conference
+2024-25,2024-09-19,Seneca,Centennial,1,1,Final,conference
+2024-25,2024-09-20,Niagara,Conestoga,2,0,Final,conference
+2024-25,2024-09-21,St. Clair,Humber,2,1,Final,conference
+2024-25,2024-09-21,Fanshawe,Sheridan,2,0,Final,conference
+2024-25,2024-09-21,Cambrian,Algonquin,0,0,Final,conference
+2024-25,2024-09-21,George Brown,Durham,0,2,Final,conference
+2024-25,2024-09-21,Fleming,Loyalist,0,2,Final,conference
+2024-25,2024-09-21,Lambton,Redeemer,0,5,Final,conference
+2024-25,2024-09-22,Cambrian,St. Lawrence,4,0,Final,conference
+2024-25,2024-09-22,Lambton,Sheridan,0,3,Final,conference
+2024-25,2024-09-25,Redeemer,Niagara,4,1,Final,conference
+2024-25,2024-09-25,Mohawk,Fanshawe,1,0,Final,conference
+2024-25,2024-09-25,Loyalist,St. Lawrence,1,1,Final,conference
+2024-25,2024-09-25,Durham,Fleming,2,0,Final,conference
+2024-25,2024-09-27,George Brown,Loyalist,3,0,Final,conference
+2024-25,2024-09-27,Seneca,Cambrian,4,0,Final,conference
+2024-25,2024-09-28,Sheridan,St. Clair,0,2,Final,conference
+2024-25,2024-09-28,Seneca,St. Lawrence,14,0,Final,conference
+2024-25,2024-09-28,Durham,Algonquin,0,3,Final,conference
+2024-25,2024-09-28,Centennial,Cambrian,4,0,Final,conference
+2024-25,2024-09-28,Humber,Lambton,7,0,Final,conference
+2024-25,2024-09-28,Conestoga,Mohawk,1,3,Final,conference
+2024-25,2024-09-28,Redeemer,Fanshawe,3,0,Final,conference
+2024-25,2024-09-29,Sheridan,Lambton,3,0,Final,conference
+2024-25,2024-09-29,Humber,St. Clair,2,0,Final,conference
+2024-25,2024-09-29,Fleming,George Brown,0,6,Final,conference
+2024-25,2024-10-02,Lambton,Fanshawe,0,2,Final,conference
+2024-25,2024-10-02,Mohawk,Sheridan,2,0,Final,conference
+2024-25,2024-10-02,Centennial,Durham,4,2,Final,conference
+2024-25,2024-10-02,Redeemer,Humber,1,0,Final,conference
+2024-25,2024-10-03,Conestoga,Niagara,1,3,Final,conference
+2024-25,2024-10-04,Algonquin,Seneca,0,1,Final,conference
+2024-25,2024-10-04,George Brown,Fleming,7,1,Final,conference
+2024-25,2024-10-05,Sheridan,Redeemer,1,3,Final,conference
+2024-25,2024-10-05,Fanshawe,St. Clair,0,1,Final,conference
+2024-25,2024-10-05,Cambrian,Loyalist,2,0,Final,conference
+2024-25,2024-10-05,Algonquin,Centennial,1,3,Final,conference
+2024-25,2024-10-05,Mohawk,Humber,1,2,Final,conference
+2024-25,2024-10-05,St. Lawrence,Seneca,1,7,Final,conference
+2024-25,2024-10-06,Lambton,Conestoga,0,7,Final,conference
+2024-25,2024-10-06,St. Lawrence,George Brown,0,5,Final,conference
+2024-25,2024-10-08,Humber,Redeemer,0,0,Final,conference
+2024-25,2024-10-09,St. Clair,Lambton,15,0,Final,conference
+2024-25,2024-10-09,Niagara,Mohawk,1,0,Final,conference
+2024-25,2024-10-09,Loyalist,Durham,0,6,Final,conference
+2024-25,2024-10-09,Centennial,George Brown,1,0,Final,conference
+2024-25,2024-10-09,St. Lawrence,Algonquin,0,5,Final,conference
+2024-25,2024-10-10,Conestoga,Fanshawe,5,1,Final,conference
+2024-25,2024-10-10,Seneca,Fleming,8,0,Final,conference
+2024-25,2024-10-12,Redeemer,Mohawk,0,0,Final,conference
+2024-25,2024-10-12,Sheridan,Niagara,0,1,Final,conference
+2024-25,2024-10-12,Fanshawe,Humber,0,6,Final,conference
+2024-25,2024-10-12,George Brown,Seneca,0,4,Final,conference
+2024-25,2024-10-12,Algonquin,Cambrian,2,0,Final,conference
+2024-25,2024-10-12,St. Clair,Conestoga,1,1,Final,conference
+2024-25,2024-10-12,Fleming,St. Lawrence,2,3,Final,conference
+2024-25,2024-10-12,Durham,Centennial,1,3,Final,conference

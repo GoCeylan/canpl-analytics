@@ -1,0 +1,30 @@
+season,date,home,away,home_goals,away_goals,status,kind
+2024-25,2024-08-15,VIU,Peninsula College,,,11:00 AM PDT,non-conference
+2024-25,2024-08-17,UFV,VIU,,,4:00 PM PDT,non-conference
+2024-25,2024-08-21,VIU,Nanaimo United Premier Women,,,6:00 PM PDT,non-conference
+2024-25,2024-08-24,Bellevue College,VIU,,,6:00 PM PDT,non-conference
+2024-25,2024-08-26,Tacoma College,VIU,,,TBA,non-conference
+2024-25,2024-09-07,VIU,Langara,5,1,Final,conference
+2024-25,2024-09-07,Capilano,Douglas,0,2,Final,conference
+2024-25,2024-09-08,Douglas,Capilano,2,1,Final,conference
+2024-25,2024-09-08,VIU,Langara,2,0,Final,conference
+2024-25,2024-09-14,Langara,Capilano,0,5,Final,conference
+2024-25,2024-09-14,Douglas,VIU,1,1,Final,conference
+2024-25,2024-09-15,Langara,Douglas,0,5,Final,conference
+2024-25,2024-09-15,Capilano,VIU,2,2,Final,conference
+2024-25,2024-09-21,Capilano,VIU,1,1,Final,conference
+2024-25,2024-09-21,Douglas,Langara,0,1,Final,conference
+2024-25,2024-09-22,Langara,VIU,0,2,Final,conference
+2024-25,2024-09-22,Capilano,Douglas,0,2,Final,conference
+2024-25,2024-09-28,Langara,Capilano,0,3,Final,conference
+2024-25,2024-09-28,VIU,Douglas,1,0,Final,conference
+2024-25,2024-09-29,Capilano,Langara,1,1,Final,conference
+2024-25,2024-09-29,VIU,Douglas,1,0,Final,conference
+2024-25,2024-10-05,Langara,VIU,1,1,Final,conference
+2024-25,2024-10-05,Douglas,Capilano,1,1,Final,conference
+2024-25,2024-10-06,Capilano,Langara,0,0,Final,conference
+2024-25,2024-10-06,Douglas,VIU,3,2,Final,conference
+2024-25,2024-10-19,Langara,Douglas,1,1,Final,conference
+2024-25,2024-10-19,VIU,Capilano,3,0,Final,conference
+2024-25,2024-10-20,Douglas,Langara,1,0,Final,conference
+2024-25,2024-10-20,VIU,Capilano,3,3,Final,conference
