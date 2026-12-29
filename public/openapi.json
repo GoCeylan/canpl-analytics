@@ -161,7 +161,7 @@
   "components": {
     "parameters": {
       "Season": { "name": "season", "in": "query", "description": "CPL: a year from 2019. Other leagues: the season label from /leagues, e.g. 2026 or 2026-27.", "schema": { "type": ["integer", "string"], "example": 2026 } },
-      "League": { "name": "league", "in": "query", "description": "cpl (default) or any id from /leagues.", "schema": { "type": "string", "default": "cpl", "example": "nsl" } },
+      "League": { "name": "league", "in": "query", "description": "cpl (default) or any id from /leagues. On /matches, several non-CPL ids may be comma-separated (each match then carries league_id), and match_id filters to one match.", "schema": { "type": "string", "default": "cpl", "example": "nsl" } },
       "Team": { "name": "team", "in": "query", "schema": { "type": "string", "example": "Forge" } },
       "Limit": { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 500, "default": 100 } },
       "Offset": { "name": "offset", "in": "query", "schema": { "type": "integer", "minimum": 0, "default": 0 } },

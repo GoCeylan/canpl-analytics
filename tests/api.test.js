@@ -192,3 +192,17 @@ test('core endpoints accept league= for other Canadian leagues', async () => {
   assert.equal(cpl.statusCode, 200);
   assert.equal(cpl.body.league, undefined);
 });
+
+test('matches: several leagues at once and match_id lookup', async () => {
+  const both = await call('matches', { league: 'nsl,usports-oua-men', from: '2026-01-01', limit: '500' });
+  assert.equal(both.statusCode, 200);
+  const ids = new Set(both.body.matches.map((m) => m.league_id));
+  assert.ok(ids.has('nsl') && ids.has('usports-oua-men'));
+  assert.equal(both.body.leagues.length, 2);
+  const one = both.body.matches[0];
+  const found = await call('matches', { league: one.league_id, match_id: one.match_id });
+  assert.equal(found.body.matches.length, 1);
+  assert.equal(found.body.matches[0].match_id, one.match_id);
+  assert.equal((await call('matches', { league: 'nsl,cpl' })).statusCode, 400);
+  assert.equal((await call('matches', { league: 'nsl,nope' })).statusCode, 404);
+});
