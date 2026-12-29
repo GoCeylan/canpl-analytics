@@ -40,7 +40,7 @@ SOURCES = [
     ("apl-m", "3", "Alberta Premier League", "men", "senior", "AB", "aplsoccer.ca", "WordPress + COMET (aca_ajax)", "ok", "SR", "2024–2026", "apl/mens_alberta_premier_league", "Backfill of 2024–2025 results in progress."),
     ("apl-w", "3", "Alberta Premier League", "women", "senior", "AB", "aplsoccer.ca", "WordPress + COMET (aca_ajax)", "ok", "SR", "2024–2026", "apl/womens_alberta_premier_league", "Backfill of 2024–2025 results in progress."),
     ("lspro", "3", "LS Pro / Ligue2 Québec (ex-PLSQ)", "both", "senior", "QC", "ligue1quebec.ca → page.spordle.com; lsproqc.com", "Spordle", "blocked", "SRP", "2012–", "", "lsproqc.com: robots.txt names ClaudeBot, 403 to automated requests. Spordle page refuses non-browser clients. Not collected."),
-    ("ppl-sk", "3", "Prairies Premier League", "both", "senior", "SK", "sasksoccer.com", "RAMP InterActive (Blazor)", "ok", "SRP", "see seasons_collected", "ramp/sask", "Collected via the official CSV export (results; standings computed from results)."),
+    ("ppl-sk", "3", "Prairies Premier League", "both", "senior", "SK", "sasksoccer.com", "—", "not found", "SRP", "—", "", "Not in the Saskatchewan Soccer export (that covers amateur and youth divisions only). No official public results feed found yet."),
     # ---- Adult amateur ----
     ("mmsl", "amateur", "Manitoba Major Soccer League", "both", "senior", "MB", "mmsl.ca", "RAMP InterActive (Blazor)", "ok", "SRP", "see seasons_collected", "ramp/mmsl", "Collected via the official CSV export. Standings computed from results."),
     ("psl-sk", "amateur", "Prairie Soccer League", "both", "senior", "SK", "sasksoccer.com", "RAMP InterActive (Blazor)", "ok", "SR", "see seasons_collected", "ramp/sask", "RAMP collector needed."),
