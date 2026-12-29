@@ -44,8 +44,8 @@ SOURCES = [
     # ---- Adult amateur ----
     ("mmsl", "amateur", "Manitoba Major Soccer League", "both", "senior", "MB", "mmsl.ca", "RAMP InterActive (Blazor)", "ok", "SRP", "see seasons_collected", "ramp/mmsl", "Collected via the official CSV export. Standings computed from results."),
     ("psl-sk", "amateur", "Prairie Soccer League", "both", "senior", "SK", "sasksoccer.com", "RAMP InterActive (Blazor)", "ok", "SR", "see seasons_collected", "ramp/sask", "RAMP collector needed."),
-    ("vmsl", "amateur", "Vancouver Metro Soccer League", "men", "senior", "BC", "vmslsoccer.com", "JS app", "unchecked", "SR", "unknown", "", "Standings published as images/JS app; not checked further."),
-    ("mwsl", "amateur", "Metro Women's Soccer League", "women", "senior", "BC", "mwsl.com", "SportsPlus (spappz)", "unchecked", "SR", "unknown", "", "Has /standings and /schedule pages; collector not built."),
+    ("vmsl", "amateur", "Vancouver Metro Soccer League", "men", "senior", "BC", "vmslsoccer.com", "JS app", "robots-disallowed", "SR", "unknown", "", "Standings, schedule and stats are served from /webapps/ (SportsPlus), which robots.txt disallows for all crawlers. Not collected."),
+    ("mwsl", "amateur", "Metro Women's Soccer League", "women", "senior", "BC", "mwsl.com", "SportsPlus (spappz)", "robots-disallowed", "SR", "unknown", "", "Standings, schedule and stats are served from /webapps/ (SportsPlus), which robots.txt disallows for all crawlers. Not collected."),
     ("pcsl", "amateur", "Pacific Coast Soccer League", "both", "senior", "BC", "pcslsoccer.com", "?", "unreachable", "SR", "unknown", "", "Site did not respond (2026-12-20)."),
     ("amsl", "amateur", "Alberta Major Soccer League", "both", "senior", "AB", "?", "?", "not found", "SR", "unknown", "", "No official site found."),
     # ---- University ----
@@ -71,7 +71,7 @@ SOURCES = [
     ("sk-excel", "youth", "Saskatchewan youth leagues (EXCEL etc.)", "both", "U9–U19", "SK", "sasksoccer.com", "RAMP InterActive (Blazor)", "ok", "SR", "see seasons_collected", "ramp/sask", "Collected via the official CSV export: U9–U19 divisions (incl. U11/U12). Team-level only (minors). Gap: served as one competition, age group per division (not yet split per age)."),
     ("bcspl", "youth", "BC Soccer Premier League (U14–U18)", "both", "U14–U18", "BC", "BC Soccer app", "app only", "app only", "SR", "—", "", "Standings and results are published only in the BC Soccer mobile app."),
     ("opdl", "youth", "Ontario Player Development League", "both", "U13–U17", "ON", "ontariosoccer.net", "?", "blocks AI agents", "SR", "—", "", "ontariosoccer.net robots.txt blocks AI agents by name."),
-    ("plsjq", "youth", "Première ligue de soccer juvénile du Québec", "both", "U14–U17", "QC", "soccerquebec.org (Juvénile)", "?", "unchecked", "SR", "—", "", "Competition page found; data source not yet identified."),
+    ("plsjq", "youth", "Première ligue de soccer juvénile du Québec", "both", "U14–U17", "QC", "soccerquebec.org (Juvénile)", "blocks AI agents", "unchecked", "SR", "—", "", "soccerquebec.org robots.txt blocks ClaudeBot and anthropic-ai entirely. Not collected."),
     ("u12-under", "youth", "U12 and younger (all provinces)", "both", "U4–U12", "All", "—", "—", "not published", "—", "—", "", "Canada Soccer's youth development guidelines: no scores or standings kept at these ages, so mostly nothing is published. Exception: Saskatchewan's U9–U12 results (see sk-excel)."),
     ("grassroots", "youth", "Club and district youth leagues", "both", "U4–U18", "All", "GotSport, Spordle, TeamSnap, club sites", "various", "mostly login", "R", "—", "", "Hundreds of sources, mostly behind logins. Out of scope."),
 ]
